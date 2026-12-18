@@ -1,0 +1,861 @@
+1	Limo
+2	Lima
+3	Limo metálico
+4	Limo dorado
+5	Limo vieira
+6	Perla metálica
+7	Perla dorada
+8	Limo ángel
+9	Limo ángel met.
+10	Limo ángel dorado
+11	Burbujilimo
+12	Burbujilimo metálico
+13	Champilimo
+14	Limugriento
+15	Limo mohoso
+16	Trufalimo metálico
+17	Limo concha
+18	Limo marino
+19	Frigolimo
+20	Limo piconero
+21	Medulimo cicatrizante
+22	Medulimo paral.
+23	Medulimo curativo
+24	Medulimo metálico
+25	Limo rey
+26	Limo rey curativo
+27	Limo rey metálico
+28	Trío limoso
+29	Trío dorado
+30	Trío metálico
+31	Trío rosado
+32	Jinete de limo
+33	Jinete de limo metálico
+34	Jinete limo rosa
+35	Dracolimo
+36	Limo dragón
+37	Dracolimo metálico
+38	Limo gema
+39	Limo Tenebrum
+40	Limo emperador
+41	Limo rey platino
+42	Diosa metálica
+43	Huevo pasado
+44	Huevo podrido
+45	Gordisaurio
+46	Gordodrilo
+47	Gordragón
+48	Dragón verde
+49	Dragón rojo
+50	Dragón azul
+51	Acelesaurio
+52	Tundrapidosaurio
+53	Tiranorápido
+54	Jurásico infernal
+55	Leñasaurio
+56	Hachasaurio
+57	Tomahachasaurio
+58	Dracogento
+59	Dracoguerrero
+60	Draconiente
+61	Dracoguerr. inf.
+62	Dracogral. rojo
+63	Lagarto leñoso
+64	Lagarto ancestral
+65	Lagarto volcánico
+66	Dralegre
+67	Dralegre moteado
+68	Dralegre vistoso
+69	Capitán drago
+70	Draconio
+71	Earthwyrm
+72	Reptonarca
+73	Dragón Gaia
+74	Pequegarto ardiente
+75	Lagarto ígneo
+76	Tritoncillo
+77	Miniguiverno
+78	Tortuceratops
+79	Terrorceratops
+80	Tiranoceratops
+81	Triceratraps
+82	Drácogran
+83	Drácola
+84	Drácoloso
+85	Dracokungfú
+86	Tortuverno
+87	Galapaverno
+88	Tortuverno ley.
+89	Gran dragón
+90	Dragón negro
+91	Draconarius
+92	Amo dragoviano
+93	Gilgeesh acuático
+94	Barkeros celeste
+95	Estratega Iddo
+96	General Fuzma
+97	Pusgon
+98	Pusgon despierto
+99	Dragón alado rojo
+100	Dragón alado azul
+101	Dragón alado am.
+102	Dientes de sable
+103	Tigre de sable
+104	Dientes sable osc.
+105	Tantomonta
+106	Montadito
+107	Corcel divino
+108	Guardoso
+109	Lavacalaveras
+110	Lavacalav. arg.
+111	Mazador
+112	Macero
+113	Mazador espinoso
+114	Macero oscuro
+115	Corniliebre
+116	Corniliebre dorada
+117	Corninejo
+118	Liebre oscura
+119	Malitopo
+120	Topala mortal
+121	Yowie
+122	Copito de yeti
+123	Yetigante
+124	Yetigalán
+125	Orco
+126	Rey orco
+127	Orco dorado
+128	Gato carcelario
+129	Gato apastelado
+130	Gato lenguaraz
+131	Gato jaspeado
+132	Punkitorrinco
+133	Punkitorr. acuát.
+134	Punkitorr. mago
+135	Punkitorr. sabio
+136	Dientecillos
+137	Tigrecillo de sable
+138	Puajnicornio
+139	Unicornio mítico
+140	Leon Bubro
+141	Basagrande
+142	Conecaco
+143	Conelincuente
+144	Conejo fullero
+145	Elefante colosal
+146	Rey elefante
+147	Ganesha maligno
+148	Siestapir
+149	Íncubo
+150	Pesadilla
+151	Gorrino chamán
+152	Gorrino mago
+153	Gorrino pirujo
+154	Gorrino alquimista
+155	Purrgatroyd
+156	Gullray
+157	Gallitoro dormilón
+158	Gallitoro halcón
+159	Gallitoro feroz
+160	Dracanino
+161	Dracólito
+162	Dracanino verde
+163	Dracanina
+164	Ave fénix
+165	Aguzanieves
+166	Ave del purgatorio
+167	Fles funesto
+168	Aguileón
+169	Grifo
+170	Grifo maligno
+171	Gelbatros
+172	Gargoáguila
+173	Gargohalcón
+174	Gargoespadachín
+175	Gargoáguila negra
+176	Coricoco antidefensa
+177	Coricoco verde
+178	Coricoco mortal
+179	Quimera
+180	Quimera maga
+181	Quimera cósmica
+182	Quimera lunar
+183	Águila del Hades
+184	Águila dorada
+185	Ave del paraíso
+186	Fénix
+187	Empyrea
+188	Pajarracos divinos
+189	Ramia
+190	Pavo prisma
+191	Halcón demente
+192	Pavo purgatorio
+193	Ganso asesino
+194	Pato volador
+195	Gran pelícano
+196	Seta macabra
+197	Seta onírica
+198	Seta hechicera
+199	Pinchumbo
+200	Chumbera
+201	Pinchumbo dorado
+202	Cebolloso
+203	Cebolloso fétido
+204	Azufrajo
+205	Hiedra carnívora
+206	Mandrágora
+207	Flor maldita
+208	Bebellota
+209	Bebellota pañal
+210	Bebellota mullida
+211	Espíritu fronda
+212	Guard. árbol osc.
+213	Guardián selvát.
+214	Berenjeno
+215	Berenjenario
+216	Berenjenarca
+217	Babosa gigante
+218	Babosa marina
+219	Carabinero
+220	Camarón penins.
+221	Cangrejo asesino
+222	Cangrejo cósmico
+223	Polilla funesta
+224	Mariposa diabólica
+225	Polilla asesina
+226	Polilla negra
+227	Mantis verde
+228	Mantis negra
+229	Mantis amarilla
+230	Hormiga blindada
+231	Escarab. samurái
+232	Bombardero frío
+233	Aragne
+234	General Gejura
+235	Bulto brujo
+236	Bulto chamán
+237	Bulto ilusionista
+238	Silvapitecus
+239	Diablomandríl
+240	Pazuzu
+241	Cíclope Gigante
+242	Cíclope titán
+243	Reina Ferz
+244	Atlas
+245	Mazado
+246	Gigamazo
+247	Balzack
+248	Pruslas
+249	Trol
+250	Trol jefe
+251	Trol robusto
+252	Trol oscuro
+253	Trol Baco
+254	Archidemonio
+255	Archidiablo
+256	Gremlin
+257	Diablín
+258	Belcebú
+259	Sanguinino
+260	Sanguinino rosa
+261	Sanguinino níveo
+262	Sanguinino genio
+263	Caballero clérigo
+264	Maestro psíquico
+265	Hechicero maligno
+266	Festejino
+267	Bambuchín
+268	Heraldo de Enma
+269	Director infernal
+270	Vil Valdi
+271	Amodeus
+272	Galbagolba
+273	Doble devorador
+274	Doble golpeador
+275	Juliante
+276	Pleshauna
+277	Hechicera Marine
+278	Generala Belinda
+279	Generala Brenda
+280	Zaigas
+281	Zexen
+282	Jefe Jiggis
+283	Kukulkannibal
+284	Razerburn
+285	Rey Bermud
+286	Zeldorado
+287	Bruja Valencia
+288	Putréfido
+289	Chacal pútrido
+290	Sabueso sepulcral
+291	Murciélago óseo
+292	Murciencanto
+293	Murciosamenta
+294	Mosca cadáver
+295	Ídolo óseo
+296	Draqueleto
+297	Drakenstein
+298	Dragón zombi
+299	Huesos Baramos
+300	Alma torturada
+301	Sacerdote espect.
+302	Pontífice esquelético
+303	Emper. espectral
+304	Fantasmico
+305	Trino tóxico
+306	Flan rojo
+307	Esqueleto
+308	Esqueleto soldado
+309	Caballero sombrío
+310	Zombi errante
+311	Cabo cadáver
+312	Gul
+313	Zombi leñador
+314	Fantasma
+315	Fantasma infernal
+316	Espectro pend.
+317	Ánima Mammon
+318	Vórtice impuro
+319	Globo tóxico
+320	Manto de magma
+321	Globomba
+322	Burbulín
+323	Globo curativo
+324	Ryuuiso
+325	Oren espectral
+326	General lunar
+327	Rocobomba
+328	Petrobomba
+329	Rocarrisa
+330	Roca maldita
+331	Astrodúo
+332	Estrella siniestra
+333	Planeta infernal
+334	Cofre caníbal
+335	Cofre mimético
+336	Caja de Pandora
+337	Gólem
+338	Gólem de oro
+339	Gólem de piedra
+340	Gólem glacial
+341	Armadura inquieta
+342	Armadura infernal
+343	Armadura letal
+344	Schwarzchuld
+345	Mascaracara
+346	Mascarabronce
+347	Barón visera
+348	Joniconstruo
+349	Columna bailona
+350	Antorcha bailona
+351	Joniconstr. orient.
+352	Luna de hiel
+353	Planeta oscuro
+354	Rostro de Marte
+355	Ignillama
+356	Gelillama
+357	Verdillama
+358	Llamorada
+359	Fangal oscuro
+360	Fangal ardiente
+361	Cenagal mimético
+362	Magmalón
+363	Monje marino
+364	Cúmulo
+365	Borrascazo
+366	Niebla helada
+367	Nube maligna
+368	Arpío
+369	Necroarpío
+370	Argentauro
+371	Esmeraldaemon
+372	Harmachis
+373	Maquipájaro
+374	Mecanipájaro
+375	Robogallo
+376	Bola de fuego
+377	Roboarmadura guerrera
+378	Máquina de matar
+379	Tipo G0
+380	Máquina taladora
+381	Máquina devastadora
+382	Máquina supermortal
+383	Traumanator
+384	Máquina del vacío
+385	AU-1000
+386	Dracometálico
+387	Maquiguiverno
+388	Nébulo oscuro
+389	Bambuleo
+390	Soldado farol
+391	Bambú maligno
+392	Fondéu
+393	Fondéu mohoso
+394	Gorgonzola
+395	Fondéu arcoíris
+396	Muñeco aguja
+397	Cabeza punzante
+398	Vuduñeca
+399	Cómoda mimética
+400	Cómoda Pandora
+401	Armario real
+402	Hereje amarrado
+403	Hereje cazador
+404	Hereje espeluz.
+405	Autómata Urubea
+406	Machoscuro
+407	Guardián abisal
+408	Sapogaitas
+409	Sapo del desierto
+410	Rey cañón
+411	Calamarcito
+412	Calamarín
+413	Cocodrilo infernal
+414	Cocodrilo oscuro
+415	Cococán
+416	Pez colgador
+417	Rape diabólico
+418	Rape eléctrico
+419	Pulpejo ladrón
+420	Pulpo matriarca
+421	Gracos
+422	Gracos maligno
+423	Gracos V
+424	Calamar real
+425	Archicalamar
+426	Calamargigante
+427	Octofante
+428	Elepulpo
+429	Pulpo demoníaco
+430	Barracuda
+431	Barracuda feroz
+432	Piraña feroz
+433	Morsquetero
+434	Morsa león
+435	Gran morsa
+436	Jinete de pez
+437	Diablo marino
+438	Pez espectral
+439	Pez óseo
+440	Tortuga acorazada
+441	Tortuga abisal
+442	Tortuga guard.
+443	Lleviathan
+444	Rey ballena
+445	Ballena ósea
+446	Delfiespín
+447	Aquaespín
+448	Pez jabalí
+449	Pigmalión
+450	Hipogladiador
+451	Corcel marino
+452	Poseidón
+453	Joker
+454	As de Picas
+455	As de Picalupus
+456	Malroth
+457	Zoma
+458	Psaro
+459	Nimzo
+460	Estark
+461	Mortamor
+462	Orgodemir
+463	Rhapthorne
+464	Luzbel
+465	Nelgel
+466	Anlucia oscura
+467	Dr. Snaptruo
+468	Leonyx
+469	Baboodread
+470	Miraclare
+471	Rey sin nombre
+472	Juggerwroth
+473	Shadroth
+474	Rey del Desastre
+475	Maldragora
+476	Attihocc
+477	Hoakari
+478	Medulimo rey
+479	Meca-Nochoro Z
+480	Moto rebelde
+481	Selenita
+482	Candeletas
+483	Ala rebelde
+484	Sancho
+485	Darth Garma
+486	Nave rebelde
+487	Vurato
+488	Wadatsumi
+489	Snapvirus
+490	Snap Todopoderoso
+491	Jagarma
+492	Limo corrupto
+493	Lima corrupta
+494	Limo met. corr.
+495	Quimera corrupta
+496	Quim. maga corr.
+497	Quim. cósm. corr.
+498	Carabinero corr.
+499	Camarón pen. c.
+500	Cang. asesino c.
+501	Cíclope gig. corr.
+502	Atlas corrupto
+503	Draconio corrupto
+504	Dragón Gaia c.
+505	Pavo prisma c.
+506	Halcón dem. corr.
+507	Draqueleto corr.
+508	Dragón zombi c.
+509	Calamar real c.
+510	Archicalamar c.
+511	Vuduñeca corr.
+512	Cabeza punz. c.
+513	Lag. leñoso corr.
+514	Lag. volcán. corr.
+515	Lag. ancestral c.
+516	Luna hiel corr.
+517	Planeta osc. c.
+518	Rostro Marte c.
+519	Morsquetero c.
+520	Morsa león corr.
+521	Gran morsa c.
+522	Estark corrupto
+523	Lleviathan corr.
+524	Leon Bubro corr.
+525	Archidemonio c.
+526	Bundold
+527	Azamook
+528	Itaburu
+529	Maquiguiverno c.
+530	Dracometálico c.
+531	Boshock
+532	Huevo arcoíris
+533	Huevodemonio
+534	Huevoperador
+535	Dragón noble
+536	Dient. sable osc.
+537	Corcel del alba
+538	Babuino oscuro
+539	Sanguinino tizn.
+540	Gólem oscuro
+541	Máquina ligera
+542	Máquina carmesí
+543	Lima reina
+544	Dracodestructor
+545	Corcel de arena
+546	Cortador arcoíris
+547	Ringjara
+548	Topo maniaco
+549	Maniquí fortuna
+550	Titanbriz Corrupta
+551	Drac. alado negro
+552	Nochoro Z dorado
+553	Nochoro Z platino
+561	Titanbriz Corrupta
+562	Tejón dorado
+563	Noble sombrío
+564	Tanque Schleiman
+565	Moto dorada
+566	Nave dorada
+567	Ala dorada
+568	Darck
+569	Zumergias
+570	Mazado
+571	Limo gema
+572	Cancri
+573	Teniente Katze
+574	Teniente Eule
+575	Teniente Schwein
+576	Sagitarius
+577	Dr. Snaptruo
+578	As de Picas
+579	Máquina del vacío
+580	Limo rey platino
+581	Madullajah Djinn
+582	Luis Candelas
+583	Planeta infernal
+584	Rostro de Marte
+585	Harmachis
+586	Poseidón
+587	Pruslas
+588	Medulimo rey
+589	Drac. alado negro
+590	Rey sanguinino
+591	Sanguinino
+592	Sanguinino rosa
+593	Sanguinino genio
+594	Capitán Cuervo
+595	Don Topo
+596	Malitopo
+597	Topala mortal
+598	Topo maniaco
+601	Boshock
+602	Maestro guardián
+603	Bundold
+604	Azamook
+605	Itaburu
+606	Mortabrasa
+607	Prometeo
+608	Attihocc
+609	Wadatsumi
+610	Hoakari
+611	Boshock
+612	Gorrino chamán
+613	Gorrino chamán
+614	Darth Garma
+615	Darth Garma
+616	Darth Garma
+617	Jagarma
+618	Rocobomba
+619	Pajarín
+620	Cebolloso
+621	Águila del Hades
+622	Gran Estark
+624	Mascaracara
+625	Orco
+626	Gólem de oro
+627	Leñasaurio
+628	Mazado
+631	Apademak
+632	Cachalote
+633	Snapvirus
+634	Snap Todopoderoso
+635	Archicalamar c.
+636	Archidemonio c.
+637	Moto rebelde
+638	Nave rebelde
+639	Ala rebelde
+641	Boshock
+642	Bundold
+643	Azamook
+644	Itaburu
+645	Mortabrasa
+646	Prometeo
+648	Draconarius
+649	Malroth
+650	Zoma
+651	Psaro
+652	Nimzo
+653	Mortamor
+654	Orgodemir
+655	Rhapthorne
+656	Luzbel
+657	Dr. Snaptruo
+659	Meca-Nochoro Z
+660	Sancho
+661	Dragón etéreo
+662	Dragón etéreo
+664	Dragón azul
+665	Reina Ferz
+666	Patxi
+667	Dragón boreal
+668	Demonio rebelde
+669	Demonio rebelde
+670	Demonio rebelde
+671	Demonio rebelde
+672	Demonio rebelde
+673	Demonio rebelde
+674	Demonio rebelde
+675	Demonio rebelde
+676	Demonio rebelde
+677	Demonio rebelde
+678	Demonio rebelde
+679	Demonio rebelde
+680	Demonio rebelde
+681	Demonio rebelde
+682	Demonio rebelde
+683	Demonio rebelde
+684	Limobot oscuro
+685	Dragón guardián
+686	Guardián Incarnus
+687	Limo rey platino
+688	Baboodread
+689	Aldeano A
+690	Toto
+691	Silver
+692	Rey burbujimetálico
+693	1000 de oro
+694	3000 de EXP
+695	5000 de oro
+696	Regalo especial
+701	Cofre caníbal
+702	Cofre mimético
+703	Caja de Pandora
+711	Dragón etéreo
+712	Castañedo
+713	Bichejo
+714	Patxi
+715	Demonio bracilón
+716	Guiverno de agujero negro
+717	Nokturnus
+718	Hidra
+719	Divinidad
+720	Ajolote soldado
+721	Dracoespectro
+722	Enjambre chupón
+723	Dracolord
+724	Hargon
+725	Ruina
+726	Carretero
+727	Ola asesina
+728	Anticiclón
+729	Gran Estark
+730	Coloso viviente
+731	Mano enlodada
+732	Marquis de Léon
+733	Rey sanguinino
+734	Azimuthia
+735	Vara maligna
+736	Viña de la ira
+737	Ardilla roja
+738	Tocón tontorrón
+739	Tanque Schleiman
+740	Familia limosa
+741	Tiko
+742	Muñequita encantada
+743	Malpache bailón
+744	Dragón Zenithia
+745	Diablillo
+746	Mantarraya tib.
+747	Baramos
+748	Xenlon
+749	Dragón boreal
+750	Escarab. tunelero
+751	Pepinillo pasado
+752	Gladiador infernal
+753	Dhuran
+754	General satánico
+755	Hidra rey
+756	Dragón imperial
+757	Mamut oscuro
+758	Ajolote furioso
+759	Sombra espectral
+760	Carro corrupto
+761	Ola furiosa
+762	Ola de arena
+763	Ciclón matón
+764	Ciclón rojo
+765	Coloso guardián
+766	Coloso sagrado
+767	Hada marina
+768	Mano sangrienta
+769	Bestia carnicera
+770	Sepulturero
+771	Báculo mortal
+772	Centauro
+773	Mina azul
+774	Colacaracol
+775	Dríade oscura
+776	Muñeco de piedra
+777	Diablillo travieso
+778	Minidiablo
+779	Incinerador
+780	Raya asesina
+781	Tejón negro
+782	Tejón dorado
+783	Cancri
+784	Baramos maligno
+785	Ultralimo
+786	Nemelimo
+787	Zumergias
+788	Peludín
+789	Peludoncho
+790	Munchie
+791	Capitán Cuervo
+792	Darck
+793	Blackmar
+794	Fafnir
+795	Tiranodestructor
+796	Ventigre
+797	Flambú
+798	Acuquel
+799	Terrurso
+800	Emp. Ventigre
+801	Emp. Flambú
+802	Emp. Acuquel
+803	Emp. Terrurso
+804	Jester
+805	Psaro
+806	Omega Rolex
+807	Madullajah Djinn
+808	Madullajah Marid
+809	Rhapthorne menor
+810	As de diamagones
+811	As de corrapaces
+812	As de trebolones
+813	Picalupus
+814	Diamagón
+815	Corrapaz
+816	Trebolón
+817	Fractos desatado
+818	Limo sublime
+819	Cobrara
+820	Teniente Katze
+821	Teniente Eule
+822	Teniente Schwein
+823	Drapaz
+824	Mamut marfil
+825	Sagitarius
+826	Chipirojo pillín
+827	Alfil Ladja
+828	Murdaw
+829	Dhoulmagus
+830	Dragris
+831	Mucifer
+832	Barón óseo
+833	Pepinillo guerrero
+834	Leonyx Jr.
+835	Luis Candelas
+836	Torre Slon
+837	Caballo Kon
+838	Leopold
+839	Limobot oscuro
+840	Heroína limosa
+841	Castañar
+842	Anciano Pipit
+843	Kukri
+844	Rigor Mortex
+845	Baboorood
+846	Damas de Luis
+847	Togamihime
+848	Barbatos
+849	Maestro mugido
+850	Gran jinete óseo
+851	Noble sombrío
+852	Excalipurr
+853	Hammibal
+854	Pajarraken
+855	Nigromante
+856	Rey demonio
+857	Demonio gordo
+858	Heraldo Luminoso
+859	Incarnus novato
+860	Lord Draco
+861	Don Topo
+862	Terminal Q484
+863	Rugius
+864	Veera
+865	Miniclán Alefgrado
+866	Miniclán Aliahan
+867	Miniclán Zenith
+868	Miniclán Trodain
+869	Genosidoh
+870	Asura Zoma
+871	Psaro psíquico
+872	Patxito
+873	Estarkito
+874	Diablillo de Zoma
+875	Héroes limosos
+876	Moto dorada
+877	Nave dorada
+878	Ala dorada
+879	Sancho Cero
+880	Rey burbujimetálico
+881	Equestrion
+901	Vearn
+902	Vearn, ojo dem.
+903	Kill-Vearn
+904	Myst-Vearn
+905	Gome-chan
+906	Brass
+907	Chiu

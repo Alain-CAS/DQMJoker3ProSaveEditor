@@ -1,0 +1,41 @@
+﻿Contraste de estadísticas · 5.0.1
+Cada flecha compara el editor 4.0 con la hoja inglesa. Actualizado aplica el valor derecho y Conservado mantiene el izquierdo.
+
+10 · Limo ángel dorado · Actualizado
+    Ataque 620 → 618, Sabiduría 1280 → 1284
+43 · Huevo pasado · Conservado
+    PM 440 → 450
+45 · Gordisaurio · Actualizado
+    PM 420 → 422, Agilidad 620 → 618
+61 · Dracoguerr. inf. · Conservado
+    Agilidad 440 → 400
+748 · Xenlon · Actualizado
+    Agilidad 750 → 720
+133 · Punkitorr. acuát. · Conservado
+    Defensa 1200 → 1250
+177 · Coricoco verde · Conservado
+    PM 780 → 700
+738 · Tocón tontorrón · Conservado
+    Agilidad 680 → 660
+274 · Doble golpeador · Actualizado
+    PV 1570 → 1432, PM 650 → 593, Ataque 790 → 716, Defensa 810 → 741, Agilidad 790 → 716, Sabiduría 1030 → 938
+563 · Noble sombrío · Actualizado
+    Sabiduría 750 → 850
+504 · Dragón Gaia c. · Actualizado
+    PV 1800 → 1850
+508 · Dragón zombi c. · Actualizado
+    Ataque 830 → 850
+512 · Cabeza punz. c. · Actualizado
+    Defensa 140 → 1440
+801 · Emp. Flambú · Conservado
+    PV 1410 → 1420
+747 · Baramos · Conservado
+    Defensa 690 → 890
+792 · Darck · Actualizado
+    Ataque 780 → 760
+834 · Leonyx Jr. · Conservado
+    Ataque 980 → 960
+741 · Tiko · Conservado
+    Agilidad 980 → 940, Sabiduría 1040 → 1080
+567 · Ala dorada · Conservado
+    Sabiduría 780 → 760

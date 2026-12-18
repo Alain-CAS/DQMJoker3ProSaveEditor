@@ -1,0 +1,48 @@
+﻿<Window x:Class="DQMJoker3Pro.ChoiceWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DQMJoker3Pro"
+        mc:Ignorable="d"
+        Title="Seleccionar" Height="490" Width="540" MinHeight="280" MinWidth="320" WindowStartupLocation="CenterOwner"
+        Loaded="Window_Loaded">
+	<DockPanel>
+		<DockPanel DockPanel.Dock="Top">
+			<Label Content="Buscar"/>
+			<TextBox x:Name="TextBoxFilter" TextChanged="TextBoxFilter_TextChanged" TabIndex="0"/>
+		</DockPanel>
+		<TextBlock x:Name="TraitHint" DockPanel.Dock="Bottom" Margin="10" Foreground="#154D72" TextWrapping="Wrap" Visibility="Collapsed"/>
+        <Grid DockPanel.Dock="Bottom">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition/>
+				<ColumnDefinition/>
+			</Grid.ColumnDefinitions>
+			<Button x:Name="ButtonDecision" Content="Aceptar" IsEnabled="False" Click="ButtonDecision_Click"/>
+			<Button Content="Cancelar" Grid.Column="1" IsCancel="True"/>
+		</Grid>
+		<ListBox x:Name="ListBoxItem" SelectionChanged="ListBoxItem_SelectionChanged" MouseDoubleClick="ListBoxItem_MouseDoubleClick">
+			<ListBox.ItemTemplate>
+				<DataTemplate>
+					<StackPanel Orientation="Horizontal">
+						<Image Width="44" Height="44" Margin="2,0,8,0">
+                            <Image.Style><Style TargetType="Image">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding Tag,RelativeSource={RelativeSource AncestorType=Window}}" Value="Species">
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                        <Setter Property="Source" Value="{Binding Value,Converter={StaticResource Portrait}}"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style></Image.Style>
+                        </Image>
+                        <Label Content="{Binding Name}"/>
+						<Label Content=" {"/>
+						<Label Content="{Binding Value}"/>
+						<Label Content=" }"/>
+					</StackPanel>
+				</DataTemplate>
+			</ListBox.ItemTemplate>
+		</ListBox>
+	</DockPanel>
+</Window>

@@ -1,0 +1,726 @@
+1	70,140,246,15,20,136,36,216,226	Limos	Llamarada demoníaca	Superregeneración de PV			Slime
+2	70,30,15,2,100,136,18,204,217	Fuego	Llamarada demoníaca	Superregeneración de PV			She-Slime
+3	70,130,76,2,136,202,17,185,217	Explosión	Aniquilación titánica	Máxima bonificación de experiencia			Metal Slime
+4	70,130,77,15,136,219,132,10,217	Limos	Trueno sagrado	Máxima bonificación de oro			Gold Slime
+818	70,486,194,235,236,5,234,25,219	Limo sublime	Ultracuración	Máxima bonificación de experiencia			Premium Slime
+5	70,186,31,1,23,232,229,17,9	Agua	Ultracuración	Protección misteriosa			Pearl Slime
+6	70,130,76,3,187,172,27,194,218	Aliento radiante	Aniquilación titánica	Máxima bonificación de experiencia			Metal Pearl Slime
+7	70,130,77,3,207,184,28,14,190	Limos+	Trueno sagrado	Máxima bonificación de oro			Golden Pearl Slime
+8	70,40,132,219,4,218,185,192,236	Sanador	Gracia de Yggdrasil	A veces, resurrección automática			Angel Slime
+9	70,130,76,3,182,40,143,187,147	Recuperación PM	Gracia de Yggdrasil	Máxima bonificación de experiencia			Metal Angel Slime
+10	70,130,77,3,146,40,16,201,217	Curalotodo	Gracia de Yggdrasil	Máxima bonificación de oro			Golden Angel Slime
+11	70,85,208,2,229,21,179,114,189	Veneno	Supermaldición	Exterminador de dragones	Roboarmadura guerrera + Maquipájaro		Bubble Slime
+12	70,130,76,3,135,188,207,15,230	Explosión	Aniquilación titánica	Máxima bonificación de experiencia			Liquid Metal Slime
+13	70,81,204,2,229,192,175,110,191	Confusión	Supermaldición	Exterminador de dragones			Truffle Slime
+14	70,84,178,3,137,193,208,236,234	Inacción	Supermaldición	Exterminador de dragones			Shroom Slime
+15	70,82,205,3,229,193,176,112,216	Hipnotizador	Supermaldición	Exterminador de dragones			Dank Slime
+16	70,130,76,2,137,192,246,10,132	Explosión	Aniquilación titánica	Máxima bonificación de experiencia			Metal Truffle
+17	70,9,118,4,24,68,111,75,28	Debilitador	Ultracuración	Protección misteriosa			Shell slime
+18	70,14,101,2,240,68,225,75,246	Agua	Ultracuración	Protección misteriosa	Tortuceratops + Tortuga abisal		Seaslime
+19	70,35,14,2,225,68,118,158,207	Poder del mar helado	Ultracuración	Protección misteriosa			Slimecicle
+20	70,9,34,1,228,223,140,75,472	Poder volcánico	Ultracuración	Protección misteriosa	Gul + Sanguinino rosa		Coalslime
+21	70,40,132,2,192,211,183,185,153	Sanador	Ultracuración	Superdefensa mágica			Healslime
+22	70,177,111,2,202,24,83,118,234	Parálisis	Ultracuración	Superdefensa mágica			Man-o-War
+23	70,132,40,24,184,211,16,1,190	Sanador	Ultracuración	Superdefensa mágica			Cureslime
+24	70,130,76,3,147,196,40,153,234	Sanador	Ultracuración	Máxima bonificación de experiencia			Metal Healie
+25	71,246,186,2,222,18,11,140,495	Limos+	Llamarada demoníaca	Crítico garantizado			King Slime
+543	71,140,186,2,222,18,241,246,27	Aliento ígneo+	Llamarada demoníaca	Crítico garantizado			Queen Slime
+26	71,40,186,4,211,18,16,117,236	Curalotodo	Ultracuración	Crítico garantizado			King Cureslime
+27	71,130,76,4,178,207,118,18,135	Explosión+	Aniquilación titánica	Máxima bonificación de experiencia			Metal King Slime
+28	71,185,36,235,106,197,251,1,196	Rayo	Llamarada demoníaca	Superánimo			Slime Stack
+31	71,185,137,201,4,245,251,233,242	Purificador	Ultracuración	Superánimo			Pink Triplets
+30	71,130,76,192,4,245,251,230,187	Explosión	Aniquilación titánica	Máxima bonificación de experiencia			Metal Medley
+29	71,130,77,185,4,245,251,230,217	Limos+	Trueno sagrado	Máxima bonificación de oro			Gem Jamboree
+32	71,144,104,4,183,210,8,188,171	Jinete de limo	Llamarada demoníaca	Exterminador de bestias			Slime Knight
+34	71,144,204,202,3,192,182,188,172	Jinete de limo	Llamarada demoníaca	Exterminador de bestias	Calamar real + Mariposa diabólica		Knight of Hearts
+33	71,144,75,3,135,210,111,188,223	Valor	Aniquilación titánica	Exterminador de bestias			Metal Slime Knight
+35	70,132,108,41,2,213,10,141,228	Aliento ígneo	Tormenta de rayos	Superevasión			Drake slime
+36	70,132,117,2,41,213,28,105,8	Aliento gélido	Tormenta de rayos	Superevasión	Diablo marino + Tortuga abisal		Dragon Slime
+37	70,130,75,3,41,213,10,104,228	Aliento radiante	Aniquilación titánica	Superevasión			Metal Drake Slime
+43	70,192,111,216,4,68,15,186,223	Hielo	Milagro de la galaxia	Máxima probabilidad de levantarse		Discrepancia · editor → hoja PM 440 → 450	Bad Egg
+44	70,197,144,2,202,68,10,88,222	Sueño	Milagro de la galaxia	Máxima probabilidad de levantarse			Rotten Egg
+532	70,186,217,225,240,5,234,222,230	Gravedad	Ultracuración	Máxima probabilidad de levantarse			Egg-en-ciel
+533	70,39,215,244,202,5,9,80,220	Gravedad+	Ultracuración	Máxima probabilidad de levantarse			Beaster Egg
+534	70,198,144,2,202,221,9,88,222	Gravedad+	Ultracuración	Máxima probabilidad de levantarse			Eggsalted Leader
+39	72,130,77,1,79,228,14,137,229	Poder mega	Aniquilación titánica	Máxima probabilidad de botín			Darkonium Slime
+38	72,130,77,3,137,192,219,185,200	Explosión+	Trueno sagrado	Máxima bonificación de oro			Gem Slime
+40	72,130,75,3,137,171,186,207,200	Poder mega	Tormenta de rayos	Máxima probabilidad de botín			Emperor Slime
+41	72,130,77,3,137,221,143,244,186	Poder mega	Aniquilación titánica	Máxima bonificación de experiencia			Platinum King
+880	73,136,76,130,4,172,79,118,117	Limos+	Aniquilación titánica	Acción instantánea			Liquid Metal Slime King
+42	74,130,78,185,147,143,254,145,221	Limos+	Aniquilación titánica	Máxima bonificación de experiencia			Metal Goddess
+478	73,40,477,147,245,152,159,192,28	Curalotodo	Ultracuración	Maestro de la magia			King Healslime
+785	71,135,173,1,172,222,186,171,216	Héroes Lim.	Gracia de Yggdrasil	Tensión alta			Slider Hero
+786	71,145,1,140,172,208,133,476,173	Héroes Lim.	Prisión gélida	Tensión alta			Nemeslime
+875	70,473,1,217,218,222,250,171,216	Héroes Lim.	Gracia de Yggdrasil	Superregeneración de PV			Slider Kids
+840	72,136,194,2,132,226,185,201,217	Héroes Lim.	Danza bendita	Acción instantánea			Slider Girl
+839	73,83,144,4,21,225,250,174,111	Héroes Lim.	Tormenta de rayos	Sobrecarga			Dark Robot Slime
+783	73,229,186,28,3,68,250,24,241	Cancri	Tormenta de rayos	Reflejo de técnicas permanente			Canzar
+564	73,173,134,75,5,0,183,89,218	Tanque Schleiman	Juicio divino	Sin defensa		Rango de la hoja · S (se conserva la guía)	Schleiman Tank
+740	73,473,201,141,4,194,186,184,218	Familia limosa	Gracia de Yggdrasil	Superánimo			Slime Family
+905	70,130,77,15,3,136,132,244,219	Gome-chan	Milagro de la galaxia	Lágrima divina			Gome-Chan
+45	72,17,140,2,228,224,172,141,79	Aliento ígneo	Danza bendita	A veces, milagro estelar			Jargon
+46	72,26,140,3,158,141,260,228,233	Aliento ígneo	Danza bendita	A veces, milagro estelar	Pez jabalí + Corninejo		Dragurn
+47	72,12,140,3,224,141,172,174,8	Poder mega	Danza bendita	A veces, milagro estelar			Bongobrute
+48	73,100,203,1,41,213,184,106,221	Dragones	Tempestad aérea	Exterminador de criaturas salvajes			Green Dragon
+49	73,100,112,1,190,213,140,24,200	Aliento pútrido	Prisión gélida	Exterminador de criaturas salvajes			Red Dragon
+50	73,105,112,3,41,213,140,203,223	Aliento gélido	Llamarada demoníaca	Exterminador de criaturas salvajes			Blue Dragon
+51	72,12,100,2,223,213,146,140,15	Aliento ígneo	Milagro de la galaxia	A veces, milagro estelar	Conecaco + Íncubo		Drag Racer
+52	72,105,223,2,172,221,228,10,188	Aliento gélido	Milagro de la galaxia	A veces, milagro estelar	Drakenstein + Nube maligna		Tundragon
+53	72,12,41,3,223,184,105,202,8	Aliento gélido	Milagro de la galaxia	A veces, milagro estelar			Tyranoliner
+54	72,12,100,224,4,173,246,141,133	Aliento ígneo	Milagro de la galaxia	A veces, milagro estelar			Jurrassic Hell
+55	72,202,173,2,41,210,250,104,216	Leñasaurio	Prisión gélida	Latido de dragón			Hackasaurus
+56	72,479,140,84,4,210,250,8,217	Explosión+	Llamarada demoníaca	Latido de dragón	Burbujilimo + Mazador espinoso		Axesaurus
+57	72,217,17,3,239,210,250,174,8	Leñasaurio	Tempestad aérea	Latido de dragón			Tomahawk Rex
+544	72,202,173,2,41,210,250,104,216	Dragones	Aniquilación titánica	Latido de dragón			Battle Axesaur
+58	71,145,174,232,210,223,250,106,141	Dracogento	Tempestad aérea	Latido de dragón	Pez jabalí + Corninejo		Mandrake Major
+59	71,13,145,3,210,223,250,102,140	Viento	Llamarada demoníaca	Latido de dragón	Niebla helada + Gorgonzola		Mandrake Marauder
+60	71,100,117,4,215,224,250,232,190	Fuego+	Llamarada demoníaca	Latido de dragón			Mandrake Marshal
+61	71,204,141,239,4,224,250,216,210	Poder normal	Prisión gélida	Latido de dragón	Calamargigante + Heraldo de Enma	Discrepancia · editor → hoja Agilidad 440 → 400	Mandrake Monarch
+62	71,246,224,174,4,232,250,202,239	Poder normal	Llamarada demoníaca	Latido de dragón			Mandrake Master
+63	72,184,3,134,87,192,172,218,219	Tierra	Gracia de Yggdrasil	Exterminador de criaturas salvajes			Dragrove
+64	72,240,184,134,4,219,16,144,146	Aliento gélido	Gracia de Yggdrasil	Exterminador de criaturas salvajes			Elder Dragrove
+65	72,100,184,134,4,219,132,242,147	Sanador	Gracia de Yggdrasil	Exterminador de criaturas salvajes	Tortuga guard. + Hachasaurio		Volcanic Dragrove
+66	71,206,112,2,176,158,204,30,100	Dragones	Danza bendita	Paso espejo permanente	Bebellota + Orco		Lively Lizard
+67	71,112,137,101,4,158,176,201,190	Hipnotizador	Danza bendita	Paso espejo permanente			Dappled Dragon
+68	71,111,112,137,4,158,15,14,213	Aliento pútrido	Danza bendita	Paso espejo permanente			Sillimander
+69	71,137,106,3,226,158,111,202,239	Rayo+	Danza bendita	Paso espejo permanente			Sealamander
+70	72,238,140,200,41,224,100,13,190	Aliento ígneo	Tempestad aérea	Latido de dragón	(Dracogento + Dracogento) + (Dracogento + Dracogento)		Liege Lizard
+72	72,173,141,200,174,224,140,159,239	Dragones+	Trueno sagrado	Latido de dragón			Kaiser Dragon
+71	72,173,104,207,2,224,19,159,213	Infierno	Aniquilación titánica	Latido de dragón	(Draconiente + Draconiente) + (Draconiente + Draconiente)		Geodraco Bauga
+73	72,173,174,207,238,159,204,224,213	Viento	Prisión gélida	Latido de dragón			Gaia Dragon
+74	70,143,132,2,41,213,250,30,216	Dragones	Milagro de la galaxia	Latido de dragón	Coricoco antidefensa + Dralegre		Small Fry
+75	70,30,143,41,4,213,250,228,100	Fuego	Milagro de la galaxia	Latido de dragón	Planeta oscuro + Planeta oscuro		Frizzard
+76	70,41,35,4,227,213,250,217,8	Hielo	Milagro de la galaxia	Latido de dragón			Minewt
+77	70,200,132,105,226,213,250,15,1	Dragones	Milagro de la galaxia	Latido de dragón			Little Burner
+78	72,80,134,1,75,225,32,109,215	Viento	Milagro de la galaxia	Ultrarresistente	Camarón penins. + Dralegre moteado		Tortoceratops
+79	72,80,134,3,145,103,202,14,216	Dragones	Milagro de la galaxia	Ultrarresistente			Tyrannoceratops
+80	72,80,134,14,4,221,9,144,8	Aliento ígneo	Milagro de la galaxia	Ultrarresistente			Terrorceratops
+81	72,80,134,1,212,216,232,240,75	Viento	Milagro de la galaxia	Ultrarresistente			Trikaceratops
+82	72,203,144,2,103,212,205,184,33	Tierra	Milagro de la galaxia	Latido de dragón			Drakularge
+83	72,140,203,2,145,212,207,37,104	Gravedad	Milagro de la galaxia	Latido de dragón			Drakulard
+84	72,203,144,2,238,212,33,8,100	Poder volcánico	Milagro de la galaxia	Latido de dragón			Drakulurch
+85	72,203,140,232,212,225,100,103,104	Explosión+	Milagro de la galaxia	Latido de dragón			Drakulord
+86	72,483,79,14,240,23,75,147,216	Dragones	Milagro de la galaxia	Exterminador de limos	Máquina de matar + Tortuga abisal		Wyrtle
+87	72,483,79,146,225,24,75,9,8	Dragones	Milagro de la galaxia	Exterminador de limos			Wyrtoise
+88	72,483,79,232,225,25,75,146,240	Dragones+	Milagro de la galaxia	Exterminador de limos			Wonder Wyrtle
+89	72,133,105,1,104,213,186,8,144	Aliento gélido	Trueno sagrado	Latido de dragón			Great Dragon
+90	72,39,202,4,109,224,108,228,13	Oscuridad	Prisión gélida	Latido de dragón			Black Dragon
+535	72,133,108,1,38,213,186,219,41	Aliento radiante	Ultracuración	Latido de dragón			Grancaesar
+723	71,202,25,110,234,187,143,108,211	Draconarius	Juicio divino	Onda de oscuridad suprema			Dracolord
+91	72,200,186,41,2,244,26,221,213	Draconarius	Juicio divino	Onda de oscuridad suprema			Dragonlord
+860	74,145,200,106,213,6,100,13,218	Lord Draco	Llamarada demoníaca	Sin defensa			Shin Dragonlord
+92	72,200,140,141,133,219,143,16,213	Amo dragoviano	Juicio divino	Dios de las maldiciones			Dragovian Lord
+93	72,101,118,31,2,198,14,221,227	Gilgeesh acuático	Ultracuración	Exterminador de criaturas prodigiosas			Deepdrago Gilgeesh
+94	72,200,101,105,4,188,221,11,213	Barkeros celeste	Ultracuración	Exterminador de criaturas prodigiosas			Valkeros of the Horizons
+95	71,477,143,183,4,211,18,118,104	Estratega Iddo	Supermaldición	Maestro de la magia			Tactician Iddo
+96	71,477,109,226,3,176,112,16,211	General Fuzma	Supermaldición	Maestro de la magia			Illusionist Fazma
+97	72,201,113,481,3,37,20,185,219	Pusgon	Danza bendita	Tentación			Pusugon The Monsterous
+98	72,8,111,481,3,188,118,13,154	Pusgon despierto	Danza bendita	Tentación			Pusugon Awakened
+99	73,104,118,213,223,172,8,200,217	Dragón alado rojo	Llamarada demoníaca	Exterminador de corruptos			Crimson Wyrm
+100	73,105,118,213,223,172,221,202,217	Dragón alado azul	Tempestad aérea	Exterminador de corruptos			Azure Wyrm
+101	73,106,118,213,223,172,1,203,217	Dragón alado am.	Aniquilación titánica	Exterminador de corruptos			Gilded Wyrm
+551	73,109,118,213,223,119,11,200,217	Oscuridad+	Prisión gélida	Exterminador de corruptos			Black Wyrm
+408	73,134,142,177,173,25,83,246,111	Explosión	Ultracuración	A veces, milagro estelar	Trino tóxico + Alma torturada		Mortoad
+409	73,134,133,152,23,107,84,118,153	Viento	Ultracuración	A veces, milagro estelar	Amodeus + Amodeus		Expload
+410	73,134,202,178,173,107,22,152,246	Explosión+	Ultracuración	A veces, milagro estelar	(Sapo del desierto + Sapo del desierto) + (Sapo del desierto + Sapo del desierto)		Blastoad
+413	72,133,132,113,2,238,109,205,178	Poder mega	Caída infernal	Crítico garantizado	Mantis negra + Alma torturada		Heligator
+414	72,133,154,25,4,238,204,145,207	Poder mega	Caída infernal	Crítico garantizado	Draconio + Draconio		Darkodile
+415	72,133,174,8,4,238,173,217,186	Poder mega	Caída infernal	Crítico garantizado			Crocodog
+440	71,483,79,1,75,146,80,232,215	Dragones	Milagro de la galaxia	Máxima probabilidad de reclutar			Armored Wartoise
+441	71,483,232,1,155,146,158,230,75	Dragones	Milagro de la galaxia	Máxima bonificación de oro			Plated Goretoise
+442	71,483,80,1,232,146,158,28,240	Dragones	Milagro de la galaxia	Máxima probabilidad de botín			Ironclad Wartoise
+450	71,133,230,112,2,192,172,232,251	Poder del mar helado	Tempestad aérea	Exterminador de dragones	Murciélago óseo + Maquipájaro		Aquestrian Gladiator
+451	71,133,230,144,260,192,25,251,3	Agua	Trueno sagrado	Exterminador de dragones	Mantis amarilla + Tortuga abisal		Quayhorse
+711	72,117,132,1,41,100,26,140,213	Aliento ígneo	Tormenta de rayos	Superregeneración de PV			Ethereal Serpent
+749	72,132,35,1,112,152,172,20,105	Aliento gélido	Tormenta de rayos	Superregeneración de PM			Boreal Serpent
+748	72,36,100,2,106,41,89,192,213	Xenlon	Juicio divino	Mirada hipnótica			Xenlon
+823	72,18,191,2,41,86,251,26,222	Infierno	Tormenta de rayos	Sin defensa			Shantak
+718	73,100,89,2,26,213,252,228,41	Aliento ígneo	Juicio divino	Aura de desesperación			Orochi
+755	73,100,146,1,26,30,252,239,41	Aliento ígneo+	Juicio divino	Aura de desesperación			King Hydra
+756	73,221,203,34,4,219,252,100,213	Dragón imperial	Trueno sagrado	Mirada hipnótica			Golden Orochi
+716	72,145,19,4,178,221,14,113,218	Guiv. aguj. negro	Juicio divino	Dios del trueno			Dimensional Dragon
+794	72,203,107,3,37,137,21,184,213	Fafnir	Juicio divino	Onda de oscuridad suprema			Barbarus
+830	72,36,185,3,41,219,13,183,213	Dragris	Juicio divino	Dios del trueno			Greygnarl
+744	73,145,252,141,2,68,27,219,213	Dragón Zenithia	Trueno sagrado	Dios del trueno			Zenith Dragon
+102	71,135,202,32,217,219,102,1,212	Bestias	Aniquilación titánica	Crítico garantizado	(Dientecillos + Dientecillos) + (Dientecillos + Dientecillos)		Great Sabrecat
+103	71,8,186,32,217,219,250,1,212	Bestias	Llamarada demoníaca	Crítico garantizado			Striking sabercat
+104	71,109,181,39,188,220,251,1,200	Oscuridad	Prisión gélida	Crítico garantizado			Dark sabercat
+105	71,36,135,229,26,5,143,132,15	Rayo	Juicio divino	Exterminador de demonios	Gargoespadachín + Ajolote furioso		Tantamount
+106	71,38,135,108,117,5,113,19,220	Luz	Juicio divino	Exterminador de demonios			Equinox
+107	71,38,147,200,192,6,219,108,185	Poder divino	Juicio divino	Exterminador de demonios			Godsteed
+545	71,33,135,108,117,5,113,19,220	Luz	Aniquilación titánica	Exterminador de demonios			Phantomount
+881	71,38,136,108,4,68,132,214,219	Poder divino SP	Trueno sagrado	A veces, resurrección automática			Alcion
+108	71,141,175,1,17,188,113,192,110	Niebla negra	Danza bendita	Exterminador de muertos vivientes	Dientecillos + Dralegre		Guardavaark
+109	71,8,208,1,220,37,114,189,173	Veneno	Prisión gélida	Exterminador de muertos vivientes			Haardvark
+110	71,130,76,1,145,188,155,174,229	Poder normal	Trueno sagrado	Exterminador de muertos vivientes			Silver hardvaark
+111	70,479,17,1,133,212,141,222,34	Bestias	Aniquilación titánica	Contra las cuerdas	Hipogladiador + Bambuleo		Hammerhood
+112	70,13,261,141,1,212,140,12,228	Bestias	Tempestad aérea	Contra las cuerdas			Brownie
+113	70,174,26,3,195,212,17,12,222	Bestias	Llamarada demoníaca	Contra las cuerdas			Spiked Clubber
+114	70,482,145,141,189,212,140,224,171	Niebla negra	Prisión gélida	Contra las cuerdas			Special brownie
+115	70,176,112,1,118,221,102,82,12	Bestias	Llamarada demoníaca	Contra las cuerdas	Limo + Cebolloso		Spiked Hare
+117	70,197,130,1,26,221,144,137,172	Bestias	Aniquilación titánica	Contra las cuerdas			Bunnicorn
+116	70,228,26,2,222,221,118,106,10	Rayo	Trueno sagrado	Contra las cuerdas			Golden hare
+144	71,201,10,109,132,220,145,39,216	Oscuridad+	Prisión gélida	Contra las cuerdas			Dirty Bunny
+119	71,184,12,140,2,159,216,172,171	En obras	Tempestad aérea	Exterminador de criaturas salvajes			Mischievous Mole
+120	71,184,26,2,222,159,17,173,228	En obras	Llamarada demoníaca	Exterminador de criaturas salvajes			Mad Mole
+548	71,184,12,140,2,159,216,172,171	En obras	Llamarada demoníaca	Tipo duro			Maniacal mole
+121	71,474,105,1,35,238,250,144,178	Aliento gélido	Trueno sagrado	Exterminador de criaturas salvajes	Sanguinino + Jinete de pez		Powie Yowie
+122	71,474,104,1,34,238,250,144,177	Aliento ígneo	Aniquilación titánica	Exterminador de criaturas salvajes			Sweaty yeti
+123	71,474,12,1,26,238,250,144,184	Bestias	Tempestad aérea	Exterminador de criaturas salvajes			Sasquash
+124	71,474,118,1,104,192,250,114,184	Inspiración	Llamarada demoníaca	Exterminador de criaturas salvajes			Yellow Bellow
+125	71,40,11,142,143,23,88,1,236	Sanador	Tempestad aérea	Tipo duro	Dralegre + Gallitoro dormilón		Orc
+126	71,40,16,184,143,23,118,1,87	Sanador	Prisión gélida	Tipo duro			Orc king
+127	71,40,14,184,142,23,68,1,89	Poder normal	Trueno sagrado	Tipo duro			Orc chieftain
+128	70,205,201,1,185,24,35,132,217	Hielo	Danza bendita	Paso espejo permanente			Jailcat
+129	70,118,117,1,185,24,205,132,217	Debilitador	Danza bendita	Paso espejo permanente			Candy Cat
+130	70,118,241,176,185,24,205,132,191	Debilitador	Danza bendita	Paso espejo permanente			Terror tabby
+131	70,30,201,1,132,24,205,185,217	Fuego+	Danza bendita	Paso espejo permanente			Prism puss
+132	70,474,201,68,3,136,251,89,235	Poder pequeño	Trueno sagrado	Exterminador de limos			Splatypunk
+133	70,474,118,9,187,18,251,81,230	Debilitador	Aniquilación titánica	Exterminador de limos		Discrepancia · editor → hoja Defensa 1200 → 1250	Splatypunk
+134	70,474,134,216,211,18,251,220,221	Rayo+	Tempestad aérea	Exterminador de limos			Crack billed platypunk
+135	70,474,134,211,218,18,251,16,242	Tierra	Llamarada demoníaca	Exterminador de limos	Mosca cadáver + Burbujilimo metálico		Snoozey platypus
+136	70,140,184,135,2,192,250,118,186	Poder pequeño	Tempestad aérea	Superánimo	Coricoco antidefensa + Maquipájaro		Great Sabercub
+137	70,140,8,135,2,192,250,141,186	Bestias	Llamarada demoníaca	Superánimo	Pinchumbo + Bambuleo		Striking Sabercub
+536	70,140,184,135,2,192,250,118,186	Tierra	Ultracuración	Superánimo	Aguzanieves + Aguzanieves		Dark sabercub
+138	71,40,147,1,119,211,16,219,230	Sanador	Ultracuración	Protección misteriosa			Ewwwnicorn
+537	71,147,40,1,119,211,16,219,230	Sanador	Ultracuración	Protección misteriosa			Twilightmare
+139	71,147,106,1,185,211,16,219,203	Rayo	Ultracuración	Protección misteriosa			Mythsteed
+140	73,106,239,109,2,212,253,154,37	Poder giga	Trueno sagrado	Sin defensa			Leon byblos
+141	73,109,12,141,213,243,26,220,212	Basagrande	Llamarada demoníaca	Sin defensa			Tyrant basagrande
+142	71,201,10,17,132,136,145,105,26	Bestias	Tempestad aérea	Contra las cuerdas	Zombi errante + Champilimo		Robber Rabbit
+143	71,201,145,140,132,136,21,89,174	Inspiración	Llamarada demoníaca	Contra las cuerdas			Wild Chappy
+118	70,118,26,106,132,192,113,115,116	Inspiración	Prisión gélida	Contra las cuerdas			Queenly hare
+145	72,134,209,146,190,152,12,102,242	Viento	Llamarada demoníaca	Ultrarresistente			Naumnaborg
+146	72,134,209,4,210,152,12,32,216	Viento+	Trueno sagrado	Ultrarresistente			Elephant king
+147	72,134,209,4,218,152,144,190,212	Bestias+	Tempestad aérea	Ultrarresistente	Luis Candelas + Lima corrupta		Evil-Ganesh
+148	71,184,205,1,190,144,229,24,82	Sueño	Trueno sagrado	Mirada hipnótica			Dream Eater
+149	71,176,205,3,218,188,229,24,82	Sueño	Tempestad aérea	Mirada hipnótica	Champilimo + Champilimo		Incubus
+150	71,176,205,218,4,37,89,25,187	Sueño	Prisión gélida	Mirada hipnótica			Nightmare
+151	70,16,194,9,155,5,82,187,113	Aliento ígneo	Milagro de la galaxia	Hechizo crítico garantizado			Big Hat
+153	70,11,201,41,104,5,194,192,219	Aliento ígneo	Milagro de la galaxia	Hechizo crítico garantizado			Swinebrero
+154	70,11,223,3,218,211,194,192,28	Viento	Milagro de la galaxia	Hechizo crítico garantizado			Oinkmeister
+155	72,172,145,184,200,210,250,187,3	Purrgatroyd	Tempestad aérea	Superevasión			Cat liberio
+156	72,26,172,2,216,212,8,217,224	Gullray	Llamarada demoníaca	Superevasión			Phantom Galray
+157	71,144,112,2,132,228,110,12,223	Gallitoro dormilón	Tempestad aérea	Contra las cuerdas	Orco + Mantis verde		Bullfinch
+158	71,144,133,2,224,212,8,174,154	Poder normal	Prisión gélida	Contra las cuerdas	Murciencanto + Cabo cadáver		Buffalo Wing
+159	71,144,133,3,224,136,174,217,154	Bestias+	Llamarada demoníaca	Contra las cuerdas			Bulldozer
+160	70,132,10,3,32,22,39,194,117	Oscuridad	Ultracuración	Superevasión			Dracky
+161	70,132,11,3,227,211,183,142,147	Sueño	Ultracuración	Superevasión			Drackolyte
+162	70,132,16,3,157,22,32,117,227	Viento	Ultracuración	Superevasión			Drackmage
+163	70,132,14,157,227,22,1,217,28	Viento+	Ultracuración	Superevasión			Drackymage
+164	71,30,132,207,41,5,88,219,100	Fuego	Caída infernal	Superevasión			Firebird
+165	71,35,132,207,41,5,176,186,112	Aliento gélido	Caída infernal	Superevasión			Snowbird
+166	71,132,41,10,213,219,1,233,221	Aliento radiante	Caída infernal	Superevasión			Hybird
+167	71,132,39,200,30,213,100,28,32	Fles funesto	Supermaldición	Exterminador de corruptos			Delta Hraesvelgr
+170	71,118,34,202,140,156,8,1,228	Aliento ígneo+	Llamarada demoníaca	Aura de desesperación			War gryphon
+169	71,145,118,180,32,156,115,1,227	Viento+	Tempestad aérea	Aura de desesperación			Gryphon
+168	71,100,104,200,218,136,11,1,30	Fuego+	Trueno sagrado	Aura de desesperación			Jamirus
+171	71,118,109,180,218,156,227,1,188	Oscuridad+	Prisión gélida	Aura de desesperación			Galbatross
+172	71,132,102,112,115,210,19,1,39	Viento	Llamarada demoníaca	Superevasión	Gólem + Corninejo		Gargoyle
+173	71,132,32,115,181,210,19,1,226	Oscuridad	Aniquilación titánica	Superevasión			Hawk Man
+174	71,132,32,102,210,136,10,1,8	Viento+	Tempestad aérea	Superevasión			Goregoyle
+175	71,132,39,109,210,136,10,1,226	Oscuridad+	Prisión gélida	Superevasión			Black Goyle
+176	71,12,15,1,175,192,110,145,135	Tierra	Milagro de la galaxia	Superánimo	Gordisaurio + Dientecillos		Bludgerigar
+177	71,12,10,1,156,192,132,135,145	Tierra	Milagro de la galaxia	Superánimo		Discrepancia · editor → hoja PM 780 → 700	Grudgerigar
+178	71,12,109,2,156,193,177,217,157	Oscuridad+	Milagro de la galaxia	Superánimo			Paralakeet
+179	71,173,132,142,3,20,250,141,236	Purificador	Ultracuración	Superregeneración de PM			Chimaera
+180	71,173,132,142,143,25,250,153,8	Luz	Ultracuración	Superregeneración de PM			Hocus chimaera
+181	71,15,132,143,3,192,250,229,156	Luz+	Ultracuración	Superregeneración de PM			Cosmic chimeara
+182	71,15,132,2,41,20,250,228,32	Rayo	Ultracuración	Superregeneración de PM			Lunar chimaera
+183	71,132,188,135,1,40,117,102,153	Curalotodo	Gracia de Yggdrasil	Viento contrario permanente	Astrodúo + Pez colgador		Hades Condor
+184	71,132,207,2,188,42,19,141,32	Curalotodo	Gracia de Yggdrasil	Viento contrario permanente			Garuda
+185	71,132,188,207,232,42,25,141,226	Curalotodo	Gracia de Yggdrasil	Viento contrario permanente			Elysium bird
+186	71,188,207,3,141,42,19,32,219	Curalotodo	Gracia de Yggdrasil	Viento contrario permanente			Phoenix
+187	73,221,36,108,2,214,250,244,219	Poder giga	Juicio divino	Exterminador de criaturas prodigiosas			Empyrea
+188	73,11,89,3,143,221,250,219,15	Pajarracos divinos	Juicio divino	Exterminador de criaturas prodigiosas			Great Empyrea
+189	73,40,132,219,2,221,250,245,213	Ramia	Juicio divino	Exterminador de criaturas prodigiosas	Pajarracos divinos + Estarkito		Ramia
+191	71,135,104,3,188,238,21,220,8	Aliento ígneo+	Prisión gélida	Viento contrario permanente			Terrorhawk
+190	71,135,104,3,185,238,108,16,219	Pavo prisma	Trueno sagrado	Viento contrario permanente			Prism peacock
+192	71,135,34,3,119,238,41,13,213	Aliento ígneo+	Llamarada demoníaca	Viento contrario permanente			Bird of terrordise
+193	71,132,195,2,181,226,19,188,116	Niebla negra	Caída infernal	Contra las cuerdas	Trío limoso + Maquipájaro		Deadly Dodo
+194	71,132,116,2,181,226,20,118,189	Niebla blanca	Caída infernal	Contra las cuerdas			Mad Mallard
+195	71,132,195,181,4,226,18,102,188	Niebla roja	Caída infernal	Contra las cuerdas			Perky pelican
+790	70,100,105,3,41,190,201,194,185	Munchie	Gracia de Yggdrasil	Protección misteriosa			Munchie
+713	70,118,117,1,14,240,108,11,229	Debilitador	Gracia de Yggdrasil	Exterminador de dragones	Corniliebre + Calamarín		Boring bug
+750	70,241,194,191,2,155,14,79,137	Potenciador	Milagro de la galaxia	Exterminador de dragones			Scaraburrower
+861	71,175,144,2,119,233,196,171,34	Don Topo	Gracia de Yggdrasil	Tentación			Don Mole
+737	71,140,228,239,2,141,195,173,216	Poder normal	Milagro de la galaxia	Crítico garantizado			Red Squirrel
+773	71,234,113,2,215,42,117,245,214	Poder normal	Tempestad aérea	Crítico garantizado			Blue minx
+774	71,140,178,1,187,214,137,197,42	Poder normal	Aniquilación titánica	Crítico garantizado			Snaily tail
+743	70,196,42,25,27,197,261,234,214	Debilitador	Danza bendita	Paso espejo permanente			Boppin' Badger
+781	70,132,102,188,5,244,28,19,232	Viento	Danza bendita	Paso espejo permanente			Badja
+562	70,158,5,0,0,0,102,75,32	Potenciador	Danza bendita	Paso espejo permanente			Bling badger
+757	72,223,133,1,200,21,478,141,145	Sacrificio	Tormenta de rayos	Contra las cuerdas	Murciencanto + Columna bailona		Phantaseyes
+824	72,107,140,1,232,226,203,235,37	Gravedad	Milagro de la galaxia	Contra las cuerdas			Eyevory-tusk-tusk
+836	71,140,104,1,200,174,250,232,19	Bestias+	Tormenta de rayos	Crítico garantizado			Stripes
+820	71,133,480,188,136,120,3,145,210	Valor	Tempestad aérea	Corte de hierro			Goresby-Purrviss
+852	71,480,1,144,106,224,188,36,210	Excalipurr	Aniquilación titánica	Corte de hierro			Excalipurr
+822	71,204,140,1,186,478,17,144,212	Niebla negra	Tormenta de rayos	Sin defensa			Goreham-Hogg
+853	71,140,478,113,178,204,17,144,212	Hammibal	Tormenta de rayos	Sin defensa			Hammibal
+732	72,105,251,1,100,208,30,89,38	Marquis de Léon	Tempestad aérea	Sin defensa			Marquis de Lèon
+769	72,200,3,173,26,210,113,144,239	Bestias	Tormenta de rayos	Crítico garantizado			Bullion
+770	72,33,140,5,228,157,142,102,109	Marquis de Léon	Supermaldición	Sin defensa			Grave Digger
+772	71,13,27,1,104,182,111,207,40	Bestias	Tormenta de rayos	Crítico garantizado			Revaulting horse
+837	71,115,171,2,32,180,102,145,235	Bestias+	Tormenta de rayos	Crítico garantizado			Kon the knight
+714	74,134,200,3,145,212,250,479,210	Patxi	Aniquilación titánica	Ultrarresistente			Bjorn
+872	70,134,23,203,212,5,133,145,215	Patxi	Gracia de Yggdrasil	Ultrarresistente			Rebjorn
+733	72,244,250,3,194,241,28,219,192	Rey sanguinino	Juicio divino	Protección misteriosa			King Sangini
+838	71,132,135,2,140,113,173,19,226	Leopold	Tormenta de rayos	Onda disruptiva suprema			Leopold
+907	70,207,216,223,3,137,186,194,192	Chiu	Aniquilación titánica	Ultrarresistente			
+857	71,223,105,104,5,140,27,159,239	Hielo SP	Tormenta de rayos	Mirada hipnótica			Pudgedevil
+196	71,176,114,2,133,220,118,145,110	Seta macabra	Supermaldición	Esporas misteriosas			Funghoil
+197	71,112,176,1,118,220,23,229,236	Seta macabra	Supermaldición	Esporas misteriosas	Drácogran + Chumbera		Morphean mushroom
+198	71,105,176,207,4,220,146,236,82	Seta macabra	Supermaldición	Esporas misteriosas	Leñasaurio + Gorrino pirujo		Mushroom mage
+199	71,80,133,2,117,214,144,118,236	Naturaleza	Danza bendita	Paso espejo permanente	Bambuleo + Bambuleo		Cactiball
+200	71,80,132,3,214,158,83,145,194	Purificador	Danza bendita	Paso espejo permanente			Fandangow
+201	71,80,133,3,75,214,145,201,176	Naturaleza+	Danza bendita	Paso espejo permanente			Gold Cactiball
+202	71,201,133,105,2,22,183,35,236	Naturaleza	Danza bendita	Exterminador de limos			Ornery onion
+203	71,112,118,3,133,22,183,114,85	Aliento pútrido	Danza bendita	Exterminador de limos			Loathsome leek
+204	71,112,118,117,4,21,183,114,188	Aliento pútrido	Danza bendita	Exterminador de limos	Burbujilimo metálico + Burbujilimo metálico		Brimstone Bulb
+205	72,251,145,1,176,188,19,17,112	Explosión	Caída infernal	Aura de desesperación			Carnivine
+206	72,17,1,133,177,188,251,111,83	Naturaleza	Caída infernal	Aura de desesperación			Mandragore
+207	72,251,145,39,140,25,117,11,182	Oscuridad+	Caída infernal	Aura de desesperación			Venus Guytrap
+208	70,145,189,1,171,137,201,173,216	Poder pequeño	Danza bendita	Paso espejo permanente			Bulby baby
+209	70,140,189,207,4,68,173,9,14	Explosión	Danza bendita	Paso espejo permanente			Nappy baby
+210	70,104,189,171,4,232,173,155,28	Explosión+	Danza bendita	Paso espejo permanente			Fluffy Fur
+211	72,14,236,4,219,147,102,28,233	Espíritu fronda	Gracia de Yggdrasil	Esporas misteriosas	Piraña feroz + Diablomandríl		Leaf Sprite
+212	72,141,109,147,4,19,236,183,188	Guard. árbol osc.	Gracia de Yggdrasil	Esporas misteriosas	(Espíritu fronda + Estrella siniestra) + (Espíritu fronda + Mandrágora)		Darkwood Spirit
+213	72,34,109,3,220,19,30,35,188	Guardián selvát.	Gracia de Yggdrasil	Esporas misteriosas			Jungle Guardian
+214	70,186,113,1,107,193,42,33,103	Naturaleza	Danza bendita	Paso espejo permanente			Woebergine
+215	70,183,33,17,4,193,42,103,146	Poder divino	Danza bendita	Paso espejo permanente			Awebergine
+216	70,183,37,118,147,214,42,117,85	Recuperación PM	Danza bendita	Paso espejo permanente			Ubergine
+219	71,186,118,2,232,155,9,192,117	Agua	Llamarada demoníaca	Protección misteriosa			Crabid
+220	71,186,31,232,4,155,9,229,28	Agua	Prisión gélida	Protección misteriosa			Crabber dabber
+221	71,186,232,2,68,159,246,28,225	Agua+	Tempestad aérea	Protección misteriosa			King Crab
+222	71,186,232,3,68,159,14,225,242	Agua+	Trueno sagrado	Protección misteriosa			Handsome Crab
+223	71,32,83,4,12,221,250,111,177	Envenenador	Supermaldición	Esporas misteriosas			Giant moth
+224	71,83,118,228,4,221,250,132,208	Envenenador	Supermaldición	Esporas misteriosas			Devilmoth
+225	71,118,83,229,4,220,250,132,208	Envenenador	Supermaldición	Esporas misteriosas	Terrorceratops + Lima corrupta		Killer moth
+226	71,208,85,118,4,220,250,132,179	Envenenador	Supermaldición	Esporas misteriosas			Dark Moth
+227	71,132,117,113,2,136,118,196,178	Naturaleza	Tempestad aérea	Exterminador de criaturas salvajes			Green scissors
+228	71,39,204,178,133,136,1,144,226	Poder abisal	Prisión gélida	Exterminador de criaturas salvajes			Black mantis
+229	71,140,204,223,1,136,19,189,8	Viento	Aniquilación titánica	Exterminador de criaturas salvajes			Yellow Sickle
+546	71,132,117,113,2,136,118,196,178	Rayo+	Trueno sagrado	Exterminador de criaturas salvajes	Rocarrisa + Diablomandríl		Rainbow Scissors
+230	71,182,79,2,225,232,230,14,75	Naturaleza	Milagro de la galaxia	Ultrarresistente			Bulletproof beetle
+231	71,182,140,225,2,133,14,187,232	Naturaleza	Milagro de la galaxia	Ultrarresistente	Berenjenarca + Unicornio mítico		Mosquitle Beatle
+232	71,182,35,240,28,145,1,75,232	Hielo	Milagro de la galaxia	Ultrarresistente	Rey elefante + Estarkito		Icicle Beatle
+233	72,117,141,2,179,188,251,110,114	Aragne	Supermaldición	Exterminador de criaturas salvajes			Archnida the Enigma
+234	72,179,1,83,226,188,251,111,133	General Gejura	Supermaldición	Exterminador de criaturas salvajes			Giestlord Gejura
+411	70,201,475,5,137,22,101,183,142	Naturaleza	Danza bendita	Paso espejo permanente			Khalamari kid
+412	70,234,475,201,153,22,31,143,1	Naturaleza	Danza bendita	Paso espejo permanente			Squid kid
+416	71,38,111,2,108,27,83,8,177	Luz	Ultracuración	Superregeneración de PV			Dangler
+417	71,108,116,1,156,27,86,188,181	Luz	Ultracuración	Superregeneración de PV			Fangler
+418	71,38,177,3,111,27,83,206,173	Parálisis	Ultracuración	Superregeneración de PV	Burbujilimo metálico + Gran morsa		Mangler
+419	71,475,3,205,42,214,19,130,187	Agua	Ultracuración	Protección misteriosa			Suckling ocker
+420	71,475,3,132,156,214,208,130,233	Artes acuáticas	Ultracuración	Protección misteriosa			Mother ocker
+422	71,31,108,193,242,22,144,1,154	Agua	Prisión gélida	Exterminador de demonios			Gracolyte
+421	71,31,101,222,217,22,28,1,196	Naturaleza	Tempestad aérea	Exterminador de demonios			Gracos
+423	71,35,105,3,261,22,27,244,214	Hielo	Llamarada demoníaca	Exterminador de demonios			Gracos V
+424	72,475,105,3,215,221,117,23,175	Purificador	Caída infernal	Exterminador de seres materiales			King Squid
+426	72,475,133,1,152,221,188,154,217	Agua+	Caída infernal	Exterminador de seres materiales	Trol robusto + Lima corrupta		Squidzilla
+425	72,475,101,3,261,221,28,23,157	Poder del mar helado	Caída infernal	Exterminador de seres materiales	Planeta osc. c. + Cofre mimético		Tentacular
+430	71,135,204,1,145,31,117,140,171	Naturaleza	Milagro de la galaxia	Contra las cuerdas			Fangfish
+431	71,135,204,1,144,31,117,141,100	Naturaleza	Milagro de la galaxia	Contra las cuerdas			Strangler fish
+432	71,135,133,3,173,31,8,217,174	Naturaleza	Milagro de la galaxia	Contra las cuerdas			Piranian
+433	72,478,202,1,17,75,116,13,174	Poder del mar helado	Milagro de la galaxia	Ultrarresistente			Tuskateer
+434	72,478,202,1,26,75,146,8,154	Hielo	Milagro de la galaxia	Ultrarresistente			Maulrus
+435	72,478,202,1,154,75,141,140,8	Aliento gélido	Milagro de la galaxia	Ultrarresistente	Unicornio mítico + Sapo del desierto		War-rus
+436	71,140,101,2,171,210,228,222,187	Artes acuáticas	Tempestad aérea	Contra las cuerdas			Marine knight
+437	71,140,101,3,156,210,217,204,42	Naturaleza	Trueno sagrado	Contra las cuerdas			Sea cavalier
+443	73,133,88,13,4,243,118,221,42	Agua+	Juicio divino	Aura de desesperación	Trío metálico + Ave fénix		Lleviathan
+444	73,133,81,118,4,243,221,218,175	Naturaleza+	Juicio divino	Aura de desesperación			Stale Whale
+445	73,133,108,235,5,243,132,219,218	Luz	Juicio divino	Aura de desesperación			Pale Whale
+446	70,201,192,4,235,136,80,196,190	Naturaleza	Danza bendita	Superevasión			Pumpoise
+447	70,201,192,3,108,136,38,133,22	Poder divino	Danza bendita	Superevasión			Needlephin
+448	70,83,35,2,229,188,179,111,114	Veneno	Danza bendita	Superevasión			Wild boarfish
+449	70,83,193,3,206,188,234,24,226	Sacrificio	Danza bendita	Superevasión	Gólem de piedra + Gólem de piedra		Pigmalion
+452	73,117,200,23,4,214,16,142,183	Poder giga	Juicio divino	Exterminador de criaturas prodigiosas			Poseidon
+833	71,134,117,3,23,236,34,145,215	Recuperación PM	Gracia de Yggdrasil	A veces, resurrección automática			Cruelcumber
+751	71,188,229,39,4,24,88,195,34	Terror	Gracia de Yggdrasil	A veces, resurrección automática			Scourgette
+738	70,107,118,1,112,241,183,147,191	Terror	Gracia de Yggdrasil	Hechizo crítico garantizado		Discrepancia · editor → hoja Agilidad 680 → 660	Stump chump
+775	70,195,112,1,24,88,191,241,42	Debilitador	Gracia de Yggdrasil	Hechizo crítico garantizado			Stump grump
+736	72,85,250,2,236,229,186,110,114	Veneno	Gracia de Yggdrasil	Esporas misteriosas			Gripevine
+722	70,132,254,135,2,87,145,32,182	Viento	Milagro de la galaxia	Exterminador de bestias			Swarmtrooper
+720	70,141,8,2,144,224,173,232,216	Artes acuáticas	Trueno sagrado	Crítico garantizado			Wooper trooper
+758	70,230,100,207,5,120,216,232,22	Fuego	Tempestad aérea	Crítico garantizado			Axolhotl
+826	70,132,40,2,236,241,234,10,192	Artes acuáticas	Danza bendita	Paso espejo permanente			See urchin
+767	70,132,40,2,236,136,10,15,226	Sanador	Danza bendita	Paso espejo permanente			See angel
+780	72,152,133,4,181,116,137,26,89	Muerte	Tormenta de rayos	Crítico garantizado			Preying manta
+746	72,226,482,197,2,242,132,228,217	Agua	Milagro de la galaxia	Crítico garantizado	Seta hechicera + Limo metálico		Ultraviolent ray
+779	72,28,111,2,224,31,141,20,37	Poder del mar helado	Tormenta de rayos	Crítico garantizado			Incineraytor
+728	71,132,250,2,15,226,32,109,102	Viento	Milagro de la galaxia	Viento contrario permanente			Cyclown
+763	71,133,101,1,20,105,250,12,235	Agua	Milagro de la galaxia	Viento contrario permanente	Carabinero corr. + Limo metálico		Spinchilla
+764	71,17,102,243,4,32,132,205,18	Viento	Milagro de la galaxia	Viento contrario permanente			Whirly girly
+761	71,101,189,3,133,81,200,204,212	Agua	Ultracuración	Exterminador de seres materiales			Mad wave
+727	71,31,28,2,101,243,178,172,189	Artes acuáticas	Ultracuración	Exterminador de seres materiales			Thriller wave
+762	71,189,200,2,20,33,26,234,28	Tierra	Ultracuración	Exterminador de seres materiales			Sand wave
+235	71,40,477,3,141,211,117,110,114	Sanador	Supermaldición	Hechizo crítico garantizado			Lump Wizard
+236	71,179,477,145,17,211,114,10,28	Confusión	Supermaldición	Hechizo crítico garantizado			Lump Shaman
+237	71,40,477,109,118,211,1,153,16	Confusión	Supermaldición	Hechizo crítico garantizado	Gigamazo + Unicornio mítico		Lump Mage
+238	71,39,209,2,143,21,183,222,158	Oscuridad	Caída infernal	Reflejo de técnicas permanente			Silvapithecus
+239	71,109,209,1,143,21,183,189,158	Oscuridad	Caída infernal	Reflejo de técnicas permanente			Batmandrill
+240	71,209,109,1,143,21,183,222,227	Maldición	Caída infernal	Reflejo de técnicas permanente			Pazuzu
+538	71,40,118,3,141,211,117,110,114	Hielo+	Ultracuración	Reflejo de técnicas permanente			Affable Black
+242	72,134,174,1,154,210,187,224,8	Poder mega	Tempestad aérea	Contra las cuerdas	Corniliebre dorada + Nube maligna		Cyclops
+241	72,134,482,1,222,210,174,188,228	Cíclope Gigante	Aniquilación titánica	Contra las cuerdas	Drácola + Unicornio mítico		Gigantes
+243	72,134,108,1,222,219,35,188,115	Luz+	Prisión gélida	Contra las cuerdas			Queen Ferz
+244	72,134,174,8,141,210,154,145,224	Niebla roja	Llamarada demoníaca	Contra las cuerdas			Atlas
+245	73,479,482,2,141,212,188,144,172	Poder giga	Llamarada demoníaca	Tipo duro	(Mazador + Mazador) + (Mazador + Mazador)		Night Clubber
+246	73,479,174,2,140,212,8,145,187	Demonios+	Aniquilación titánica	Tipo duro	(Macero + Macero) + (Macero + Macero)		Hammer Bammer
+247	73,479,172,3,203,212,13,12,145	Demonios	Tempestad aérea	Tipo duro			Baalzack
+248	73,134,173,172,1,212,145,8,230	Demonios	Prisión gélida	Tipo duro			Pruslas
+249	72,482,140,1,200,154,39,23,109	Demonios	Trueno sagrado	Ultrarresistente			Troll
+250	72,134,478,1,241,154,144,235,8	Trol jefe	Tempestad aérea	Ultrarresistente			Boss Troll
+251	72,109,104,1,145,154,141,21,223	Demonios	Aniquilación titánica	Ultrarresistente			Stout Troll
+252	72,109,39,1,141,154,21,208,188	Demonios+	Prisión gélida	Ultrarresistente			Terror Troll
+253	72,134,140,3,141,154,187,8,224	Demonios+	Llamarada demoníaca	Ultrarresistente			Trollciopath
+254	72,34,104,115,180,20,195,1,17	Explosión	Caída infernal	Maestro de la magia			Archdemon
+255	72,34,1,115,180,20,40,143,104	Explosión	Caída infernal	Maestro de la magia			Belial
+256	71,132,157,152,154,25,156,153,155	Poder abisal	Milagro de la galaxia	Superánimo			Gremlin
+257	71,132,155,153,154,25,156,152,157	Oscuridad	Milagro de la galaxia	Superánimo			Grimlin
+258	71,130,1,152,155,24,154,156,137	Oscuridad+	Milagro de la galaxia	Superánimo			Ba'al Zebub
+259	70,132,201,28,25,211,117,219,192	Poder pequeño	Ultracuración	Tentación			Teeny Sanguini
+260	70,132,201,28,2,158,118,219,192	Poder pequeño	Ultracuración	Tentación			Pink Sanguini
+261	70,132,35,201,4,158,219,192,105	Hielo	Ultracuración	Tentación			Snowy Sanguini
+262	70,132,144,28,192,158,175,195,201	Poder pequeño	Ultracuración	Tentación			Genie Sanguini
+539	70,39,16,2,143,21,183,222,158	Oscuridad	Ultracuración	Tentación			Dark Sanguini
+263	71,144,186,13,229,75,20,1,200	Sanador	Gracia de Yggdrasil	Exterminador de muertos vivientes			Masked Crusader
+264	71,144,34,133,88,75,8,1,187	Demonios+	Gracia de Yggdrasil	Exterminador de muertos vivientes			Psycho Crusader
+265	71,144,40,16,133,75,20,1,183	Sanador	Gracia de Yggdrasil	Exterminador de muertos vivientes			Mystic Crusader
+266	71,147,480,3,203,224,207,222,233	Sanador	Llamarada demoníaca	Reflejo de técnicas permanente			Bamboo Priest
+267	71,147,480,3,116,224,118,18,233	Demonios	Tempestad aérea	Reflejo de técnicas permanente			Bamboo Boy
+268	71,147,480,3,116,224,118,196,188	Demonios	Prisión gélida	Reflejo de técnicas permanente			Enma's Envoy
+549	71,192,222,3,203,224,207,190,219	Sanador	Trueno sagrado	Máxima probabilidad de botín			Target Boy
+269	71,147,39,3,118,227,188,198,180	Oscuridad	Supermaldición	Hechizo crítico garantizado			Nightmare Conductor
+270	71,113,3,178,21,227,86,195,202	Demonios	Supermaldición	Hechizo crítico garantizado	Gólem de oro + Silvapitecus		Malicious Maestro
+271	71,39,2,180,21,227,86,142,220	Demonios+	Supermaldición	Hechizo crítico garantizado	Planeta infernal + Aguzanieves		Amodeus
+272	71,495,3,172,141,238,195,184,473	Aliento radiante	Milagro de la galaxia	Máxima probabilidad de reclutar			Galbagorba
+273	71,233,3,172,173,238,184,144,473	Aliento radiante	Milagro de la galaxia	Máxima probabilidad de reclutar			Elemental Pair
+274	71,233,3,13,115,238,144,133,473	Demonios+	Milagro de la galaxia	Máxima probabilidad de reclutar			Double Hitter
+275	71,481,113,2,201,195,100,102,221	Juliante	Danza bendita	Tentación			Mystic Juliante
+276	71,42,481,180,201,197,158,216,214	Pleshauna	Danza bendita	Tentación			Dancer Pleshauna
+277	72,115,477,2,11,211,21,117,180	Hechicera Marine	Supermaldición	Dios de las maldiciones			Shaman Marline
+278	72,221,8,235,133,175,224,192,201	Generala Belinda	Prisión gélida	Sin defensa			Devil Dog Belinda
+279	72,221,11,227,133,177,142,193,201	Generala Brenda	Aniquilación titánica	Sin defensa			Devil Dog Brenda
+280	72,142,143,2,30,212,100,104,118	Zaigas	Caída infernal	Aura de desesperación			Zaigas the Fiend
+281	72,142,143,3,34,212,104,118,240	Zexen	Caída infernal	Aura de desesperación			Zexen the Devil
+282	72,142,140,3,21,212,152,68,241	Jefe Jiggis	Caída infernal	Aura de desesperación			Ziggy the Wicked
+283	73,113,2,132,109,212,252,10,173	Kukulkannibal	Caída infernal	Reflejo de técnicas permanente			Kabalna the Divine
+284	71,100,3,41,210,157,215,12,218	Razerburn	Llamarada demoníaca	Exterminador de muertos vivientes			Guardian Lazuvann
+285	72,239,144,210,2,158,12,224,221	Rey Bermud	Llamarada demoníaca	Onda disruptiva suprema			Belmud the Destroyer
+547	72,118,3,117,200,120,102,226,8	Sueño gélido	Prisión gélida	Dios de las maldiciones			Rinjara the Fiend
+286	71,109,477,239,4,210,187,8,221	Zeldorado	Caída infernal	Corte de hierro			Zeldorado
+287	71,481,2,143,183,159,142,11,227	Bruja Valencia	Danza bendita	Tentación			Enchantress Gretel
+481	71,39,137,3,241,244,132,156,24	Maravillas	Milagro de la galaxia	Mirada hipnótica			Metabode
+726	71,15,39,2,109,241,181,116,226	Oscuridad	Milagro de la galaxia	Contra las cuerdas			Chariot Chappie
+760	71,144,1,140,216,226,176,112,228	Sueño	Supermaldición	Contra las cuerdas			Corrupt carter
+856	71,12,135,1,158,40,224,119,212	Poder abisal	Tormenta de rayos	Superdefensa mágica	Caballo Kon + Estarkito		Demon Overlord
+793	71,38,3,81,140,110,100,11,117	Blackmar	Tormenta de rayos	Superdefensa mágica			Blackmar
+745	70,34,477,2,102,104,16,235,227	Explosión	Danza bendita	Superregeneración de PM			Imp
+778	70,30,477,105,3,18,195,216,191	Infierno	Danza bendita	Superregeneración de PM			Minidemon
+777	70,192,154,153,152,477,155,156,157	Potenciador	Danza bendita	Superregeneración de PM			
+831	71,180,478,17,4,196,89,158,115	Maldición	Tormenta de rayos	Superdefensa mágica			Moosifer
+848	71,143,478,2,34,113,105,11,228	Aliento gélido	Tormenta de rayos	Superdefensa mágica			Barbatos
+849	71,12,478,3,100,191,104,19,41	Aliento ígneo	Tormenta de rayos	Superdefensa mágica			Master moosifer
+715	71,3,104,100,105,108,251,186,141	Explosión	Prisión gélida	Sin defensa			Demon at arms
+752	71,176,111,3,204,140,228,239,119	Sueño	Aniquilación titánica	Sin defensa			Hell gladiator
+754	71,208,27,2,100,210,8,223,232	Infierno	Prisión gélida	Sin defensa			Loss leader
+753	71,144,480,3,102,135,251,89,210	Aplastagigantes	Tempestad aérea	Sin defensa			Dhuran
+821	71,11,477,1,113,112,142,158,32	Niebla roja	Supermaldición	Sobrecarga			Hootingam-Gore
+854	71,11,1,102,109,477,142,158,172	Pajarraken	Supermaldición	Sobrecarga			Fowleye
+712	70,473,260,1,207,194,252,26,216	Poder pequeño	Danza bendita	Superánimo			Conklave
+841	70,201,185,3,219,473,252,192,194	Curalotodo	Danza bendita	Superánimo			Conkettes
+865	70,488,473,1,207,194,252,26,487	Miniclán Alefgrado	Danza bendita	Superánimo			
+866	70,490,473,1,207,194,252,26,489	Miniclán Aliahan	Danza bendita	Superánimo		Rasgos de la ficha del juego por ID.	Conklave III
+867	70,492,473,1,207,194,252,26,491	Miniclán Zenith	Danza bendita	Superánimo			Conklave IV
+868	70,484,473,1,207,194,252,26,485	Miniclán Trodain	Danza bendita	Superánimo			
+906	71,132,110,2,477,211,142,196,18	Brass	Supermaldición	Milagro de la isla de Dermline			Brass
+288	71,179,188,2,37,21,200,113,117	No muertos	Caída infernal	Tipo duro	Calamarcito + Pez colgador		Putrefido
+289	71,133,118,3,21,220,8,188,181	No muertos	Caída infernal	Tipo duro	Hiedra carnívora + Jinete de pez		Rottenweiler
+290	71,133,39,181,239,19,188,3,172	No muertos+	Caída infernal	Tipo duro	Esqueleto soldado + Rape eléctrico		Bullmustiff
+291	70,132,115,1,39,220,109,21,191	No muertos	Caída infernal	Superevasión	Orco + Dralegre		Skullbat
+292	70,132,115,1,86,220,19,195,209	Maldición	Caída infernal	Superevasión	Murciélago óseo + Familia limosa		Charmbat
+293	70,132,115,3,227,220,21,11,183	Confusión	Caída infernal	Superevasión	Pato volador + Planeta oscuro		Skelebat
+294	70,132,30,3,113,227,115,143,209	Terror	Caída infernal	Superevasión	Gigamazo + Sapo del desierto		Corpsebat
+295	70,132,32,3,115,220,143,21,227	Poder de la tormenta	Caída infernal	Superevasión			Swooperior
+296	71,35,28,229,2,193,146,188,198	Infierno	Caída infernal	Exterminador de dragones			Skelegon
+297	71,35,146,202,4,193,188,133,217	Hielo	Caída infernal	Exterminador de dragones			Drakenstein
+298	71,35,221,133,4,193,188,220,180	Aliento gélido	Caída infernal	Exterminador de dragones			Dragon Zombie
+299	71,133,145,202,2,181,251,21,8	No muertos+	Caída infernal	Exterminador de dragones			Bones of Baramos
+300	71,39,476,109,2,227,143,18,191	Oscuridad	Caída infernal	Hechizo crítico garantizado	Cabo cadáver + Cabo cadáver		Tortured Soul
+301	71,32,476,102,4,227,18,11,211	Viento+	Caída infernal	Hechizo crítico garantizado	Rey orco + Mariposa diabólica		Wight Priest
+302	71,147,476,1,100,227,30,16,229	No muertos	Caída infernal	Hechizo crítico garantizado			Wight King
+303	71,109,476,240,211,227,147,209,188	Oscuridad+	Caída infernal	Hechizo crítico garantizado			Wight Emperor
+304	70,79,157,1,147,227,132,235,32	Sueño gélido	Danza bendita	Dios de las maldiciones	Mantis verde + Fangal oscuro		Whipped Scream
+305	70,179,157,1,21,227,118,208,235	Veneno	Danza bendita	Dios de las maldiciones	Trol + Cabo cadáver		Spoilt Scream
+306	70,157,1,235,22,147,8,133,246	Tierra	Danza bendita	Dios de las maldiciones	Limo rey + Nube maligna		Eyes Scream
+307	71,12,178,1,140,19,113,145,211	No muertos	Prisión gélida	Superregeneración de PV			Skeleton
+308	71,177,118,1,107,19,88,186,111	Poder normal	Prisión gélida	Superregeneración de PV	Gran pelícano + Burbujilimo metálico		Skeleton Soldier
+309	71,180,118,3,154,19,141,186,115	No muertos+	Prisión gélida	Superregeneración de PV			Dark Skeleton
+310	71,85,114,2,8,134,21,141,188	No muertos	Caída infernal	A veces, resurrección automática	Quimera + Pez colgador		Walking Corpse
+311	71,179,114,3,220,134,21,188,192	Aliento pútrido	Caída infernal	A veces, resurrección automática			Corpse Corpora
+312	71,112,118,1,152,23,86,220,8	Aliento pútrido	Caída infernal	A veces, resurrección automática			Ghoul
+313	71,118,85,3,21,134,188,115,176	Aliento pútrido	Caída infernal	A veces, resurrección automática			Mad Smith
+314	70,132,476,2,156,21,117,105,115	Fantasma	Caída infernal	Dios de las maldiciones	Dracolimo + Bambuleo		Ghost
+315	70,132,476,3,157,21,186,195,221	Recuperación PM	Caída infernal	Dios de las maldiciones	Festejino + Alma torturada		Spitegeist
+316	70,132,476,2,156,21,117,16,221	Recuperación PM	Caída infernal	Dios de las maldiciones	Diablomandríl + Diablomandríl		Fightgeist
+320	72,178,84,155,5,193,195,235,113	Inacción	Caída infernal	Dios de las maldiciones			Magma Bubble
+319	72,179,85,4,114,193,118,195,208	Globo tóxico	Caída infernal	Dios de las maldiciones	(Manto de magma + Manto de magma) + (Manto de magma + Manto de magma)		Scum Bubble
+317	72,30,118,1,180,21,115,100,188	Ánima Mammon	Caída infernal	Dios de las maldiciones	(Globo tóxico + Globo tóxico) + (Globo tóxico + Globo tóxico)		Mammon
+318	72,179,85,3,21,193,117,195,188	Vórtice impuro	Caída infernal	Dios de las maldiciones			Dirty Bubble
+321	71,133,141,1,175,21,472,118,143	Poder volcánico	Caída infernal	Crítico garantizado	Lima + Íncubo		Discombombulat
+322	71,133,143,2,229,21,32,38,189	Viento	Caída infernal	Crítico garantizado	Drácogran + Planeta oscuro		Zepling
+323	71,143,189,133,155,75,34,35,8	Hielo	Caída infernal	Crítico garantizado			Healium Balloon
+324	71,143,189,102,229,75,132,1,104	Hielo+	Caída infernal	Crítico garantizado	Globo tóxico + Diablomandríl		Li'l Whizzer
+325	71,238,476,140,172,210,207,188,221	Oren espectral	Prisión gélida	Tipo duro			Calamity Blade Oren
+326	71,238,476,141,173,145,188,220,210	General lunar	Llamarada demoníaca	Tipo duro			Moonlight Shogun
+438	70,140,110,2,175,193,191,21,115	Terror	Caída infernal	Dios de las maldiciones	Fangal oscuro + Dralegre		Frightbait
+439	70,140,202,3,181,193,116,21,8	Terror	Caída infernal	Dios de las maldiciones	Dient. sable osc. + Heraldo de Enma		Dread Herring
+731	70,473,110,4,8,194,38,175,234	Hipnotizador	Ultracuración	Superánimo			Mud hand
+768	70,194,130,86,180,115,230,235,190	Terror	Danza bendita	Superánimo			Blood Hand
+721	71,39,145,115,1,225,250,88,180	Terror	Supermaldición	Dios de las maldiciones			Shadow
+759	71,116,19,1,41,88,105,188,220	Pesadilla	Supermaldición	Dios de las maldiciones			Silhouette
+832	71,476,144,26,2,116,175,13,110	Muerte	Supermaldición	Dios de las maldiciones			Bone baron
+850	71,476,146,1,41,198,186,14,241	Pesadilla	Supermaldición	Dios de las maldiciones			Night rider
+563	71,476,5,133,0,0,21,116,118	Pesadilla	Supermaldición	Dios de las maldiciones			Shadow noble
+791	71,26,194,3,210,120,221,141,188	Capitán Cuervo	Prisión gélida	Dios de las maldiciones			Captain crow
+855	71,142,40,2,220,211,477,198,158	Purificador	Supermaldición	Sobrecarga			Necromancer
+152	70,11,208,82,157,5,183,230,219	Gravedad	Milagro de la galaxia	Hechizo crítico garantizado	Cómoda mimética + Cabo cadáver		Hog Hat
+327	71,472,184,3,230,75,116,34,222	Dinamita	Llamarada demoníaca	A veces, milagro estelar			Rockbomb
+328	71,189,230,3,225,75,38,222,108	Dinamita	Gracia de Yggdrasil	A veces, milagro estelar	(Rocobomba + Rocobomba) + (Rocobomba + Rocobomba)		Bomboulder
+329	71,189,173,1,108,223,181,38,145	Dinamita	Milagro de la galaxia	A veces, milagro estelar	(Petrobomba + Petrobomba) + (Petrobomba + Petrobomba)		Grinade
+330	71,189,180,4,155,217,209,145,115	Maldición	Supermaldición	A veces, milagro estelar			Droll Roller
+331	73,38,207,2,108,75,219,159,203	Poder divino	Tormenta de rayos	Superdefensa mágica			Spitnik
+332	73,39,209,3,109,75,220,158,21	Poder abisal	Tormenta de rayos	Superdefensa mágica			Dark Star
+333	73,137,38,158,107,228,202,39,191	Oscuridad	Tormenta de rayos	Superdefensa mágica	Cabeza punz. c. + Lima corrupta		Solaris
+334	70,141,181,1,26,232,112,116,229	Materiales	Supermaldición	Crítico garantizado			Cannibox
+335	70,140,89,2,135,232,116,181,217	Cofre mimético	Supermaldición	Crítico garantizado			Mimic
+336	70,181,141,3,135,232,116,118,228	Materiales	Supermaldición	Crítico garantizado			Pandora's Box
+337	71,12,478,1,230,158,146,133,212	Materiales	Milagro de la galaxia	Tensión alta	Acelesaurio + Jinete de pez		Golem
+338	71,117,37,12,1,158,118,202,107	Potenciador	Milagro de la galaxia	Tensión alta			Gold Golem
+339	71,12,145,140,155,188,9,225,158	Poder normal	Milagro de la galaxia	Tensión alta	Fantasma infernal + Dralegre moteado		Stone Golem
+340	71,35,12,240,155,158,14,117,75	Hielo+	Milagro de la galaxia	Tensión alta	Doble devorador + Nube maligna		Ice Golem
+540	71,12,117,1,230,158,146,133,212	Materiales	Ultracuración	Tensión alta			Coalem
+341	71,207,107,2,103,210,232,9,26	Armadura inquieta	Tempestad aérea	Tipo duro	Gremlin + Maquipájaro		Restless Armour
+342	71,144,109,3,154,188,8,133,210	Armadura inquieta	Prisión gélida	Tipo duro			Infernal Armour
+343	71,13,117,1,115,210,188,75,112	Armadura inquieta	Aniquilación titánica	Tipo duro			Lethal Armour
+344	71,13,1,140,154,188,8,210,224	Materiales+	Trueno sagrado	Tipo duro			Blight Armour
+345	71,144,143,2,17,225,109,191,33	Materiales	Tempestad aérea	Exterminador de dragones	Trol jefe + Lagarto ígneo		Rubanka
+346	71,191,142,3,17,225,250,34,105	Hielo+	Aniquilación titánica	Exterminador de dragones	Ave fénix + Amodeus		Hell Catcher
+347	71,115,180,3,229,225,250,202,188	Potenciador	Trueno sagrado	Exterminador de dragones	Llamorada + Espectro pend.		Baron Knight
+348	71,79,28,2,144,194,117,88,75	Materiales	Danza bendita	Paso espejo permanente	Chacal pútrido + Corninejo		Prancing Pillar
+349	71,79,14,3,118,194,145,75,183	Materiales	Danza bendita	Paso espejo permanente	Cenagal mimético + Dralegre moteado		Cavorting Column
+350	71,79,75,3,214,194,145,183,196	Materiales+	Danza bendita	Paso espejo permanente	Perla dorada + Burbujilimo metálico		Colonnade of Column
+351	71,79,133,3,172,188,183,159,214	Materiales+	Danza bendita	Paso espejo permanente			Copper Column
+352	73,100,109,1,11,220,118,189,75	Poder abisal	Tormenta de rayos	Superdefensa mágica			Mourning Moon
+353	73,109,3,11,75,220,118,17,39	Oscuridad	Tormenta de rayos	Superdefensa mágica			Gloomy Globe
+354	73,100,3,11,75,197,26,30,232	Poder volcánico	Tormenta de rayos	Superdefensa mágica			Mars Mug
+355	71,30,132,18,4,188,11,172,100	Fuego	Danza bendita	Exterminador de limos			Dancing Flame
+356	71,35,132,20,4,188,16,172,105	Hielo	Danza bendita	Exterminador de limos			Frostburn
+357	71,36,132,26,4,188,15,172,106	Poder de la tormenta	Danza bendita	Exterminador de limos			Green Glow
+358	71,41,132,3,19,241,118,234,191	Aliento pútrido	Danza bendita	Exterminador de limos			Propane Man
+359	71,179,114,2,115,107,208,21,33	Veneno	Ultracuración	Exterminador de seres materiales			Mudraker
+360	71,180,115,2,117,107,209,229,86	Maldición	Ultracuración	Exterminador de seres materiales	Huevo pasado + Íncubo		Bogman
+361	71,177,111,2,118,107,206,83,220	Parálisis	Ultracuración	Exterminador de seres materiales	Limo concha + Alma torturada		Jellyman
+362	71,100,229,134,230,25,30,240,155	Poder volcánico	Ultracuración	Exterminador de seres materiales			Magman
+363	71,101,229,134,230,25,31,240,86	Agua	Ultracuración	Exterminador de seres materiales			Seasludge
+364	71,132,32,2,102,226,105,20,213	Aliento gélido	Tormenta de rayos	Viento contrario permanente	Morsquetero + Pez colgador		Cumaulus
+365	71,132,34,3,104,213,38,197,108	Aliento ígneo	Tormenta de rayos	Viento contrario permanente			Hell Nino
+366	71,132,35,3,105,226,10,84,213	Aliento gélido	Tormenta de rayos	Viento contrario permanente			Freezing Fog
+367	71,132,41,3,118,188,229,88,209	Aliento pútrido	Tormenta de rayos	Viento contrario permanente	Limo metálico + Limo metálico		Demon Cloud
+368	73,133,119,2,192,33,171,75,241	Luz+	Gracia de Yggdrasil	Ultrarresistente			Balhib
+369	73,133,135,174,207,33,204,205,206	Hielo	Gracia de Yggdrasil	Ultrarresistente			Bilhaw
+370	73,133,113,158,207,159,140,20,204	Niebla blanca	Gracia de Yggdrasil	Ultrarresistente			Holy Baron
+371	73,133,478,207,4,193,8,102,141	Inacción	Gracia de Yggdrasil	Ultrarresistente			Emeraldon
+372	73,133,100,207,204,193,224,3,243	Fuego	Gracia de Yggdrasil	Ultrarresistente			Astaroth
+373	70,89,132,2,106,42,36,171,75	Viento	Tormenta de rayos	Exterminador de bestias			Mecha-Mynah
+374	70,89,132,3,102,141,171,75,201	Poder de la tormenta	Tormenta de rayos	Exterminador de bestias	Fangal ardiente + Jinete de pez		Clockwork Cuckoo
+375	70,89,75,240,4,201,171,187,79	Viento	Tormenta de rayos	Exterminador de bestias			Robo-Robin
+376	70,89,30,3,100,136,260,158,197	Fuego	Tormenta de rayos	Exterminador de bestias	Dracoguerr. inf. + Amodeus		Fabricated Phoenix
+377	71,171,1,145,173,75,172,206,178	Roboarm. guerr.	Aniquilación titánica	Exterminador de limos			Hunter Mech
+541	71,206,3,102,140,75,32,113,223	Máquina de matar	Tempestad aérea	Exterminador de limos			Killing Machine Lite
+378	71,206,3,102,140,75,32,113,223	Máquina de matar	Tempestad aérea	Exterminador de limos			Killing Machine
+379	71,117,3,200,181,75,222,35,223	Máquina de matar	Llamarada demoníaca	Exterminador de limos			Type G
+380	71,174,3,204,222,75,8,187,224	Materiales	Prisión gélida	Exterminador de limos			Robo-Reaper
+381	72,480,3,106,171,75,251,36,217	Materiales+	Trueno sagrado	Exterminador de criaturas prodigiosas			Overkilling Machine
+382	72,158,480,9,26,159,251,13,223	Máq. supermortal	Trueno sagrado	Exterminador de criaturas prodigiosas			Uberkilling Machine
+542	72,113,3,106,171,159,251,36,217	Máq. supermortal	Llamarada demoníaca	Exterminador de limos			Killer Crimson
+383	72,34,3,480,178,159,8,206,223	Máquina de matar	Tempestad aérea	Exterminador de criaturas prodigiosas			Trauminator
+384	72,140,3,204,172,159,8,87,224	Máquina del vacío	Llamarada demoníaca	Exterminador de criaturas prodigiosas			Ultimate Weapon
+385	72,144,3,75,104,159,34,206,210	Máq. supermortal	Aniquilación titánica	Exterminador de criaturas prodigiosas			Mazinger G
+386	72,79,206,1,177,158,109,172,75	Potenciador	Aniquilación titánica	Superdefensa mágica			Metal Dragon
+387	72,140,83,2,75,159,9,158,141	Aliento ígneo	Tormenta de rayos	Superdefensa mágica		Ultragiga desde +50 · rasgo repetido en la fuente. Restauración bloqueada para esa combinación.	Mechan-o-wyrm
+388	72,39,239,2,109,158,181,116,223	Oscuridad	Tormenta de rayos	Superdefensa mágica			Dark Nebula
+389	71,194,230,2,119,212,9,235,224	Materiales	Gracia de Yggdrasil	Superánimo	Maquipájaro + Maquipájaro		Bamboo Soldier
+390	71,194,144,2,172,212,215,27,107	Tierra	Gracia de Yggdrasil	Superánimo	Delfiespín + Champilimo		Lantern Minion
+391	71,195,145,171,4,212,222,119,218	Poder normal	Gracia de Yggdrasil	Superánimo	Armadura letal + Lima corrupta		Bamboo Bully
+392	71,84,207,1,172,153,34,230,178	Explosión	Danza bendita	Superregeneración de PM	Berenjeno + Bebellota		Fondude
+393	71,85,118,1,201,153,208,114,179	Veneno	Danza bendita	Superregeneración de PM	Galbagolba + Corninejo		Funky Feta
+394	71,86,118,1,158,153,209,192,180	Maldición	Danza bendita	Superregeneración de PM			Gross Gorgonzola
+395	71,87,117,1,145,22,27,68,182	Niebla celeste	Danza bendita	Superregeneración de PM			Rainbow Fondude
+396	71,80,144,197,159,221,222,15,158	Potenciador	Tempestad aérea	Superregeneración de PV	Fantasmico + Dralegre		Needleman
+397	71,80,145,3,89,221,8,184,141	Explosión	Aniquilación titánica	Superregeneración de PV	Jinete de limo + Planeta oscuro		Spiked 'Doo
+398	71,80,34,89,4,221,145,158,206	Explosión	Trueno sagrado	Superregeneración de PV			Voodoo Doll
+399	71,88,135,3,42,220,235,222,217	Muerte	Supermaldición	Máxima probabilidad de botín	Dragón verde + Corninejo		Horrordrobe
+400	71,88,135,3,143,220,215,175,42	Muerte	Supermaldición	Máxima probabilidad de botín			Pandora's Dress
+401	71,88,147,3,211,219,40,202,227	Pesadilla	Supermaldición	Máxima probabilidad de botín			Royal Armoir
+402	71,118,133,2,181,220,215,132,80	Muerte	Tormenta de rayos	Exterminador de bestias			Chained Darkhood
+403	71,118,133,3,159,220,200,188,181	Pesadilla	Tormenta de rayos	Exterminador de bestias	Caballero clérigo + Dralegre moteado		Bloody Assassin
+404	71,106,133,132,5,221,188,36,21	Poder de la tormenta	Tormenta de rayos	Exterminador de bestias	Frigolimo + Draconio		Booming Thunder
+405	73,174,223,2,228,210,21,222,217	Autómata Urubea	Tormenta de rayos	Exterminador de corruptos	Espíritu fronda + Espectro pend.		Totem of Urubea
+406	72,109,227,3,217,220,21,14,86	Machoscuro	Supermaldición	Exterminador de corruptos	Cangrejo cósmico + Hachasaurio		Doom Groom
+407	72,101,3,21,188,232,224,9,202	Guardián abisal	Supermaldición	Exterminador de corruptos			Defender of the depths
+735	71,477,132,2,35,227,11,105,21	Pesadilla	Ultracuración	Maestro de la magia			Wraithwand
+771	71,477,105,190,4,196,117,110,41	Pesadilla	Supermaldición	Maestro de la magia			Dreadstaff
+730	71,140,133,2,8,187,14,478,75	Materiales	Ultracuración	Ultrarresistente			Living statue
+765	71,238,478,75,187,120,140,141,223	Materiales	Tormenta de rayos	Ultrarresistente			Stone guardian
+766	71,174,225,200,240,121,228,478,134	Materiales	Tormenta de rayos	Ultrarresistente			Great keeper
+776	71,14,79,2,215,134,142,155,198	Materiales	Supermaldición	Hechizo crítico garantizado			Dirty Dogu
+742	71,118,117,2,232,225,145,171,191	Inspiración	Supermaldición	Hechizo crítico garantizado			Pocus Puppet
+725	73,134,174,207,3,482,204,21,223	Ruina	Aniquilación titánica	Ultrarresistente			Ruin
+734	73,79,134,3,106,225,141,20,32	Azimuthia	Ultracuración	Ultrarresistente			Stormsgate Citadel
+825	73,135,206,3,207,205,252,204,217	Sagitarius	Tormenta de rayos	Tipo duro			Sagittar
+862	72,215,224,1,23,68,134,206,75	Terminal Q484	Tormenta de rayos	Sobrecarga			Q484
+492	70,106,90,15,20,136,250,216,1	Corruptos	Ultracuración	Exterminador de limos			Break Slime
+493	70,15,90,4,100,136,18,204,217	Fuego	Ultracuración	Exterminador de limos			Break She-Slime
+494	70,130,91,3,136,188,76,198,217	Explosión	Ultracuración	Exterminador de bestias			Break Metal Slime
+503	72,141,91,200,104,224,100,13,190	Aliento ígneo	Tempestad aérea	Exterminador de dragones			Break Liege Lizard
+504	72,174,91,224,204,159,104,238,213	Viento	Trueno sagrado	Exterminador de dragones			Break Gaia Dragon
+513	72,134,91,4,87,193,172,218,219	Sanador	Gracia de Yggdrasil	Exterminador de dragones			Break Dragrove
+515	72,134,91,239,5,220,16,145,21	Aliento gélido	Gracia de Yggdrasil	Exterminador de dragones			Break Elder Dragrove
+514	72,134,91,100,5,220,133,225,21	Sanador	Gracia de Yggdrasil	Exterminador de dragones			Break Volcanic Dragrove
+524	73,239,91,109,3,212,254,154,37	Poder giga	Llamarada demoníaca	Exterminador de bestias			Break Leon Byblos
+495	71,137,90,143,5,20,251,141,204	Purificador	Ultracuración	Exterminador de bestias			Break Chimaera
+496	71,137,91,173,143,25,251,153,8	Corruptos	Ultracuración	Exterminador de bestias			Break Hocus Chimaera
+497	71,133,91,143,5,192,251,229,156	Luz+	Ultracuración	Exterminador de bestias			Break Cosmic Chimaera
+506	71,104,91,3,188,238,136,172,220	Aliento ígneo+	Prisión gélida	Exterminador de bestias			Break Terrorhawk
+505	71,104,91,4,185,238,108,173,136	Pavo prisma	Trueno sagrado	Exterminador de bestias			Break Prism Peacock
+498	71,118,90,4,232,68,9,193,117	Poder del mar helado	Llamarada demoníaca	Exterminador de criaturas salvajes			Break Crabid
+499	71,31,91,232,4,68,9,14,17	Corruptos	Prisión gélida	Exterminador de criaturas salvajes			Break Crabber Dabber
+500	71,232,91,2,68,159,230,26,225	Poder del mar helado	Tempestad aérea	Exterminador de criaturas salvajes			Break King Crab
+550	73,4,137,140,200,220,250,225,8	Viento	Aniquilación titánica	Máxima probabilidad de levantarse			Break Landwurm
+501	72,104,91,1,222,210,174,188,228	Cíclope Gigante	Aniquilación titánica	Exterminador de demonios			Break Gigantes
+502	72,174,91,8,141,210,81,145,224	Cíclope Gigante	Llamarada demoníaca	Exterminador de demonios			Break Atlas
+525	72,104,91,3,180,20,195,115,191	Explosión	Supermaldición	Exterminador de demonios			Break Archdemon
+507	71,105,91,229,2,193,146,188,227	Hielo	Llamarada demoníaca	Exterminador de muertos vivientes			Break Skelegon
+508	71,221,91,133,4,193,188,220,180	Aliento gélido	Tempestad aérea	Exterminador de muertos vivientes			Break Dragon Zombie
+512	71,145,91,3,89,221,8,80,141	Explosión	Danza bendita	Exterminador de seres materiales			Break Spiked 'Doo
+511	71,104,91,89,4,221,145,80,206	Explosión	Danza bendita	Exterminador de seres materiales			Break Voodoo Doll
+516	73,109,90,1,11,220,118,189,75	Corruptos	Gracia de Yggdrasil	Exterminador de seres materiales			Break Mourning Moon
+517	73,4,91,11,75,220,209,172,203	Oscuridad	Gracia de Yggdrasil	Exterminador de seres materiales			Break Gloomy Globe
+518	73,4,91,11,75,197,187,173,133	Fuego	Gracia de Yggdrasil	Exterminador de seres materiales			Break Mars Mug
+530	72,206,91,4,68,158,109,172,75	Luz	Tormenta de rayos	Exterminador de seres materiales			Break Metal Dragon
+529	72,83,91,3,75,159,9,158,141	Aliento ígneo	Tormenta de rayos	Exterminador de seres materiales			Break Mechan-o-wyrm
+509	72,105,91,4,215,221,117,23,175	Purificador	Tempestad aérea	Exterminador de criaturas salvajes			Break King Squid
+510	72,101,91,4,156,221,26,203,157	Agua	Prisión gélida	Exterminador de criaturas salvajes			Break Tentacular
+519	72,202,91,4,17,75,116,155,174	Hielo	Gracia de Yggdrasil	Exterminador de criaturas salvajes			Break Tuskateer
+520	72,202,91,4,26,75,21,8,154	Hielo	Gracia de Yggdrasil	Exterminador de criaturas salvajes			Break Maulrus
+521	72,202,91,4,154,75,141,224,8	Aliento gélido	Gracia de Yggdrasil	Exterminador de criaturas salvajes			Break War-rus
+523	73,133,92,143,5,243,137,172,152	Agua+	Juicio divino	Exterminador de criaturas salvajes			Break Lleviathan
+522	73,239,92,221,3,210,172,252,471	Estark	Prisión gélida	Dios de la destrucción			Break Estark
+531	72,137,90,202,205,5,81,37,75	Boshock	Supermaldición	Exterminador de bestias			Break Boshock
+526	72,84,91,3,220,118,178,119,172	Bundold	Supermaldición	Exterminador de muertos vivientes			Break Bundold
+527	72,118,91,1,221,211,11,191,210	Azamook	Supermaldición	Exterminador de demonios			Break Azamook
+528	72,207,91,3,206,219,118,68,205	Itaburu	Supermaldición	Exterminador de seres materiales			Break Itaburu
+453	71,207,159,222,5,245,219,252,218	Joker	Juicio divino	Onda de luz suprema			JOKER
+454	71,188,39,2,109,220,19,250,223	As de Picas	Juicio divino	Onda de oscuridad suprema			Ace of Spades
+455	71,186,133,2,238,219,106,250,215	As de Picalupus	Juicio divino	Onda de luz suprema			Wulfspade Ace
+811	71,186,1,119,141,219,135,38,217	As de corrapaces	Juicio divino	Onda de luz suprema			Hawkart Ace
+812	71,141,173,2,178,219,251,140,216	As de trebolones	Juicio divino	Onda de luz suprema			Cluboon Ace
+810	71,194,185,4,230,219,250,143,190	As de diamagones	Juicio divino	Onda de luz suprema			Diamagon Ace
+813	70,186,106,3,144,218,133,201,219	As de Picalupus	Juicio divino	Onda de luz suprema			Wulfspade
+815	70,186,145,3,9,218,250,201,219	As de corrapaces	Juicio divino	Onda de luz suprema			Hawkhart
+816	70,186,173,3,172,218,140,201,219	As de trebolones	Juicio divino	Onda de luz suprema			Cluboon
+814	70,186,194,3,236,218,142,201,27	As de diamagones	Juicio divino	Onda de luz suprema			Diamagon
+804	71,187,158,228,5,243,219,252,218	Jester	Tempestad aérea	Exterminador de corruptos			JESTER
+800	71,200,32,4,102,244,145,87,219	Emp. Ventigre	Juicio divino	Onda de luz suprema			Emperor Windyo
+801	71,10,30,4,100,244,18,87,219	Emp. Flambú	Juicio divino	Onda de luz suprema		Discrepancia · editor → hoja PV 1410 → 1420	Empress Freysha
+802	71,144,31,4,101,244,134,87,219	Emp. Acuquel	Juicio divino	Onda de luz suprema			Emperor Ackle
+803	71,140,33,4,103,244,141,87,219	Emp. Terrurso	Juicio divino	Onda de luz suprema			Emperor Gaogaia
+796	70,216,102,3,212,32,145,201,218	Emp. Ventigre	Juicio divino	Onda de luz suprema			Windyo
+797	70,217,100,3,213,30,18,201,218	Emp. Flambú	Juicio divino	Onda de luz suprema			Freysha
+798	70,215,101,3,211,31,134,201,218	Emp. Acuquel	Juicio divino	Onda de luz suprema			Ackle
+799	70,228,103,3,210,33,140,201,218	Emp. Terrurso	Juicio divino	Onda de luz suprema			Gaogaia
+858	72,207,158,219,5,243,120,252,218	Heraldo Luminoso	Juicio divino	Acción instantánea			WORLD
+859	70,194,186,1,244,245,236,235,218	Maravillas+	Juicio divino	Onda de luz suprema			Incarni beast
+724	71,106,250,1,118,190,209,16,211	Hargon	Prisión gélida	Onda de oscuridad suprema			Hargon
+456	72,221,3,40,176,118,252,142,218	Malroth	Juicio divino	Dios de la destrucción			Malroth
+747	71,30,477,100,218,110,3,146,34	Baramos	Juicio divino	Sobrecarga		Discrepancia · editor → hoja Defensa 690 → 890	Baramos
+784	71,133,1,143,220,119,142,200,158	Infierno	Juicio divino	Sobrecarga			Baramonster
+457	71,470,221,105,68,119,146,142,157	Zoma	Juicio divino	Onda disruptiva suprema			Archfiend Zoma
+874	70,470,221,105,35,211,1,18,219	Zoma	Gracia de Yggdrasil	Onda disruptiva suprema			Zoma's Devil
+460	73,471,3,171,205,210,89,250,218	Estark	Prisión gélida	Dios de la destrucción			Estark
+873	70,471,205,1,218,181,250,221,17	Estark	Gracia de Yggdrasil	Dios de la destrucción			Starkers
+458	72,471,141,158,200,119,108,188,220	Psaro	Prisión gélida	Onda disruptiva suprema			Psaro the Manslayer
+805	71,39,480,3,109,204,133,191,121	Psaro	Prisión gélida	Corte de hierro			Swordsman Psaro
+459	72,142,1,30,221,119,146,16,471	Nimzo	Juicio divino	Onda disruptiva suprema			Grandmaster Nimzo
+827	71,100,1,30,477,211,158,11,172	Alfil Ladja	Juicio divino	Sobrecarga			Bishop Ladja
+461	72,221,1,114,41,68,251,8,40	Mortamor	Juicio divino	Mirada hipnótica			Demonlord Mortamor
+828	71,105,112,176,218,208,4,106,35	Murdaw	Juicio divino	Mirada hipnótica			Murdaw
+717	71,210,144,1,17,108,251,221,218	Nokturnus	Tormenta de rayos	Dios de la destrucción			Nokturnus
+462	72,221,2,104,106,238,251,144,100	Orgodemir	Juicio divino	Onda de oscuridad suprema			Demonking Orgodemir
+719	71,219,185,3,41,218,192,245,213	Divinidad	Tormenta de rayos	Dios del trueno			Numen
+829	71,105,144,38,3,209,250,108,39	Dhoulmagus	Juicio divino	Mirada hipnótica			Dhoulmagus
+809	71,132,221,3,143,218,17,27,211	Rhapthorne men.	Juicio divino	Maestro de la magia			Rhapthorne
+463	73,132,221,3,143,119,17,27,211	Rhapthorne men.	Juicio divino	Mirada hipnótica			Dark God Rhapthorne
+472	73,106,174,140,4,156,141,232,120	Juggerwroth	Tormenta de rayos	Dios del trueno			Juggerwroth
+464	71,118,3,218,219,68,185,220,221	Luzbel	Juicio divino	Mirada hipnótica			Corvus the Fallen
+795	71,140,142,206,32,141,3,102,211	Tiranodestructor	Juicio divino	Dios de la destrucción			Tyrannosaurus Wrecks
+465	73,119,21,5,68,212,133,220,218	Nelgel	Caída infernal	Onda de oscuridad suprema			Hades Nelgel
+466	73,103,221,3,36,106,232,251,119	Anlucia oscura	Prisión gélida	Onda de oscuridad suprema			Dark Hero Anlucia
+474	73,471,482,221,3,88,202,189,239	Rey del Desastre	Caída infernal	Dios de la destrucción			King of Calamity
+475	73,109,200,4,140,221,141,174,121	Niebla abisal	Juicio divino	Onda disruptiva suprema			Madesgora
+788	70,194,201,3,104,182,244,245,190	Espíritu del cometa	Gracia de Yggdrasil	Protección misteriosa			Cottney
+789	70,195,196,3,178,235,244,245,186	Espíritu del cometa	Gracia de Yggdrasil	Protección misteriosa			Rottney
+792	71,195,493,3,110,84,145,221,106	Darck	Supermaldición	Máxima probabilidad de botín			Darck
+869	74,107,116,220,181,6,109,21,218	Genosidoh	Caída infernal	Dios de la destrucción			Geno Malroth
+870	74,470,221,24,133,6,106,13,218	Asura Zoma	Tormenta de rayos	Corte de hierro			Asura Zoma
+871	74,215,134,180,119,6,17,19,218	Psaro psíquico	Tempestad aérea	Sobrecarga			Psycho Psaro
+467	72,109,3,85,114,118,250,186,222	Dr. Snaptruo	Caída infernal	Onda de oscuridad suprema			Dr Snapped
+468	73,119,3,203,108,154,250,147,218	Leonyx	Trueno sagrado	Aura del dios de la guerra			Leonyx
+834	70,12,1,210,218,178,207,119,216	Leonyx	Trueno sagrado	Aura del dios de la guerra		Discrepancia · editor → hoja Ataque 980 → 960	Leokid
+844	73,79,158,185,2,220,18,118,218	Rigor Mortex	Supermaldición	Sobrecarga			Rigor Mortex
+806	73,158,88,187,2,218,18,135,227	Omega Rolex	Supermaldición	Sobrecarga			Overlord Rigor Mortex
+845	73,176,143,158,4,205,39,203,112	Baboodread	Tempestad aérea	Sobrecarga			Baboon beast
+469	73,109,482,158,142,157,39,147,218	Baboodread	Caída infernal	Sin defensa			Baboodread
+741	70,201,147,2,132,32,159,102,192	Pipit	Tempestad aérea	Superánimo		Discrepancia · editor → hoja Agilidad 980 → 940, Sabiduría 1040 → 1080	Tycho
+843	70,195,146,136,229,201,159,102,235	Pipit	Tempestad aérea	Superánimo			Kukri
+842	70,15,104,4,218,219,37,16,236	Pipit	Gracia de Yggdrasil	Maestro de la magia			Elder pipit
+863	71,246,480,216,190,207,253,243,210	Guerrero de escarcha	Llamarada demoníaca	Aura de desesperación			Rugius
+864	71,136,1,132,119,205,250,244,246	Guerrero de escarcha	Tempestad aérea	Acción instantánea			Veera
+787	73,18,219,2,243,87,200,220,218	Guerrero de escarcha	Juicio divino	Dios de la destrucción			Mazarugius
+470	74,108,200,260,7,158,16,132,219	Miraclare	Trueno sagrado	Onda de luz suprema			Miraclare
+729	74,204,174,210,104,7,228,141,218	Gran Estark	Trueno sagrado	Dios de la destrucción			Great Estark
+471	74,121,482,130,6,180,159,133,132	Rey sin nombre	Juicio divino	Onda de oscuridad suprema			He Who Bears No Name
+489	73,91,209,206,4,238,158,159,68	Maravillas+	Caída infernal	Esporas misteriosas			Snapped-off
+490	74,92,203,241,3,26,141,172,119	Snap Todopod.	Caída infernal	Esporas misteriosas			Snapped-Almighty
+476	74,103,33,225,146,6,27,28,147	Poder supergiga	Juicio divino	Exterminador de corruptos			Attihocc
+477	74,102,32,226,146,6,27,28,147	Poder supergiga	Juicio divino	Exterminador de corruptos			Hoakari
+488	74,101,31,227,146,6,27,28,147	Poder supergiga	Tormenta de rayos	Exterminador de corruptos			Wadatsumi
+485	73,92,209,203,4,118,17,68,120	Maravillas+	Caída infernal	Exterminador de corruptos			Snapped-Dragon
+491	74,93,209,142,3,117,250,243,121	Jagarma	Caída infernal	Exterminador de corruptos			Jormungandros
+807	73,220,202,241,5,218,19,229,158	Poder demoníaco SP	Supermaldición	Onda de oscuridad suprema			God of All demon Maduraja
+808	74,221,203,239,6,218,181,133,159	Madullajah Marid	Supermaldición	Onda de oscuridad suprema			King of all demons Madurasha
+484	71,250,3,223,232,107,191,145,141	Viento	Tormenta de rayos	Exterminador de criaturas prodigiosas			Sancho
+879	70,494,234,5,232,101,194,245,240	Recuperación PM	Gracia de Yggdrasil	Superregeneración de PM		Rango de la hoja · S (se conserva la guía)	Sancho Zero
+479	73,34,30,158,4,225,27,28,146	Maravillas	Tormenta de rayos	Máxima probabilidad de reclutar			Great Nochoro Z
+552	73,159,118,239,4,226,27,28,146	Maravillas	Tormenta de rayos	Máxima probabilidad de reclutar			Gold Nochoro Z
+553	73,158,118,240,4,227,27,28,146	Maravillas	Tormenta de rayos	Máxima probabilidad de reclutar			Platinum Nochoro Z
+480	71,33,1,37,223,253,119,260,136	Tierra+	Tormenta de rayos	Máxima probabilidad de levantarse			J3-Rebel Axel
+565	71,232,77,0,0,0,121,5,207	Tierra+	Gracia de Yggdrasil	Máxima bonificación de oro			Golden J-3 Rebel Axel
+483	71,32,1,36,223,173,102,217,136	Viento+	Tormenta de rayos	Máxima probabilidad de levantarse			J3-Rebel Wing
+567	71,232,77,0,0,0,121,5,207	Viento+	Gracia de Yggdrasil	Máxima bonificación de oro		Discrepancia · editor → hoja Sabiduría 780 → 760	Golden J-3 Rebel Wing
+486	72,31,35,3,223,79,105,215,136	Agua+	Tormenta de rayos	Máxima probabilidad de levantarse			J3-Rebel Marine
+566	72,232,35,77,0,0,121,5,207	Agua+	Gracia de Yggdrasil	Máxima bonificación de oro			Golden J-3 Rebel Marine
+487	73,212,200,218,224,173,103,107,120	Vurato	Caída infernal	Onda de oscuridad suprema			Dark Lord Valaat
+473	73,109,200,158,159,68,253,3,8	Shadroth	Caída infernal	Onda de oscuridad suprema			Shadroth
+817	73,109,18,482,5,87,180,241,221	Fractos desatado	Supermaldición	Onda de oscuridad suprema			Demon King Fractos
+819	73,228,41,3,117,114,109,146,224	Cobrara	Supermaldición	Onda de oscuridad suprema			Aldalara
+835	71,200,478,3,172,10,195,186,204	Luis Candelas	Milagro de la galaxia	Sin defensa			Robbin' hood
+846	73,184,144,195,4,234,171,200,201	Luis Candelas	Milagro de la galaxia	Tentación			Robbin' Ladies
+482	73,137,12,17,5,214,194,192,185	Aplastagigantes	Milagro de la galaxia	Exterminador de corruptos			Kandar Viking
+847	73,142,88,143,4,244,251,11,481	Togamihime	Juicio divino	Onda de luz suprema			War Goddess Togamihime
+901	72,16,100,3,158,220,221,211,218	Vearn	Tormenta de rayos	Onda disruptiva suprema			Vearn
+904	72,14,159,1,171,28,240,113,232	Myst-Vearn	Prisión gélida	Onda de oscuridad suprema			Myst Vearn
+903	72,15,476,2,116,233,19,220,189	Kill-Vearn	Llamarada demoníaca	Mirada hipnótica			Kill Vearn
+902	74,208,204,239,223,7,172,228,482	Vearn, ojo dem.	Caída infernal	Rey del ojo demoníaco		Rasgos de la ficha del juego por ID.	King Vearn

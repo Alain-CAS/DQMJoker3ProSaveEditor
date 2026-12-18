@@ -1,0 +1,23 @@
+﻿Para compilar instala el SDK de .NET 10 y ejecuta Compilar.cmd en Windows. El resultado estará en Publicado. Los TXT de info se incrustan durante la compilación.
+
+Los desplazamientos son relativos a los datos descifrados exportados por SaveData.cs.
+La estructura se ha inferido de una partida real de la edición Professional y del editor base. Los formatos distintos no están comprobados.
+Monster usa como referencia el comienzo del nombre. El registro completo empieza 4 bytes antes, en 0x3E8 + 240 × índice. Los cuatro primeros bytes son el identificador de instancia. Contador observado en 0x3BC. Se exploran 500 posiciones, como en la versión anterior.
+Ramas en nombre +140 y +172. En cada rama, especie a +0, nombre a +2, abuelos a +26 y +28. El campo +30 no se interpreta.
+Desde 6.5 los archivos .j3mon contienen J3PMON02, los 240 bytes de serie y datos y SHA-256 sobre esos 240 bytes. Los archivos antiguos contienen la firma J3PMON01, 236 bytes sin el identificador y el SHA-256 de esos bytes. Es una comprobación de integridad, no de autenticidad.
+Contadores de la bolsa en 0x1E140 + 2 × ID. Las piezas y sellos usan tablas de 100 registros de 16 bytes desde 0x1EA74 y 0x1F0B8. Se contrastan las marcas en la pieza y el identificador de propietario del sello antes de modificar los enlaces.
+Marcas de colección desde 0x1FC7C y posibles encuentros desde 0x1FCFC, un bit por ID. Los ID alternativos de enemigos de historia quedan fuera del catálogo. La asociación con las referencias japonesas se hizo por nombre, desambiguando entradas repetidas. El catálogo incluye ID, número de guía, rango, PV, PM, ataque, defensa, agilidad y sabiduría. En guide.tsv siguen el ID del retrato, la familia, la página del PDF, el nombre inglés, la ficha y los ID alternativos para consulta. Los retratos están en Portraits. Véanse las fuentes en Guia.txt.
+
+profiles.tsv contiene ID interno, nueve rasgos por orden de desbloqueo, árbol, técnica y rasgo de combinación, receta alternativa, advertencias y alias. manual.tsv contiene grupo, nombre, alias, categoría, PM, elemento, objetivo, límite, resumen, original e ID de rasgo si está verificado. contrast.tsv documenta los valores comparados.
+
+Formación inferida de las cuatro referencias de serie de 32 bits desde 0x3C0 y las cuatro de 0x3D0. No se escriben. En recipes.tsv, las dos primeras columnas indican especie y árbol. Las siguientes son recetas con G para la guía o H para la hoja alternativa, seguidas de dos padres o cuatro abuelos separados por |. @ indica familia. El campo +30 de cada rama nueva usa un valor experimental de 1 sin abuelos o 2 con ellos. Las ramas preexistentes mantienen sus metadatos en el editor de genealogía.
+
+6.1 · La estimación experimental del campo +30 figura en Guia.txt. skillcaps.tsv contiene ID, umbral final y bonificaciones directas en formato puntos,H o M,cantidad.
+
+6.2 · Se comprueban los bytes +52..53 y +58..63 desde el nombre. La restauración recupera +26..63 de una copia coincidente. No se asume ningún algoritmo de validación individual.
+
+6.3 · Simientes en +128, 130, 132, 134, 136 y 138 desde el nombre. Lectura de 16 bits en orden PV, PM, ataque, defensa, agilidad y sabiduría.
+
+6.4 · Audit.cs conserva una referencia en memoria, un historial y una comparación opcional. Se analizaron 276 apariciones, 48 contenidos distintos de 236 bytes. En los 31 registros no vacíos del campo estudiado, el byte +58 estaba entre 128 y 137, los bits bajos de +60 eran cero, +61 era inferior a 4 y +62 era cero. Esta observación es heurística. No se conoce el algoritmo del juego. Planner.cs trabaja en modo de lectura.
+
+Versiones 6.5 a 7.3 · Consultar Guia.txt. Series.cs calcula diferencias por cambio de serie. GameTables.cs utiliza las tablas de experiencia, puntos por nivel y ayudas.

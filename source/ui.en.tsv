@@ -1,0 +1,154 @@
+Seleccionar	Select
+Buscar	Search
+Aceptar	OK
+Cancelar	Cancel
+Añadir monstruo a la reserva	Add monster to reserve
+Transferir desde otra partida con la serie original…	Transfer from another save with original serial number…
+Crear experimental	Create (experimental)
+El creador calcula el código al añadir a la reserva. Función experimental. Comprueba el resultado en una copia.	The creator calculates the code when adding a monster to the reserve. Test this experimental feature on a copy.
+Buscar por especie, familia o ID	Search by species, family or ID
+Apodo	Nickname
+Árbol de habilidades	Skill tree
+Crear con ★★ y +100 (experimental, sin desbloquear la historia)	Create with ★★ and +100 (experimental, leaves story progress unchanged)
+Genealogía	Pedigree
+Elige una receta para rellenar las dos ramas. Puedes cambiar cada especie. Los padres de tu partida se conservan.	Choose a recipe to fill both branches. You can change each species. Parents in your save are kept.
+Rellenar	Fill in
+Vista previa y comprobación local	Preview and local checks
+DQM Joker 3 Professional (3DS) — Editor de partidas 7.2	DQM Joker 3 Professional (3DS) — Save Editor 7.5.2
+Archivo	File
+Abrir partida…	Open save…
+Guardar una copia…	Save a copy…
+Guardar	Save
+Importar datos descifrados…	Import decrypted data…
+Exportar datos descifrados…	Export decrypted data…
+Salir	Exit
+Consultar objetos…	Item lookup…
+Datos generales	General
+Nombre	Name
+Oro	Gold
+Banco	Bank
+Versión	Version
+Resumen de la partida	Save summary
+Guarda una copia para probar los cambios. Guardar sobrescribe la partida abierta. La carpeta backup contiene las copias anteriores.	Save a copy to test your changes. Save overwrites the open file. Earlier copies are in the backup folder.
+Monstruos	Monsters
++ Añadir monstruo	+ Add monster
+Ver ficha	View details
+Genealogía…	Pedigree…
+Límites y síntesis…	Limits and synthesis…
+Síntesis ★★…	★★ synthesis…
+Comprobar código…	Check code…
+Simientes…	Seeds…
+Clonar en reserva	Clone to reserve
+Exportar monstruo…	Export monster…
+Importar monstruo…	Import monster…
+Comparar y simular…	Compare and simulate…
+Buscar síntesis…	Find synthesis…
+Árbol familiar…	Family tree…
+Historial…	History…
+Especie	Species
+Nivel	Level
+Experiencia	Experience
+PV máximos	Max HP
+PV	HP
+PM máximos	Max MP
+PM	MP
+Ataque	Attack
+Defensa	Defence
+Agilidad	Agility
+Sabiduría	Wisdom
+Síntesis	Synthesis
+Cambia solo el valor de síntesis. Revisa los rasgos al cambiar de tramo.	Changes only the synthesis value. Review traits when crossing a threshold.
+Puntos libres	Free points
+Usa Síntesis ★★ para cambiar de modalidad. Los rasgos no se reasignan al editar el valor +.	Use ★★ synthesis to change modes. Editing the + value leaves traits unchanged.
+Rasgos	Traits
+Restaurar rasgos naturales…	Restore natural traits…
+Habilidades	Skills
+Puntos	Points
+Accesorios	Accessories
+Selecciona una pieza para cambiar su tipo o sus bonificaciones. Para trasladar un sello a otra pieza, retíralo primero de la anterior.	Select an accessory to edit its type or bonuses. Remove a seal from its current accessory before moving it.
+Editar accesorio…	Edit accessory…
+Cambiar sello libre…	Change free seal…
+N.º	No.
+Accesorio	Accessory
+Ranuras	Slots
+Bonificaciones de los sellos	Seal bonuses
+Enciclopedia	Encyclopedia
+Busca por nombre, familia, rasgo, árbol, combinación o ID. Selecciona varias filas con Ctrl o Mayús. Registrar una especie no añade ejemplares.	Search by name, family, trait, skill tree, combination or ID. Use Ctrl or Shift to select multiple rows. Registering a species only adds its entry.
+Nombre o ID	Name or ID
+Nombre en español o inglés, familia, rasgo, árbol, combinación o ID	Spanish or English name, family, trait, tree, combination or ID
+Todas las especies	All species
+Registradas	Registered
+Pendientes	Missing
+En la partida	In this save
+Solo ID alternativo	Alternate ID only
+Registrar selección	Register selection
+Desmarcar selección	Unregister selection
+Editar encuentros…	Edit encounters…
+Experimental · La segunda marca podría corresponder a combates o derrotas.	Experimental · The second flag may track battles or defeats.
+Icono del juego	Game icon
+ID	ID
+Rango	Rank
+Colección	Collection
+Encuentro	Encounter
+Bolsa	Bag
+Todos	All
+Consumibles	Consumables
+Libros de habilidades	Skill books
+Materiales	Materials
+Clave	Key items
+Añadir 1 a todos	Add 1 to all
+Poner todos en 99	Set all to 99
+Poner todos en 900	Set all to 900
+Deshacer último lote	Undo last batch
+Toda la pestaña, sin filtros	Entire tab, ignoring filters
+Busca un objeto y selecciónalo. Usa una cantidad mayor que cero para añadirlo o cero para retirarlo. Gestiona los accesorios y sellos en Accesorios.	Select an item. Set a positive quantity to add it or zero to remove it. Manage accessories and seals under Accessories.
+Todas las categorías	All categories
+Sistema	System
+Solo en bolsa	In bag only
+Solo cambios	Changes only
+Cantidad	Quantity
+Aplicar	Apply
+Restaurar cantidad inicial	Restore initial amount
+Los cambios se escriben al guardar la partida.	Changes are written when you save.
+Objeto	Item
+Categoría	Category
+Al abrir	Initial
+Tope	Cap
+Estado	Status
+Manual	Guide
+Técnicas y rasgos	Abilities and traits
+Consulta por nombre, elemento o efecto. En Árboles de habilidades, busca una técnica para ver qué árboles la enseñan y cuántos puntos exige.	Search by name, element or effect. Under Skill trees, search for an ability to see which trees teach it and how many points it costs.
+Todo	All
+Árboles de habilidades	Skill trees
+Técnicas	Abilities
+Técnicas de combinación	Combo abilities
+Rasgos de combinación	Combo traits
+Texto de la hoja en inglés	Original English text
+Tipo o coste	Type or cost
+Atributo	Attribute
+Objetivo	Target
+Revisión de monstruos	Monster review
+Recuperar de copia…	Restore from backup…
+Diagnosticar y reparar…	Diagnose and repair…
+Reconstruir selección…	Rebuild selected…
+Reconstruir lista filtrada…	Rebuild filtered list…
+Solo pendientes de reconstrucción	Only show pending rebuilds
+Comparar con copia…	Compare with backup…
+Volver a la apertura	Use original file
+Solo ★★	★★ only
+Nv. 120 con EXP pendiente	Lv. 120 with EXP issues
+Revisión local orientativa. No certifica la legalidad online. Compara niveles, identificadores, duplicados, puntos, tamaño, ranuras y coste estándar. Los accesorios y la síntesis avanzada pueden explicar avisos.	Local checks cover levels, IDs, duplicates, points, size, slots and standard cost. Accessories and advanced synthesis may explain warnings. Online eligibility is unverified.
+Doble clic para editar un monstruo. N = límite normal · A = límite avanzado · * = coste parcial. Los avisos se actualizan al volver.	Double-click to edit. N = normal limit · A = advanced limit · * = partial cost. Warnings refresh when you return.
+Código	Code
+Apodo · Especie	Nickname · Species
+Coste / N / A	Cost / N / A
+Observaciones	Notes
+Limos	Slimes
+Bestias	Beasts
+Naturaleza	Nature
+Dragones	Dragons
+Demonios	Demons
+No muertos	Undead
+Corruptos	Break
+Tamaño	Size
+Comprobar accesorios y sellos…	Check accessories and seals…

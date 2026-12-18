@@ -1,0 +1,540 @@
+0	[Ninguno]
+1	Fuego
+2	Fuego+
+3	Fuego SP
+4	Fuego EX
+5	Agua
+6	Agua+
+7	Agua SP
+8	Agua EX
+9	Viento
+10	Viento+
+11	Viento SP
+12	Viento EX
+13	Tierra
+14	Tierra+
+15	Tierra SP
+16	Tierra EX
+17	Explosión
+18	Explosión+
+19	Explosión SP
+20	Explosión EX
+21	Hielo
+22	Hielo+
+23	Hielo SP
+24	Hielo EX
+25	Rayo
+26	Rayo+
+27	Rayo SP
+28	Rayo EX
+29	Gravedad
+30	Gravedad+
+31	Gravedad SP
+32	Gravedad EX
+33	Luz
+34	Luz+
+35	Luz SP
+36	Luz EX
+37	Oscuridad
+38	Oscuridad+
+39	Oscuridad SP
+40	Oscuridad EX
+41	Fuego y explosión
+42	Fuego y explosión+
+43	Fuego y explosión SP
+44	Agua y hielo
+45	Agua y hielo+
+46	Agua y hielo SP
+47	Viento y rayo
+48	Viento y rayo+
+49	Viento y rayo SP
+50	Tierra y gravedad
+51	Tierra y gravedad+
+52	Tierra y gravedad SP
+53	Explosión latente
+54	Explosión latente+
+55	Explosión latente SP
+56	Hielo latente
+57	Hielo latente+
+58	Hielo latente SP
+59	Rayo latente
+60	Rayo latente+
+61	Rayo latente SP
+62	Gravedad latente
+63	Gravedad latente+
+64	Gravedad latente SP
+65	Guarda: fuego
+66	Guarda: fuego+
+67	Guarda: fuego SP
+68	Guarda: agua
+69	Guarda: agua+
+70	Guarda: agua SP
+71	Guarda: viento
+72	Guarda: viento+
+73	Guarda: viento SP
+74	Guarda: tierra
+75	Guarda: tierra+
+76	Guarda: tierra SP
+77	Guarda: explosión
+78	Guarda: explosión+
+79	Guarda: explosión SP
+80	Guarda: hielo
+81	Guarda: hielo+
+82	Guarda: hielo SP
+83	Guarda: rayo
+84	Guarda: rayo+
+85	Guarda: rayo SP
+86	Guarda: gravedad
+87	Guarda: gravedad+
+88	Guarda: gravedad SP
+89	Guarda: luz
+90	Guarda: luz+
+91	Guarda: luz SP
+92	Guarda: oscuridad
+93	Guarda: oscuridad+
+94	Guarda: oscuridad SP
+95	Guarda: ATQ
+96	Guarda: ATQ+
+97	Guarda: ATQ SP
+98	Guarda: DEF
+99	Guarda: DEF+
+100	Guarda: DEF SP
+101	Guarda: AGI
+102	Guarda: AGI+
+103	Guarda: AGI SP
+104	Guarda: SAB
+105	Guarda: SAB+
+106	Guarda: SAB SP
+107	Guarda: precisión
+108	Guarda: precisión+
+109	Guarda: precisión SP
+110	Guarda: resistencia
+111	Guarda: resistencia+
+112	Guarda: resistencia SP
+113	Guarda: robo PM
+114	Guarda: robo PM+
+115	Guarda: robo PM SP
+116	Guarda: robo energía
+117	Guarda: robo energía+
+118	Guarda: robo energía SP
+119	Guarda: confusión
+120	Guarda: confusión+
+121	Guarda: confusión SP
+122	Guarda: sueño
+123	Guarda: sueño+
+124	Guarda: sueño SP
+125	Guarda: parálisis
+126	Guarda: parálisis+
+127	Guarda: parálisis SP
+128	Guarda: inacción
+129	Guarda: inacción+
+130	Guarda: inacción SP
+131	Guarda: veneno
+132	Guarda: veneno+
+133	Guarda: veneno SP
+134	Guarda: maldición
+135	Guarda: maldición+
+136	Guarda: maldición SP
+137	Guarda: muerte
+138	Guarda: muerte+
+139	Guarda: muerte SP
+140	Guarda fuego/expl.+
+141	Guarda fuego/expl. SP
+142	Guarda agua/hielo+
+143	Guarda agua/hielo SP
+144	Guarda viento/rayo+
+145	Guarda viento/rayo SP
+146	Guarda tierra/grav.+
+147	Guarda tierra/grav. SP
+148	Guarda lava+
+149	Guarda lava SP
+150	Guarda ventisca+
+151	Guarda ventisca SP
+152	Guarda fuego/rayo+
+153	Guarda fuego/rayo SP
+154	Guarda mar profundo+
+155	Guarda mar profundo SP
+156	Confusión+
+157	Confusión SP
+158	Sueño+
+159	Sueño SP
+160	Parálisis+
+161	Parálisis SP
+162	Inacción+
+163	Inacción SP
+164	Veneno+
+165	Veneno SP
+166	Maldición+
+167	Maldición SP
+168	Mejora PV 1
+169	Mejora PV 2
+170	Mejora PV 3
+171	Mejora PV SP
+172	Mejora PM 1
+173	Mejora PM 2
+174	Mejora PM 3
+175	Mejora PM SP
+176	Mejora ATQ 1
+177	Mejora ATQ 2
+178	Mejora ATQ 3
+179	Mejora ATQ SP
+180	Mejora DEF 1
+181	Mejora DEF 2
+182	Mejora DEF 3
+183	Mejora DEF SP
+184	Mejora AGI 1
+185	Mejora AGI 2
+186	Mejora AGI 3
+187	Mejora AGI SP
+188	Mejora SAB 1
+189	Mejora SAB 2
+190	Mejora SAB 3
+191	Mejora SAB SP
+192	Guerrero
+193	Mago
+194	Sacerdote
+195	Luchador
+196	Ladrón
+197	Juglar
+198	Armamentalista
+199	Paladín
+200	Sabio
+201	Gladiador
+202	Luchador mágico
+203	Monje
+204	Guardabosques
+205	Ladrón fantasma
+206	Mercader
+207	Pirata
+208	Pastor
+209	Adivino
+210	Trovador
+211	Bailarín
+212	Bufón
+213	Espadachín
+214	Archimago
+215	Prelado
+216	Campeón
+217	Asesino
+218	Estrella
+219	Limos
+220	Limos+
+221	Limos SP
+222	Dragones
+223	Dragones+
+224	Dragones SP
+225	Bestias
+226	Bestias+
+227	Bestias SP
+228	Naturaleza
+229	Naturaleza+
+230	Naturaleza SP
+231	Demonios
+232	Demonios+
+233	Demonios SP
+234	No muertos
+235	No muertos+
+236	No muertos SP
+237	Materiales
+238	Materiales+
+239	Materiales SP
+240	Corruptos
+241	Corruptos+
+242	Corruptos SP
+243	Maravillas
+244	Maravillas+
+245	Maravillas SP
+246	Muerte+
+247	Muerte SP
+252	Aliento ígneo
+253	Aliento ígneo+
+254	Aliento ígneo SP
+255	Aliento gélido
+256	Aliento gélido+
+257	Aliento gélido SP
+258	Aliento fuego/hielo+
+259	Aliento fuego/hielo SP
+260	Aliento pútrido
+261	Aliento pútrido+
+262	Aliento pútrido SP
+263	Aliento radiante
+264	Aliento radiante+
+265	Aliento radiante SP
+266	Poder pequeño
+267	Poder pequeño SP
+268	Poder normal
+269	Poder normal SP
+270	Poder mega
+271	Poder mega SP
+272	Poder giga
+273	Poder giga SP
+274	Poder supergiga
+275	Poder supergiga SP
+276	Sanador
+277	Sanador SP
+278	Curalotodo
+279	Curalotodo SP
+280	Purificador
+281	Purificador SP
+282	Recuperación PM
+283	Recuperación PM SP
+284	Niebla negra
+285	Niebla negra SP
+286	Niebla roja
+287	Niebla roja SP
+288	Niebla blanca
+289	Niebla blanca SP
+290	Niebla abisal
+291	Niebla abisal SP
+292	Niebla celeste
+293	Niebla celeste SP
+300	Hipnotizador
+301	Envenenador
+302	Terror
+303	Infierno
+304	Sacrificio
+305	Inspiración
+306	Pesadilla
+307	Sueño gélido
+308	Valor
+309	Artes acuáticas
+310	Aplastagigantes
+311	Fantasma
+312	Jinete de limo
+313	Armadura inquieta
+314	Máquina de matar
+315	Seta macabra
+316	Gallitoro dormilón
+317	Cíclope Gigante
+318	Trol jefe
+319	Leñasaurio
+320	Dracogento
+321	Potenciador
+322	Debilitador
+323	Zoma
+324	Draconarius
+325	Malroth
+326	Estark
+327	Psaro
+328	Nimzo
+329	Mortamor
+330	Orgodemir
+331	Rhapthorne men.
+332	Luzbel
+333	Nelgel
+334	Rey del Desastre
+335	Anlucia oscura
+336	Joker
+337	As de Picas
+338	As de Picalupus
+339	Dr. Snaptruo
+340	Leonyx
+341	Baboodread
+342	Miraclare
+343	Rey sin nombre
+344	Juggerwroth
+345	Shadroth
+346	Vurato
+347	Ramia
+348	Pajarracos divinos
+349	Amo dragoviano
+350	Roboarm. guerr.
+351	Máq. supermortal
+352	Máquina del vacío
+353	Pavo prisma
+354	En obras
+355	Dinamita
+356	Cofre mimético
+357	Espíritu fronda
+358	Guard. árbol osc.
+359	Guardián selvát.
+360	Gilgeesh acuático
+361	Barkeros celeste
+362	Ánima Mammon
+363	Vórtice impuro
+364	Globo tóxico
+365	Autómata Urubea
+366	Gullray
+367	Estratega Iddo
+368	General Fuzma
+369	Aragne
+370	General Gejura
+371	Juliante
+372	Pleshauna
+373	Hechicera Marine
+374	Generala Belinda
+375	Generala Brenda
+376	Oren espectral
+377	General lunar
+378	Zaigas
+379	Zexen
+380	Jefe Jiggis
+381	Machoscuro
+382	Guardián abisal
+383	Purrgatroyd
+384	Pusgon
+385	Pusgon despierto
+386	Rey Bermud
+387	Zeldorado
+388	Bruja Valencia
+389	Basagrande
+390	Kukulkannibal
+391	Razerburn
+392	Dragón alado rojo
+393	Dragón alado azul
+394	Dragón alado am.
+395	Fles funesto
+396	Boshock
+397	Bundold
+398	Azamook
+399	Itaburu
+400	Snap Todopod.
+401	Jagarma
+411	Guarda: fuego EX
+412	Guarda: agua EX
+413	Guarda: viento EX
+414	Guarda: tierra EX
+415	Guarda: explosión EX
+416	Guarda: hielo EX
+417	Guarda: rayo EX
+418	Guarda: gravedad EX
+419	Guarda: luz EX
+420	Guarda: oscuridad EX
+421	Guarda: ATQ EX
+422	Guarda: DEF EX
+423	Guarda: AGI EX
+424	Guarda: SAB EX
+425	Guarda: precisión EX
+426	Guarda: resistencia EX
+427	Guarda: robo PM EX
+428	Guarda: robo energía EX
+429	Guarda: confusión EX
+430	Guarda: sueño EX
+431	Guarda: parálisis EX
+432	Guarda: inacción EX
+433	Guarda: veneno EX
+434	Guarda: maldición EX
+435	Guarda: muerte EX
+436	Guarda fuego/expl. EX
+437	Guarda agua/hielo EX
+438	Guarda viento/rayo EX
+439	Guarda tierra/grav. EX
+440	Guarda lava EX
+441	Guarda ventisca EX
+442	Guarda fuego/rayo EX
+443	Guarda mar profundo EX
+445	Guerrero novato
+446	Guerrero SP
+447	Guerrero EX
+448	Mago novato
+449	Mago SP
+450	Mago EX
+451	Sacerdote novato
+452	Sacerdote SP
+453	Sacerdote EX
+454	Luchador novato
+455	Luchador SP
+456	Luchador EX
+457	Ladrón novato
+458	Ladrón SP
+459	Ladrón EX
+460	Juglar novato
+461	Juglar SP
+462	Juglar EX
+486	Confusión
+487	Sueño
+488	Parálisis
+489	Inacción
+490	Veneno
+491	Maldición
+492	Muerte
+493	Gran poder oriental
+494	Misterio occidental
+495	Poder volcánico
+496	Poder del mar helado
+497	Poder de la tormenta
+498	Poder divino
+499	Poder abisal
+500	Poder volcánico SP
+501	Mar helado SP
+502	Tormenta SP
+503	Poder divino SP
+504	Poder abisal SP
+505	Poder regio SP
+506	Poder demoníaco SP
+507	DQ 30 aniversario SP
+511	Patxi
+512	Guiv. aguj. negro
+513	Nokturnus
+514	Divinidad
+515	Hargon
+516	Ruina
+517	Gran Estark
+518	Marquis de Léon
+519	Rey sanguinino
+520	Azimuthia
+521	Tanque Schleiman
+522	Familia limosa
+523	Pipit
+524	Dragón Zenithia
+525	Baramos
+526	Xenlon
+527	Dragón imperial
+528	Cancri
+529	Héroes Lim.
+530	Guerrero de escarcha
+531	Espíritu del cometa
+532	Munchie
+533	Capitán Cuervo
+534	Darck
+535	Blackmar
+536	Fafnir
+537	Tiranodestructor
+538	Emp. Ventigre
+539	Emp. Flambú
+540	Emp. Acuquel
+541	Emp. Terrurso
+542	Jester
+543	Psaro
+544	Omega Rolex
+545	Madullajah Marid
+546	As de diamagones
+547	As de corrapaces
+548	As de trebolones
+549	Fractos desatado
+550	Limo sublime
+551	Cobrara
+552	Sagitarius
+553	Alfil Ladja
+554	Murdaw
+555	Dhoulmagus
+556	Dragris
+557	Luis Candelas
+558	Leopold
+559	Rigor Mortex
+560	Togamihime
+561	Excalipurr
+562	Hammibal
+563	Pajarraken
+564	Heraldo Luminoso
+565	Lord Draco
+566	Don Topo
+567	Terminal Q484
+568	Miniclán Alefgrado
+569	Miniclán Aliahan
+570	Miniclán Zenith
+571	Miniclán Trodain
+572	Genosidoh
+573	Asura Zoma
+574	Psaro psíquico
+575	Aleación nochora
+576	Motor nochoro
+577	Doncella oriental
+578	Doncella occidental
+579	Vearn
+580	Vearn, ojo dem.
+581	Kill-Vearn
+582	Myst-Vearn
+583	Gome-chan
+584	Brass
+585	Chiu

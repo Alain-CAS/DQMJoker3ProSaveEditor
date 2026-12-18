@@ -1,0 +1,938 @@
+0	[Ninguno]
+1	Planta medicinal
+2	Medicina fuerte
+3	Medicina especial
+4	Medicina suprema
+5	Rocío de Yggdrasil
+6	Esencia milagrosa
+7	Elixir mágico
+8	Elixir de sabio
+9	Elixir élfico
+10	Hoja de Yggdrasil
+11	Soma del fénix
+12	Polvo potente
+13	Polvo potente grupal
+14	Polvo de decaimiento
+15	Decaimiento grupal
+16	Fortalizamina
+17	Fortalizamina grupal
+18	Decamientina
+19	Decamientina grupal
+20	Tónico acelerador
+21	Acelerador grupal
+22	Tónico decelerador
+23	Decelerador grupal
+24	Intelectel
+25	Intelectel grupal
+26	Atontamintol
+27	Atontamintol grupal
+28	Pandero tensificador
+29	Penique de mago
+30	Chelín de mago
+31	Sales
+32	Bulbo lunar
+33	Planta de Fierabrás
+34	Panacea
+35	Automedicación
+36	Simiente de vida
+37	Simiente de magia
+38	Simiente de fuerza
+39	Simiente de agilidad
+40	Simiente de defensa
+41	Simiente de saber
+42	Simiente de destreza
+43	Simiente de dicha
+44	Carne para monstruos
+45	Carne ahumada
+46	Carne con hueso
+47	Carne exquisita
+48	Carne suprema
+49	Carne podrida
+50	Boñiga de monstruo
+51	Piedra bonita
+52	China
+53	Trozo de rocobomba
+54	Simiente de vida XL
+55	Simiente de magia XL
+56	Simiente de fuerza XL
+57	Simiente de agilidad XL
+58	Simiente de defensa XL
+59	Simiente de saber XL
+60	Minimedalla
+61	Tarjeta de descuento
+62	Simiente de destreza XL
+63	Reactor
+64	Señal de vuelo
+65	Tenebrum puro
+66	Esfera de luz
+67	Vale de carne suprema
+68	Esfera de luz pequeña
+69	Archivador de discos
+70	Esfera de luz grande
+73	Códice infernal I
+74	Diario guerrero I
+75	Fragmento de Attihocc
+76	Diario guerrero II
+77	Diario sacerdotal I
+78	Frag. de Wadatsumi
+79	Diario sacerdotal II
+80	Diario de mago I
+81	Fragmento de Hoakari
+82	Diario de mago II
+83	Diario de luchador I
+85	Diario de luchador II
+86	Diario de ladrón I
+88	Diario de ladrón II
+89	Diario de juglar I
+91	Diario de juglar II
+92	Joya dorada
+93	Joya azul
+94	Joya plateada
+95	Joya arcoíris
+96	Estatua demoníaca
+97	Tarjeta α
+98	Tarjeta β
+99	Llave del monolito
+100	Poder mineral
+101	Chatarra de hierro
+102	Fósil pequeño
+103	Mineral de cobre
+104	Mineral de plata
+105	Fósil grande
+106	Fragmento de densinio
+107	Piedra encantada
+108	Mineral de oro
+109	Mineral de platino
+110	Roca animosa
+111	Piedra etérea
+112	Tenebrum
+113	Cronocristal
+114	Fragmento metálico
+116	Piedra Incarnus
+120	Poder de la tierra
+121	Limogota
+122	Ala de mariposa
+123	Concha pequeña
+124	Escama pequeña
+125	Piel de bestia
+126	Colmillo afilado
+127	Pelaje mullido
+128	Concha grande
+129	Escama grande
+130	Vendaje mugriento
+131	Piel de animal mágico
+132	Piel de dragón
+133	Pluma cortavientos
+134	Piel de bestia mítica
+140	Poder vegetal
+141	Puñeseta
+142	Nuez pétrea
+143	Hierbalosa
+144	Hierba sabia
+145	Néctar
+146	Alga misteriosa
+147	Madera ígnea
+148	Madera gélida
+149	Hierba brillante
+150	Madera oscura
+151	Cactus gigante
+152	Madera mágica
+153	Savia luminosa
+154	Algodón de hada
+160	Poder mágico
+161	Piedra volcánica
+162	Ampolla de agua fresca
+163	Polvo de hada
+164	Tierra real
+165	Ascua de hada
+166	Bolatrueno
+167	Cristal de hielo
+168	Lodo misterioso
+169	Rocío estelar
+170	Madeja celestial
+171	Telujo
+172	Cenizas de santo
+173	Santo y soma
+174	Cristal de esfuerzo
+180	Poder de las gemas
+181	Ojo rojo
+182	Ojo azul
+183	Ojo amarillo
+184	Ojo verde
+185	Ojo púrpura
+186	Gema roja
+187	Gema azul
+188	Gema amarilla
+189	Gema verde
+190	Orbe rojo
+191	Orbe azul
+192	Orbe amarillo
+193	Orbe verde
+194	Orbe púrpura
+200	Anillo de fuerza
+201	Tatuaje de furia
+202	Gema fiera
+203	Brazalete poderoso
+204	Anillo protector
+205	Pendientes limosos
+206	Gema de protección
+207	Gema del dragón
+208	Anillo de agilidad
+209	Amuleto de conejo
+210	Anillo de vendaval
+211	Protector de meteoro
+212	Anillo de sabiduría
+213	Gafas de erudito
+214	Brazalete de hada
+215	Collar del mal
+216	Anillo de Attihocc
+217	Anillo de Hoakari
+218	Anillo de Wadatsumi
+219	Anillo de guerrero
+220	Anillo de mago
+221	Anillo de sacerdote
+222	Anillo de luchador
+223	Anillo de ladrón
+224	Anillo de juglar
+225	Anillo de domador
+226	Amuleto de cordura
+227	Amuleto plenilunio
+228	Amuleto despertador
+229	Amuleto diligente
+230	Amuleto antídoto
+231	Amuleto rompehechizo
+232	Amuleto sagrado
+233	Anillo de claridad
+234	Anillo plenilunio
+235	Anillo despertador
+236	Anillo diligente
+237	Aro contra
+238	Anillo rompehechizo
+239	Anillo sagrado
+240	Gargantilla de cuero
+241	Gargantilla bélica
+242	Gargantilla leal
+243	Cola de conejo
+244	Cinto de ermitaño
+245	Anillo de Argón
+246	Monóculo de ladrón
+247	Capa espectral
+248	Capa fantasma
+249	Pendientes estrella
+250	Pendientes estelares
+251	Broche de meteoro
+252	Rosario de plata
+253	Collar de oro
+254	Tiara de diamantes
+255	Anillo de bondad
+256	Anillo de diosa
+257	Cinto de artesano
+258	Cinto de maestro
+259	Cinto antimetal
+260	Colgante afortunado
+261	Pañuelo de vendaval
+262	Brazalete de fuerza
+263	Brazalete protector
+264	Brazalete ágil
+265	Brazalete sabio
+266	Brazalete de brío
+267	Broche de señora
+268	Anillo rústico
+269	Brazalete rústico
+270	Hebilla rústica
+271	Pendientes veloces
+272	Anillo de vigor
+273	Brazalete de vigor
+274	Colgante de vigor
+275	Anillo de fortuna
+276	Brazalete de fortuna
+277	Colgante de fortuna
+278	Anillo radiante
+279	Brazalete radiante
+280	Colgante radiante
+281	Anillo de llamada
+282	Brazalete de llamada
+283	Colgante de llamada
+284	Anillo de bailarín
+285	Anillo de pirata
+286	Anillo de utensilista
+287	Anillo de estrella
+301	Sello rompefuego
+302	Sello rompeagua
+303	Sello rompeviento
+304	Sello rompetierra
+305	Sello rompeexplosión
+306	Sello rompehielo
+307	Sello romperrayos
+308	Sello rompegravedad
+309	Sello rompeluz
+310	Sello rompesombras
+311	Sello rompeconfusión
+312	Sello rompeparálisis
+313	Sello rompesueño
+314	Sello rompeinacción
+315	Sello rompeveneno
+316	Sello rompemaldición
+317	Sello rompemuerte
+318	Sello debilitador
+319	Sello perturbador
+320	Sello antifuego
+321	Sello antiagua
+322	Sello antiviento
+323	Sello antitierra
+324	Sello antiexplosión
+325	Sello antihielo
+326	Sello antirrayos
+327	Sello antigravedad
+328	Sello antiluz
+329	Sello antisombras
+330	Sello guarda ATQ
+331	Sello guarda DEF
+332	Sello guarda AGI
+333	Sello guarda SAB
+334	Sello de precisión
+335	Sello de resistencia
+336	Sello antirrobo PM
+337	Sello antirrobo E.
+338	Sello anticonfusión
+339	Sello antiparálisis
+340	Sello antisueño
+341	Sello antiinacción
+342	Sello antiveneno
+343	Sello antimaldición
+344	Sello antimuerte
+345	Sello vital
+346	Sello mágico
+347	Sello de fuerza
+348	Sello de defensa
+349	Sello de agilidad
+350	Sello de sabiduría
+351	Sello de destreza
+352	Sello vital de oro
+353	Sello mágico de oro
+354	Sello fuerza de oro
+355	Sello defensa de oro
+356	Sello ágil de oro
+357	Sello sabio de oro
+358	Sello destreza oro
+365	Sello de daño
+366	Sello de daño plata
+367	Sello de daño oro
+368	Sello crítico
+369	Sello crítico plata
+370	Sello crítico oro
+371	Sello arcano
+372	Sello arcano plata
+373	Sello arcano oro
+374	Sello de furor
+375	Sello de furor plata
+376	Sello de furor oro
+401	Libro: Fuego
+402	Libro: Fuego+
+403	Libro: Fuego SP
+404	Libro: Fuego EX
+405	Libro: Agua
+406	Libro: Agua+
+407	Libro: Agua SP
+408	Libro: Agua EX
+409	Libro: Viento
+410	Libro: Viento+
+411	Libro: Viento SP
+412	Libro: Viento EX
+413	Libro: Tierra
+414	Libro: Tierra+
+415	Libro: Tierra SP
+416	Libro: Tierra EX
+417	Libro: Explosión
+418	Libro: Explosión+
+419	Libro: Explosión SP
+420	Libro: Explosión EX
+421	Libro: Hielo
+422	Libro: Hielo+
+423	Libro: Hielo SP
+424	Libro: Hielo EX
+425	Libro: Rayo
+426	Libro: Rayo+
+427	Libro: Rayo SP
+428	Libro: Rayo EX
+429	Libro: Gravedad
+430	Libro: Gravedad+
+431	Libro: Gravedad SP
+432	Libro: Gravedad EX
+433	Libro: Luz
+434	Libro: Luz+
+435	Libro: Luz SP
+436	Libro: Luz EX
+437	Libro: Oscuridad
+438	Libro: Oscuridad+
+439	Libro: Oscuridad SP
+440	Libro: Oscuridad EX
+441	Libro: Fuego y explosión
+442	L. Fuego y explosión+
+443	L. Fuego y explosión SP
+444	Libro: Agua y hielo
+445	Libro: Agua y hielo+
+446	Libro: Agua y hielo SP
+447	Libro: Viento y rayo
+448	Libro: Viento y rayo+
+449	Libro: Viento y rayo SP
+450	Libro: Tierra y gravedad
+451	L. Tierra y gravedad+
+452	L. Tierra y gravedad SP
+453	Libro: Explosión latente
+454	Libro: Explosión latente+
+455	L. Explosión latente SP
+456	Libro: Hielo latente
+457	Libro: Hielo latente+
+458	Libro: Hielo latente SP
+459	Libro: Rayo latente
+460	Libro: Rayo latente+
+461	Libro: Rayo latente SP
+462	Libro: Gravedad latente
+463	L. Gravedad latente+
+464	L. Gravedad latente SP
+465	Libro: Guarda: fuego
+466	Libro: Guarda: fuego+
+467	Libro: Guarda: fuego SP
+468	Libro: Guarda: agua
+469	Libro: Guarda: agua+
+470	Libro: Guarda: agua SP
+471	Libro: Guarda: viento
+472	Libro: Guarda: viento+
+473	Libro: Guarda: viento SP
+474	Libro: Guarda: tierra
+475	Libro: Guarda: tierra+
+476	Libro: Guarda: tierra SP
+477	Libro: Guarda: explosión
+478	L. Guarda: explosión+
+479	L. Guarda: explosión SP
+480	Libro: Guarda: hielo
+481	Libro: Guarda: hielo+
+482	Libro: Guarda: hielo SP
+483	Libro: Guarda: rayo
+484	Libro: Guarda: rayo+
+485	Libro: Guarda: rayo SP
+486	Libro: Guarda: gravedad
+487	L. Guarda: gravedad+
+488	L. Guarda: gravedad SP
+489	Libro: Guarda: luz
+490	Libro: Guarda: luz+
+491	Libro: Guarda: luz SP
+492	Libro: Guarda: oscuridad
+493	L. Guarda: oscuridad+
+494	L. Guarda: oscuridad SP
+495	Libro: Guarda: ATQ
+496	Libro: Guarda: ATQ+
+497	Libro: Guarda: ATQ SP
+498	Libro: Guarda: DEF
+499	Libro: Guarda: DEF+
+500	Libro: Guarda: DEF SP
+501	Libro: Guarda: AGI
+502	Libro: Guarda: AGI+
+503	Libro: Guarda: AGI SP
+504	Libro: Guarda: SAB
+505	Libro: Guarda: SAB+
+506	Libro: Guarda: SAB SP
+507	Libro: Guarda: precisión
+508	L. Guarda: precisión+
+509	L. Guarda: precisión SP
+510	L. Guarda: resistencia
+511	L. Guarda: resistencia+
+512	L. Guarda: resistencia SP
+513	Libro: Guarda: robo PM
+514	Libro: Guarda: robo PM+
+515	L. Guarda: robo PM SP
+516	L. Guarda: robo energía
+517	L. G. robo energía+
+518	L. G. robo energía SP
+519	Libro: Guarda: confusión
+520	L. Guarda: confusión+
+521	L. Guarda: confusión SP
+522	Libro: Guarda: sueño
+523	Libro: Guarda: sueño+
+524	Libro: Guarda: sueño SP
+525	Libro: Guarda: parálisis
+526	Libro: Guarda: parálisis+
+527	L. Guarda: parálisis SP
+528	Libro: Guarda: inacción
+529	Libro: Guarda: inacción+
+530	L. Guarda: inacción SP
+531	Libro: Guarda: veneno
+532	Libro: Guarda: veneno+
+533	L. Guarda: veneno SP
+534	Libro: Guarda: maldición
+535	L. Guarda: maldición+
+536	L. Guarda: maldición SP
+537	Libro: Guarda: muerte
+538	Libro: Guarda: muerte+
+539	L. Guarda: muerte SP
+540	L. Guarda fuego/expl.+
+541	L. G. fuego/expl. SP
+542	L. Guarda agua/hielo+
+543	L. Guarda agua/hielo SP
+544	L. Guarda viento/rayo+
+545	L. Guarda viento/rayo SP
+546	L. Guarda tierra/grav.+
+547	L. Guarda tierra/grav. SP
+548	Libro: Guarda lava+
+549	Libro: Guarda lava SP
+550	Libro: Guarda ventisca+
+551	L. Guarda ventisca SP
+552	L. Guarda fuego/rayo+
+553	L. Guarda fuego/rayo SP
+554	L. G. mar profundo+
+555	L. G. mar profundo SP
+556	Libro: Confusión+
+557	Libro: Confusión SP
+558	Libro: Sueño+
+559	Libro: Sueño SP
+560	Libro: Parálisis+
+561	Libro: Parálisis SP
+562	Libro: Inacción+
+563	Libro: Inacción SP
+564	Libro: Veneno+
+565	Libro: Veneno SP
+566	Libro: Maldición+
+567	Libro: Maldición SP
+568	Libro: Mejora PV 1
+569	Libro: Mejora PV 2
+570	Libro: Mejora PV 3
+571	Libro: Mejora PV SP
+572	Libro: Mejora PM 1
+573	Libro: Mejora PM 2
+574	Libro: Mejora PM 3
+575	Libro: Mejora PM SP
+576	Libro: Mejora ATQ 1
+577	Libro: Mejora ATQ 2
+578	Libro: Mejora ATQ 3
+579	Libro: Mejora ATQ SP
+580	Libro: Mejora DEF 1
+581	Libro: Mejora DEF 2
+582	Libro: Mejora DEF 3
+583	Libro: Mejora DEF SP
+584	Libro: Mejora AGI 1
+585	Libro: Mejora AGI 2
+586	Libro: Mejora AGI 3
+587	Libro: Mejora AGI SP
+588	Libro: Mejora SAB 1
+589	Libro: Mejora SAB 2
+590	Libro: Mejora SAB 3
+591	Libro: Mejora SAB SP
+592	Libro: Guerrero
+593	Libro: Mago
+594	Libro: Sacerdote
+595	Libro: Luchador
+596	Libro: Ladrón
+597	Libro: Juglar
+598	Libro: Armamentalista
+599	Libro: Paladín
+600	Libro: Sabio
+601	Libro: Gladiador
+602	Libro: Luchador mágico
+603	Libro: Monje
+604	Libro: Guardabosques
+605	Libro: Ladrón fantasma
+606	Libro: Mercader
+607	Libro: Pirata
+608	Libro: Pastor
+609	Libro: Adivino
+610	Libro: Trovador
+611	Libro: Bailarín
+612	Libro: Bufón
+613	Libro: Espadachín
+614	Libro: Archimago
+615	Libro: Prelado
+616	Libro: Campeón
+617	Libro: Asesino
+618	Libro: Estrella
+619	Libro: Limos
+620	Libro: Limos+
+621	Libro: Limos SP
+622	Libro: Dragones
+623	Libro: Dragones+
+624	Libro: Dragones SP
+625	Libro: Bestias
+626	Libro: Bestias+
+627	Libro: Bestias SP
+628	Libro: Naturaleza
+629	Libro: Naturaleza+
+630	Libro: Naturaleza SP
+631	Libro: Demonios
+632	Libro: Demonios+
+633	Libro: Demonios SP
+634	Libro: No muertos
+635	Libro: No muertos+
+636	Libro: No muertos SP
+637	Libro: Materiales
+638	Libro: Materiales+
+639	Libro: Materiales SP
+640	Libro: Corruptos
+641	Libro: Corruptos+
+642	Libro: Corruptos SP
+643	Libro: Maravillas
+644	Libro: Maravillas+
+645	Libro: Maravillas SP
+646	Libro: Muerte+
+647	Libro: Muerte SP
+652	Libro: Aliento ígneo
+653	Libro: Aliento ígneo+
+654	Libro: Aliento ígneo SP
+655	Libro: Aliento gélido
+656	Libro: Aliento gélido+
+657	Libro: Aliento gélido SP
+658	L. Aliento fuego/hielo+
+659	L. Aliento fuego/hielo SP
+660	Libro: Aliento pútrido
+661	Libro: Aliento pútrido+
+662	Libro: Aliento pútrido SP
+663	Libro: Aliento radiante
+664	Libro: Aliento radiante+
+665	L. Aliento radiante SP
+666	Libro: Poder pequeño
+667	Libro: Poder pequeño SP
+668	Libro: Poder normal
+669	Libro: Poder normal SP
+670	Libro: Poder mega
+671	Libro: Poder mega SP
+672	Libro: Poder giga
+673	Libro: Poder giga SP
+674	Libro: Poder supergiga
+675	L. Poder supergiga SP
+676	Libro: Sanador
+677	Libro: Sanador SP
+678	Libro: Curalotodo
+679	Libro: Curalotodo SP
+680	Libro: Purificador
+681	Libro: Purificador SP
+682	Libro: Recuperación PM
+683	L. Recuperación PM SP
+684	Libro: Niebla negra
+685	Libro: Niebla negra SP
+686	Libro: Niebla roja
+687	Libro: Niebla roja SP
+688	Libro: Niebla blanca
+689	Libro: Niebla blanca SP
+690	Libro: Niebla abisal
+691	Libro: Niebla abisal SP
+692	Libro: Niebla celeste
+693	Libro: Niebla celeste SP
+700	Libro: Hipnotizador
+701	Libro: Envenenador
+702	Libro: Terror
+703	Libro: Infierno
+704	Libro: Sacrificio
+705	Libro: Inspiración
+706	Libro: Pesadilla
+707	Libro: Sueño gélido
+708	Libro: Valor
+709	Libro: Artes acuáticas
+710	Libro: Aplastagigantes
+711	Libro: Fantasma
+712	Libro: Jinete de limo
+713	Libro: Armadura inquieta
+714	Libro: Máquina de matar
+715	Libro: Seta macabra
+716	Libro: Gallitoro dormilón
+717	Libro: Cíclope Gigante
+718	Libro: Trol jefe
+719	Libro: Leñasaurio
+720	Libro: Dracogento
+721	Libro: Potenciador
+722	Libro: Debilitador
+723	Libro: Zoma
+724	Libro: Draconarius
+725	Libro: Malroth
+726	Libro: Estark
+727	Libro: Psaro
+728	Libro: Nimzo
+729	Libro: Mortamor
+730	Libro: Orgodemir
+731	Libro: Rhapthorne men.
+732	Libro: Luzbel
+733	Libro: Nelgel
+734	Libro: Rey del Desastre
+735	Libro: Anlucia oscura
+736	Libro: Joker
+737	Libro: As de Picas
+738	Libro: As de Picalupus
+739	Libro: Dr. Snaptruo
+740	Libro: Leonyx
+741	Libro: Baboodread
+742	Libro: Miraclare
+743	Libro: Rey sin nombre
+744	Libro: Juggerwroth
+745	Libro: Shadroth
+746	Libro: Vurato
+747	Libro: Ramia
+748	Libro: Pajarracos divinos
+749	Libro: Amo dragoviano
+750	Libro: Roboarm. guerr.
+751	Libro: Máq. supermortal
+752	Libro: Máquina del vacío
+753	Libro: Pavo prisma
+754	Libro: En obras
+755	Libro: Dinamita
+756	Libro: Cofre mimético
+757	Libro: Espíritu fronda
+758	Libro: Guard. árbol osc.
+759	Libro: Guardián selvát.
+760	Libro: Gilgeesh acuático
+761	Libro: Barkeros celeste
+762	Libro: Ánima Mammon
+763	Libro: Vórtice impuro
+764	Libro: Globo tóxico
+765	Libro: Autómata Urubea
+766	Libro: Gullray
+767	Libro: Estratega Iddo
+768	Libro: General Fuzma
+769	Libro: Aragne
+770	Libro: General Gejura
+771	Libro: Juliante
+772	Libro: Pleshauna
+773	Libro: Hechicera Marine
+774	Libro: Generala Belinda
+775	Libro: Generala Brenda
+776	Libro: Oren espectral
+777	Libro: General lunar
+778	Libro: Zaigas
+779	Libro: Zexen
+780	Libro: Jefe Jiggis
+781	Libro: Machoscuro
+782	Libro: Guardián abisal
+783	Libro: Purrgatroyd
+784	Libro: Pusgon
+785	Libro: Pusgon despierto
+786	Libro: Rey Bermud
+787	Libro: Zeldorado
+788	Libro: Bruja Valencia
+789	Libro: Basagrande
+790	Libro: Kukulkannibal
+791	Libro: Razerburn
+792	Libro: Dragón alado rojo
+793	Libro: Dragón alado azul
+794	Libro: Dragón alado am.
+795	Libro: Fles funesto
+796	Libro: Boshock
+797	Libro: Bundold
+798	Libro: Azamook
+799	Libro: Itaburu
+800	Libro: Snap Todopod.
+801	Libro: Jagarma
+811	Libro: Guarda: fuego EX
+812	Libro: Guarda: agua EX
+813	Libro: Guarda: viento EX
+814	Libro: Guarda: tierra EX
+815	L. Guarda: explosión EX
+816	Libro: Guarda: hielo EX
+817	Libro: Guarda: rayo EX
+818	L. Guarda: gravedad EX
+819	Libro: Guarda: luz EX
+820	L. Guarda: oscuridad EX
+821	Libro: Guarda: ATQ EX
+822	Libro: Guarda: DEF EX
+823	Libro: Guarda: AGI EX
+824	Libro: Guarda: SAB EX
+825	L. Guarda: precisión EX
+826	L. G. resistencia EX
+827	L. Guarda: robo PM EX
+828	L. G. robo energía EX
+829	L. Guarda: confusión EX
+830	Libro: Guarda: sueño EX
+831	L. Guarda: parálisis EX
+832	L. Guarda: inacción EX
+833	L. Guarda: veneno EX
+834	L. Guarda: maldición EX
+835	L. Guarda: muerte EX
+836	L. G. fuego/expl. EX
+837	L. Guarda agua/hielo EX
+838	L. Guarda viento/rayo EX
+839	L. G. tierra/grav. EX
+840	Libro: Guarda lava EX
+841	L. Guarda ventisca EX
+842	L. Guarda fuego/rayo EX
+843	L. G. mar profundo EX
+845	Libro: Guerrero novato
+846	Libro: Guerrero SP
+847	Libro: Guerrero EX
+848	Libro: Mago novato
+849	Libro: Mago SP
+850	Libro: Mago EX
+851	Libro: Sacerdote novato
+852	Libro: Sacerdote SP
+853	Libro: Sacerdote EX
+854	Libro: Luchador novato
+855	Libro: Luchador SP
+856	Libro: Luchador EX
+857	Libro: Ladrón novato
+858	Libro: Ladrón SP
+859	Libro: Ladrón EX
+860	Libro: Juglar novato
+861	Libro: Juglar SP
+862	Libro: Juglar EX
+866	Libro: Confusión
+867	Libro: Sueño
+868	Libro: Parálisis
+869	Libro: Inacción
+870	Libro: Veneno
+871	Libro: Maldición
+872	Libro: Muerte
+873	L. Gran poder oriental
+874	Libro: Misterio occidental
+875	Libro: Poder volcánico
+876	L. Poder del mar helado
+877	L. Poder de la tormenta
+878	Libro: Poder divino
+879	Libro: Poder abisal
+880	Libro: Poder volcánico SP
+881	Libro: Mar helado SP
+882	Libro: Tormenta SP
+883	Libro: Poder divino SP
+884	Libro: Poder abisal SP
+885	Libro: Poder regio SP
+886	L. Poder demoníaco SP
+887	L. DQ 30 aniversario SP
+901	Piedra silenciosa
+902	Piedra caída
+903	Piedra espiritual
+904	Piedra glacial
+905	Piedra ferruginosa
+906	Piedra volcánica
+911	Arte del carnicero
+912	Arte del comercio
+915	Mapa pirata
+916	Trozo de carta náutica
+917	Tesoro de Cuervo
+921	Alma limo corrupto
+922	Alma quimera c.
+923	Alma calamar real c.
+924	Alma draconio c.
+925	Alma pavo prisma c.
+931	Conducto de Esperanza
+932	Conducto de la Ambición
+933	Conducto del Desespero
+935	Códice demoníaco I
+936	Códice demoníaco II
+937	Códice del vacío I
+938	Códice del vacío II
+939	Códice ilusorio I
+940	Códice ilusorio II
+941	Chip oscuro α
+942	Chip oscuro β
+943	Chip oscuro γ
+944	Chip oscuro Ζ
+945	Chip oscuro Ω
+947	Vale de combate Dai
+951	Llave del jardín
+954	Emblema de guardia
+955	Llave de la prisión
+956	Orbe de luz
+961	Códice infernal II
+962	Códice dracónico I
+963	Códice dracónico II
+968	Códice funesto I
+969	Códice funesto II
+970	Códice ruinoso I
+971	Códice ruinoso II
+974	Códice espectral I
+975	Códice espectral II
+979	Espejo de Ra
+980	Poder del cielo
+981	Poder del agua
+982	Cuerno de jade
+983	Tesoro Incarnus
+984	Fragmento brillante
+985	Frag. de alma Incarnus
+987	Diario del magnate
+988	Diario sacerd. estelar
+989	Diario del aventurero
+990	Diario del rey luchador
+991	Diario del bersérker
+992	Diario heredero héroe
+993	Diario del santo
+995	Álbum de Peludín I
+996	Álbum de Peludín II
+997	Álbum de Peludoncho I
+998	Álbum de Peludoncho II
+999	Normal Species Drop
+1000	Gold
+1001	Mimic
+1004	Arte de los objetos
+1005	Arte del reclutador
+1006	Vale de accesorios
+1007	Kit reparador de Sancho
+1009	Lingote de oro
+1011	Libro: Patxi
+1012	Libro: Guiv. aguj. negro
+1013	Libro: Nokturnus
+1014	Libro: Divinidad
+1015	Libro: Hargon
+1016	Libro: Ruina
+1017	Libro: Gran Estark
+1018	Libro: Marquis de Léon
+1019	Libro: Rey sanguinino
+1020	Libro: Azimuthia
+1021	Libro: Tanque Schleiman
+1022	Libro: Familia limosa
+1023	Libro: Pipit
+1024	Libro: Dragón Zenithia
+1025	Libro: Baramos
+1026	Libro: Xenlon
+1027	Libro: Dragón imperial
+1028	Libro: Cancri
+1029	Libro: Héroes Lim.
+1030	L. Guerrero de escarcha
+1031	Libro: Espíritu del cometa
+1032	Libro: Munchie
+1033	Libro: Capitán Cuervo
+1034	Libro: Darck
+1035	Libro: Blackmar
+1036	Libro: Fafnir
+1037	Libro: Tiranodestructor
+1038	Libro: Emp. Ventigre
+1039	Libro: Emp. Flambú
+1040	Libro: Emp. Acuquel
+1041	Libro: Emp. Terrurso
+1042	Libro: Jester
+1043	Libro: Psaro
+1044	Libro: Omega Rolex
+1045	Libro: Madullajah Marid
+1046	Libro: As de diamagones
+1047	Libro: As de corrapaces
+1048	Libro: As de trebolones
+1049	Libro: Fractos desatado
+1050	Libro: Limo sublime
+1051	Libro: Cobrara
+1052	Libro: Sagitarius
+1053	Libro: Alfil Ladja
+1054	Libro: Murdaw
+1055	Libro: Dhoulmagus
+1056	Libro: Dragris
+1057	Libro: Luis Candelas
+1058	Libro: Leopold
+1059	Libro: Rigor Mortex
+1060	Libro: Togamihime
+1061	Libro: Excalipurr
+1062	Libro: Hammibal
+1063	Libro: Pajarraken
+1064	Libro: Heraldo Luminoso
+1065	Libro: Lord Draco
+1066	Libro: Don Topo
+1067	Libro: Terminal Q484
+1068	Libro: Miniclán Alefgrado
+1069	Libro: Miniclán Aliahan
+1070	Libro: Miniclán Zenith
+1071	Libro: Miniclán Trodain
+1072	Libro: Genosidoh
+1073	Libro: Asura Zoma
+1074	Libro: Psaro psíquico
+1075	Libro: Aleación nochora
+1076	Libro: Motor nochoro
+1077	Libro: Doncella oriental
+1078	L. Doncella occidental
+1079	Libro: Vearn
+1080	Libro: Vearn, ojo dem.
+1081	Libro: Kill-Vearn
+1082	Libro: Myst-Vearn
+1083	Libro: Gome-chan
+1084	Libro: Brass
+1085	Libro: Chiu

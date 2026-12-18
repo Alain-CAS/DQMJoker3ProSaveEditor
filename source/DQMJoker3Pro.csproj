@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>7.5.2</Version>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ui.en.tsv" WithCulture="false" LogicalName="UIEnglish"/>
+    <EmbeddedResource Include="names.en.tsv" WithCulture="false" LogicalName="NamesEnglish"/>
+    <EmbeddedResource Include="manual.en.tsv" WithCulture="false" LogicalName="EnglishBook"/>
+    <EmbeddedResource Include="speciescode.tsv" LogicalName="SpeciesCode"/>
+    <EmbeddedResource Include="icons.dat" LogicalName="GameIcons"/>
+    <EmbeddedResource Include="gamehelp.tsv" LogicalName="GameHelp"/>
+    <EmbeddedResource Include="skillpoints.tsv" LogicalName="GamePoints"/>
+    <EmbeddedResource Include="experience.tsv" LogicalName="Experience"/>
+    <EmbeddedResource Include="skillcaps.tsv" LogicalName="SkillCaps"/>
+    <EmbeddedResource Include="recipes.tsv" LogicalName="Recipes"/>
+    <EmbeddedResource Include="profiles.tsv" LogicalName="Profiles"/>
+    <EmbeddedResource Include="manual.tsv" LogicalName="Manual"/>
+    <EmbeddedResource Include="guide.tsv" LogicalName="Catalog" />
+    <EmbeddedResource Include="Portraits/*.jpg" LogicalName="Portraits.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="info/*.txt" LogicalName="info.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

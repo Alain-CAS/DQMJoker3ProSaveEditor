@@ -1,0 +1,291 @@
+﻿DQM Joker 3 Professional · Editor de partidas 7.5.2
+Windows x64 · Español
+
+7.5.2 · Límites de PV base observados en consola para tamaño normal ★★ con ambos reflejos permanentes y sin acciones múltiples. Itaburu con Metal ultraduro admite 289 PV y Limo rey platino con Metal duro admite 181 PV. La revisión conserva las demás estimaciones. Abrir la partida no modifica los atributos.
+
+7.5.1 · Se comprueban por separado los dos bytes del código de accesorios y sellos. En Accesorios > Comprobar accesorios y sellos, si se detecta el patrón de error de 7.5, Aplicar recalcula esos códigos. Guarda con otro nombre y comprueba el resultado en el juego. No se modifican las estadísticas ni los vínculos.
+
+NOVEDADES 7.5 · ACCESORIOS Y SELLOS
+
+En Accesorios, pulsa Comprobar accesorios y sellos. El resumen se actualiza al entrar en la pestaña y al aplicar cambios. Puedes seleccionar y copiar el texto del informe. Consultarlo no cambia los datos.
+
+Errores recoge los códigos incorrectos, los tipos desconocidos, los identificadores duplicados y los problemas de ranuras o de vínculos. Avisos muestra las piezas que comparten varios monstruos y las diferencias entre la copia equipada y la bolsa. Un aviso por sí solo no implica que el juego rechace al monstruo.
+
+Al editar un accesorio se actualizan sus sellos, las posiciones, los códigos y las copias equipadas de la misma serie. Revisa los portadores que aparecen en la ventana antes de aplicar cambios a una pieza compartida. Cambiar un sello libre también recalcula su código. Para conservar una copia antigua distinta, cancela la edición. Guarda en una copia de la partida. La comprobación local no certifica la validez online.
+
+NOVEDADES 7.4 · CAMBIO DE TAMAÑO
+
+En Monstruos, pulsa el tamaño situado debajo de Síntesis o los tres puntos del primer rasgo. Elige el nuevo tamaño. Puedes pasar de una plaza a varias y viceversa. Cuerpo pequeño y Cuerpo normal ocupan 1 plaza, Megacuerpo 2, Gigacuerpo 3 y Supergigacuerpo 4. En Añadir monstruo el tamaño inicial es el de la especie y se puede cambiar antes de crear.
+
+La vista previa indica las estadísticas antes y después, el máximo estimado, los rasgos, el coste y las ranuras. Aplicar conserva la proporción respecto al máximo estimado de cada atributo, con redondeo y sin superar el nuevo máximo. Los PV y PM actuales se ajustan sin revivir a un monstruo debilitado. Si faltan máximos fiables, se avisa y se mantienen las estadísticas.
+
+Cuando el juego de rasgos coincide con el natural, la sustitución por el conjunto natural del tamaño elegido está preseleccionada. Con rasgos personalizados se propone conservarlos. Revisa la vista previa. La primera fila solo admite tamaños y el resto los excluye. Se mantienen los árboles y sus puntos. Si sobran, corrige las filas señaladas antes de usar la partida. No se reorganiza el equipo automáticamente.
+
+Los avisos de rasgos, coste, habilidades o plazas no bloquean el guardado. Las fichas con código coherente siguen recalculándose. Un código correcto no demuestra la validez de la combinación. Si la ficha ya estaba dañada, usa la revisión. Prueba en reserva y guarda una copia.
+
+INICIO
+Extrae el ZIP y abre DQMJoker3Pro.exe. El programa incluye .NET y los cuatro catálogos. Elige Archivo > Abrir partida o arrastra el archivo SaveData. Usa la partida exportada, no un estado rápido del emulador. La carpeta debe admitir escritura. Esta versión comprueba la estructura spd1 de 228 356 bytes.
+
+NOVEDADES 7.3 · ESPAÑOL E INGLÉS
+
+El menú Idioma aparece junto a Consultar objetos. Elige English para cambiar la interfaz. Para volver, abre Language y elige Español. La preferencia se guarda en %LOCALAPPDATA%\DQMJoker3Pro\language.txt. Si Windows impide escribirla se mantiene durante la sesión. Al cambiar de idioma se conservan el guardado abierto, los cambios aplicados y los apodos.
+
+Los nombres de especies siguen la guía y las tablas en inglés. Otras traducciones son descriptivas y pueden diferir de las de otros parches. Algunas notas de la guía, ayudas de objetos y textos de referencia se conservan en español. Las entradas del historial conservan el idioma en que se crearon.
+
+NOVEDADES 7.2 · AVISOS JUNTO A LOS ATRIBUTOS
+
+En Monstruos, el número a la derecha de cada campo indica el máximo estimado para PV máximos, PM máximos, ataque, defensa, agilidad y sabiduría. Pasa el ratón sobre el indicador para ver el detalle.
+
+✓ Verde · El valor está dentro del máximo estimado, incluido el propio máximo.
+! Rojo · El valor supera el máximo estimado. El aviso indica en cuántos puntos te pasas. Si el valor supera el límite real, el juego puede marcar como inválidos al ejemplar y a las crías que obtengas al fusionarlo, aunque puedas utilizarlo en la partida.
+? Gris · Faltan datos para calcular el máximo o la entrada está incompleta.
+
+El límite se actualiza al cambiar de especie, tamaño, rasgos, síntesis o modalidad ★★. Usa la misma referencia que Límites y síntesis. Compara los atributos base antes de las bonificaciones externas. No calcula el crecimiento exacto para cada nivel ni garantiza que el juego acepte la ficha completa.
+
+Los avisos no bloquean la edición ni el guardado. Se conservan el rango numérico del editor y el recálculo automático de la versión 7.1. Si quieres probar valores altos, usa Archivo > Guardar una copia.
+
+NOVEDADES 7.1 · RECÁLCULO AUTOMÁTICO
+
+Al editar una ficha cuyo código coincide, el editor actualiza el código en cada cambio. Conserva el número de serie. Puedes combinar cambios y guardar directamente mediante Archivo > Guardar una copia.
+
+Se incluyen apodo, especie, nivel, experiencia, síntesis (+ y ★★), rasgos, árboles de habilidades, padres, apodos de los padres, abuelos y los seis atributos base. Algunos datos, como los puntos asignados dentro de un árbol, no intervienen en el cálculo. En esos casos el código se mantiene.
+
+Si dejas temporalmente el apodo en blanco, termina de escribirlo antes de guardar. Si al abrir el archivo ya faltaba el código o había una discrepancia, usa Comprobar código y revisa la reconstrucción. Después de reconstruir, los cambios siguientes ya se recalculan automáticamente.
+
+El código refleja lo que has editado. Por ejemplo, al cambiar el nivel sigues teniendo que revisar la experiencia y los atributos. El editor no ajusta automáticamente sus valores ni garantiza que el juego admita todas las combinaciones posibles. Conserva una copia de la partida original.
+
+Las instrucciones antiguas sobre recálculo manual quedan sustituidas por las de esta versión.
+
+NOVEDADES 7.0 · CÓDIGOS Y RECONSTRUCCIÓN
+
+Estas instrucciones sustituyen las antiguas de recálculo y creación. Trabaja sobre una copia y usa Archivo > Guardar una copia. Comprueba el resultado en el juego sin conexión antes de conservar los cambios o usar un ejemplar en una síntesis.
+
+Monstruos. Cuando el código inicial coincide, el editor lo recalcula al modificar PV máximos, PM máximos, ataque, defensa, agilidad o sabiduría. Conserva los valores actuales de PV y PM. La función mantiene los atributos que elijas. No estima el crecimiento natural de un ejemplar a partir de su nivel. Otros cambios, por ejemplo el apodo o las habilidades, pueden dejar la ficha pendiente de revisión.
+
+Comprobar código abre la revisión del ejemplar. Si la ficha ya estaba dañada, el recálculo automático queda desactivado para ella. Revisa primero sus datos y corrige los errores conocidos. Si dispones de un original válido y quieres recuperar los valores originales, usa Recuperar de copia.
+
+Revisión de monstruos. La columna Código indica si el valor coincide con el cálculo local. Activa Solo pendientes de reconstrucción y elige Reconstruir selección o Reconstruir lista filtrada. Lee la vista previa y pulsa Aplicar. Se omiten formatos desconocidos y determinadas incompatibilidades de nivel, síntesis o simientes. En ★★ de nivel 120 se eleva la experiencia hasta el mínimo de la especie si falta y se anula el umbral del nivel siguiente. Los demás avisos deben revisarse por separado.
+
+Añadir monstruo. El creador calcula un código propio al asignar la nueva serie. La ficha inicial, la genealogía y las formas avanzadas son experimentales. La coincidencia del código no demuestra que la obtención, los atributos o la genealogía sean válidos. La comprobación definitiva queda pendiente en el juego.
+
+Pruebas locales. Se reprodujeron 480 códigos de 481 fichas distintas con código reconocible. La excepción era el Robogallo editado a 249 de ataque que el juego rechazó. Su reconstrucción reprodujo la ficha de la prueba E. Las 726 especies se pudieron insertar por separado con código coherente. La interfaz en Windows y los nuevos ejemplares en consola están pendientes de prueba.
+
+HISTORIAL DE VERSIONES ANTERIORES
+
+NOVEDADES 6.9 · ATRIBUTOS BASE, HISTORIA E ICONOS
+
+En Monstruos, abre una copia que contenga un ejemplar aceptado por el juego. Cambia únicamente uno o varios de los seis atributos base (PV máximos, PM máximos, ataque, defensa, agilidad o sabiduría). Pulsa Recalcular atributos, revisa las diferencias y pulsa Aplicar. Usa Archivo > Guardar una copia. Si editas de nuevo algún atributo vuelve a recalcular antes de guardar. Para otro monstruo repite la operación en su propia ficha.
+
+El cálculo parte de la ficha al abrir la partida, aunque se esté comparando con otro archivo. La aplicación conserva los PV y PM actuales. Si hay cambios de especie, apodo, nivel, experiencia, equipo en la ficha, habilidades, linaje u otros datos, la operación se bloquea. Una ficha nueva o sin código reconocible tampoco se admite. La función no se ejecuta automáticamente al guardar. Es experimental. No sustituye una partida anterior válida ni repara un código incorrecto de partida. Haz las pruebas sin conexión.
+
+En Síntesis ★★ se indica si los guiones de la historia parecen haber activado la fase de Hogan, el diálogo y la opción de síntesis. Solo lectura. La activación individual en esa ventana sigue siendo experimental y separada del progreso.
+
+La lista muestra los iconos de la versión aportada. La enciclopedia mantiene también las ilustraciones y permite ver el icono completo. Para las seis especies sin archivo por ID principal se usan sus variantes correspondientes.
+NOVEDADES 6.8 · DATOS DE LA VERSIÓN DE JUEGO APORTADA
+
+Se han usado las tablas principales de Parameter y los textos de Message. Las notas históricas de versiones anteriores pueden mencionar límites o términos antiguos. No es necesario instalar los archivos del juego.
+
+BOLSA
+La columna Tope y la ayuda de la fila seleccionada muestran el límite y la descripción. La búsqueda también reconoce los nombres anteriores de los objetos. Los lotes respetan el tope de cada fila y el alcance de su pestaña. Los objetos con tope cero y las cantidades originales por encima del máximo quedan en consulta. Los cambios en Clave pueden interferir con la historia incluso dentro de los límites. Trabaja sobre una copia.
+
+MONSTRUOS
+Límites y síntesis muestra la experiencia de entrada al nivel, el umbral del guardado y el acumulado de puntos según la tabla de niveles. No incluye herencia ni ajustes especiales. La revisión evita comparar el umbral siguiente con la tabla al alcanzar el tope de nivel. La alerta de nivel 120 con umbral no nulo sigue activa. Un aviso por sí solo no confirma la invalidez.
+
+Los nombres de objetos, rasgos y habilidades proceden de esta traducción. En las especies se conservan algunos nombres castellanos completos frente a las abreviaturas de pantalla. Se han contrastado los valores base, los rasgos, los árboles naturales y los puntos máximos. La creación manual ahora usa la experiencia del juego para el paso al nivel 2. Sus estadísticas iniciales y la creación de registros internos completos siguen siendo experimentales.
+
+El selector de síntesis distingue Juego, Guía y Alternativa sin verificar. Las recetas marcadas Juego tienen coincidencia directa de identificadores en CouplingKindParam o Coupling4Param. No se presupone que los identificadores alternativos sean intercambiables.
+
+TÉCNICAS Y RASGOS
+Filtra por Árboles de habilidades para consultar los 539 árboles y buscar técnicas o rasgos por nombre. Los números indican los puntos acumulados necesarios. En la ficha de habilidades, coloca el puntero sobre el nombre para ver la progresión.
+
+NOVEDADES 6.7 · CLONACIÓN EXPERIMENTAL
+
+En Monstruos, selecciona un ejemplar que el juego acepte y que no hayas modificado en la sesión. Pulsa Clonar en reserva. La vista previa indica la serie nueva y el código calculado. Guarda una copia aparte y comprueba su estado en el juego. El aviso de riesgo se mantiene hasta comprobar la clonación en consola.
+
+Solo se ajusta la contribución de la serie al código de una ficha por lo demás idéntica. El editor conserva el selector, el valor variable y las marcas ajenas al cálculo. No repara una ficha rechazada ni rellena los campos de una creación manual. La importación conserva su funcionamiento de 6.5. Las secciones anteriores de esta guía describen el historial de versiones.
+
+NOVEDADES 6.6 · SÍNTESIS ★★
+
+Monstruos > Síntesis ★★ abre la ficha de modalidad. Se distingue +100 (X) de ★★. En esta versión la modalidad se interpreta a partir de los datos del ejemplar. No se modifica la historia de la partida. En el juego el desbloqueo depende del progreso y de hablar con Hogan en la zona de síntesis.
+
+Para ensayar en una copia, selecciona un ejemplar con +100, pulsa Síntesis ★★ y revisa la vista previa. Aplicar requiere confirmación. Activar la marca no recalcula atributos, nivel, experiencia, genealogía ni datos de integridad. El juego podría rechazar una edición. Para desactivarla se comprueban nivel, coste de rasgos y ranuras sobrantes. El cambio no elimina habilidades ni reduce el nivel. Si la marca está activa el selector de síntesis ordinario queda bloqueado. La creación manual permite marcar ★★ y sigue siendo experimental.
+
+La ficha de ★★ indica nivel máximo 120, una habilidad adicional, presupuesto de rasgos ampliado un 20 % y límites estimados de crecimiento un 10 % superiores a +100. En ultragrandes con ★★ se muestra el séptimo árbol en Habilidades. El simulador distingue la posibilidad de ★★ sin presuponer que tu partida la tenga desbloqueada.
+
+En Revisión de monstruos, Solo ★★ muestra los ejemplares con marca y Nv. 120 con EXP pendiente filtra aquellos que conservan un umbral de experiencia no nulo al nivel máximo. Es una anomalía orientativa y admite falsos positivos. Los campos vacíos por sí solos se muestran como indicio. Compara los números de serie de las filas para distinguir duplicados.
+
+La Enciclopedia separa marcas principales e identificadores alternativos. El filtro Solo ID alternativo permite inspeccionarlos sin marcar o borrar nada. La cobertura de la base de datos no mide el porcentaje de historia, misiones u objetos.
+
+Prueba en un archivo aparte mediante Archivo > Guardar una copia. En una partida donde ya esté desbloqueada la modalidad, la opción más fiable sigue siendo realizar el cruce en el juego. La transferencia con serie original mantiene el estado ★★ y las siete ranuras si el registro de origen las contiene. Los registros sin campos internos reconocibles siguen excluidos del selector de transferencia directa.
+
+Referencias de Professional
+https://gamepedia.jp/archives/5262
+https://kryk55.com/dqmj3p/article/value.html
+https://kryk55.com/dqmj3p/article/sim.html
+
+NOVEDADES 6.5 · TRANSFERENCIAS CON SERIE ORIGINAL
+
+En la prueba A/B, el juego rechazó el Robogallo de nivel 1 con serie 151 y aceptó la copia con su serie original 152. La transferencia directa de 6.5 reprodujo byte a byte la partida B. Esto se comprobó entre dos guardados de la misma aventura. Verifica cada transferencia dentro del juego antes de utilizar al ejemplar en una síntesis.
+
+1. Abre una copia del destino. En Monstruos > Añadir monstruo > Transferir desde otra partida selecciona el SaveData de origen. Se muestran solo las series originales libres y únicas con un formato reconocido. Si la serie está ocupada se omite el ejemplar. No se sobrescribe al que ya está en tu partida.
+2. También puedes exportar desde Monstruos > Exportar monstruo y después usar Importar monstruo. Los archivos .j3mon exportados desde 6.5 guardan los 240 bytes, incluida la serie. Para usar un archivo antiguo con todas las garantías disponibles, vuelve a exportarlo desde su partida de origen. Si se importa el formato antiguo aparece un aviso porque hay que asignar una serie nueva.
+3. Al transferir se utiliza una plaza libre y se conserva la serie, incluso si es inferior al contador global. El contador no retrocede. El equipo y los accesorios externos no se transfieren. Usa Archivo > Guardar una copia.
+4. Clonar dentro de la misma partida y crear manualmente siguen siendo experimentales. Cambiar una serie o inventar los campos internos puede dar lugar a ejemplares que el juego rechace. El editor no puede certificar la validez.
+
+NOVEDADES 6.4 · SÍNTESIS, COMPARACIÓN Y RECUPERACIÓN
+
+Abre una copia de SaveData. Archivo > Guardar una copia permite probar cambios sin sobrescribir el original. Comprueba los resultados en el juego antes de continuar tu partida.
+
+AÑADIR MONSTRUO
+En la parte superior del creador puedes abrir otro SaveData y elegir un ejemplar completo que hayas comprobado en el juego. La lista filtra registros con campos vacíos o sin el patrón observado. Elige por apodo, nivel, síntesis y número de serie. El editor utiliza los 236 bytes del ejemplar elegido, conserva los padres de la partida abierta y desde 6.5 conserva la serie original en la reserva. No transfiere las tablas externas de equipo. Una coincidencia de formato no prueba la validez.
+La creación manual sigue siendo experimental. El juego ha rechazado ejemplares creados desde cero. Ahora se utilizan umbrales de EXP observados para seis especies, incluidas Ardilla roja y Robogallo. El resto de los valores iniciales son estimaciones. Para obtener una cría comprobable, usa el simulador y realiza el cruce en el juego.
+
+REVISIÓN DE MONSTRUOS
+Por defecto se contrasta con los datos al abrir. Comparar con copia permite elegir un guardado anterior de la misma partida con ejemplares válidos. Se compara por serie, especie y linaje. Dos ramas distintas de la misma partida pueden reutilizar una serie. Comprueba siempre la identidad del ejemplar. Volver a la apertura quita la referencia externa.
+Riesgo alto señala campos internos vacíos o cambios de atributos, experiencia, nivel, síntesis o simientes con los mismos datos internos. Revisar incluye diferencias que pueden ser normales tras jugar. Sin avisos solo indica que no se detectó una anomalía local. Si un ejemplar no tiene copia válida anterior, no se puede restaurar con Recuperar de copia. Evita mezclar datos parciales.
+
+MONSTRUOS
+• Comparar y simular muestra dos ejemplares y una columna de estimaciones para la cría. Compara atributos, simientes, puntos, rasgos, árboles y avisos. Las bases se calculan sumando y dividiendo entre cuatro con redondeo hacia abajo. La estimación de puntos libres solo se muestra si no hay puntos invertidos. Los árboles de ambos padres son candidatos, sin resolver todas las evoluciones o las restricciones de la especie final.
+• Las simientes se combinan por atributo hasta su tope. Variable indica un empate que puede cambiar el reparto. Si se alcanza el límite de 600, el resultado es una estimación. Se incluyen recetas compatibles de dos padres y de cuatro abuelos, sin cubrir todas las síntesis genéricas. Ninguno de los progenitores se consume.
+• Buscar síntesis permite localizar una especie y ver las recetas, los ejemplares disponibles o pendientes y las combinaciones intermedias. Se muestran hasta tres niveles intermedios con dos alternativas por especie pendiente. Las ramas son alternativas locales, no un inventario reservado ni una ruta óptima. Un componente puede ser necesario en más de una rama. La lista de parejas que ya poseen los cuatro abuelos muestra hasta 20 resultados. Las familias son intercambiables dentro de los criterios de la receta.
+• Árbol familiar muestra al ejemplar con sus progenitores y abuelos. Genealogía permite editar los datos por separado.
+• Historial muestra las escrituras de la sesión, incluidas las acciones revertidas. Se reinicia al abrir o importar otra partida. Puedes exportarlo en TXT. En operaciones masivas se muestran las escrituras individuales y, para bloques no identificados, la dirección y una vista parcial de los bytes. No es una copia de seguridad.
+
+Fuentes de las estimaciones y de los topes
+https://game8.jp/dqmj3pro/118968
+https://dragon-quest.jp/dqmj3/system/haigou.php
+https://kryk55.com/dqmj3p/article/up.html
+
+NOVEDADES 6.3 · SIMIENTES
+
+En Monstruos selecciona un ejemplar y pulsa Simientes. La tabla separa el valor base de la mejora obtenida por simientes. El subtotal excluye habilidades, equipo y otros efectos. Para los PV y PM se toma la base máxima, aunque el monstruo esté herido o haya gastado magia.
+
+Cada monstruo dispone de 600 puntos. Cada mejora de PV o ataque cuesta dos puntos y admite hasta +100. Cada mejora de PM, defensa, agilidad o sabiduría cuesta un punto y admite hasta +200. Puedes repartir el presupuesto entre más de tres atributos usando mejoras parciales.
+
+Selecciona un atributo para simular una supersimiente. Si se supera el límite, se reduce primero la mejora con menor coste positivo entre los otros atributos. En caso de empate el juego elige al azar. La vista previa muestra los candidatos iniciales. La simulación no consume objetos ni modifica datos. Usa las simientes dentro del juego.
+
+La revisión cuenta las mejoras de PV y PM al comprobar los valores actuales. También avisa de excesos individuales y del conjunto. No certifica la validez en línea.
+Referencia de Professional · https://kryk55.com/dqmj3p/article/up.html
+
+NOVEDADES 6.2 · CAMPOS INTERNOS Y RECUPERACIÓN
+
+1. Abre una copia de tu partida. En Revisión de monstruos, el aviso «Campos internos a cero» identifica un patrón observado en seis ejemplares que el juego marcaba como inválidos. Persistió tras subir de nivel. No se conoce la función exacta de estos campos. La presencia o ausencia del aviso no certifica la validez.
+2. Si el mismo ejemplar estaba en buen estado antes de editarlo, selecciónalo y pulsa Recuperar de copia. Busca el SaveData anterior en la carpeta backup del editor o en tus copias de seguridad. La copia se lee sin modificarla. Usa siempre la misma partida.
+3. Se comprueba que la serie sea única en la copia y coincidan especie, apodo, habilidades, rasgos, linaje y los demás datos ajenos al bloque de progreso. Se rechazan las copias con el patrón vacío. No se intercambian datos entre ejemplares distintos ni se sustituyen los hijos por sus padres.
+4. Revisa la vista previa. Aplicar recupera el bloque de estadísticas, nivel, experiencia, puntos libres, síntesis y campos internos del ejemplar. Perderás su progreso posterior a esa copia. El resto de la partida se conserva. Guardar sobrescribe el archivo abierto.
+5. Si el ejemplar nació con el aviso, una copia posterior al nacimiento puede ser inútil. Para repetir una síntesis, recupera por separado la partida anterior a la modificación de los padres y comprueba su estado en el juego. Conserva aparte tu progreso actual.
+
+Los ejemplares que crea el editor tienen estos campos vacíos. El ajuste de síntesis de la versión 6.1 no los reconstruye. Al guardar se avisa de posibles consecuencias de editar atributos o progreso.
+
+NOVEDADES 6.1 · DIAGNÓSTICO Y REPARACIÓN
+
+Trabaja con una copia del archivo SaveData en otra carpeta. Guardar sobrescribe el archivo abierto. En Revisión de monstruos selecciona una fila y pulsa Diagnosticar y reparar. Puedes consultar cualquier ejemplar, incluso sin avisos.
+
+• Se usan los umbrales de la última técnica o mejora de 530 árboles como límites de referencia. Los árboles sin datos quedan sin corregir. La estimación de PV y PM suma las bonificaciones directas conocidas de cada árbol. No se modifican los atributos.
+• Si hay exceso sobre un límite documentado puedes devolverlo a los puntos libres del mismo monstruo. Si el total libre superaría 999, se bloquea la devolución completa. No se tocan las demás habilidades.
+• El cálculo experimental de síntesis interpreta el valor de cada rama en +30 como el plus del progenitor más uno. Para la síntesis ordinaria suma los plus de los padres y añade 1, 6 u 11 según sus niveles conjuntos, con un máximo de +100. Un dato editado o una síntesis especial pueden invalidar la estimación. No se comprueba la receta en este cálculo.
+• Solo se ofrecen cambios de síntesis si el valor difiere de todas las opciones calculadas, el ejemplar está a nivel 1 con 0 EXP y tiene rasgos naturales reconocidos. Comprueba los rasgos que perderías en la confirmación. Si desconoces los niveles originales, conserva el valor actual. No se modifican los antepasados ni la formación.
+• La revisión no reproduce el validador del juego. Para investigar un aviso, prueba primero en otra copia a subir un nivel en el juego sin editar, guarda y compara el resultado con el anterior. Cambia una sola variable en cada prueba.
+
+Referencias de habilidades y bonificaciones en https://kryk55.com/dqmj3p/ y de síntesis ordinaria en https://dragon-quest.jp/dqmj3/system/haigou.php
+
+NOVEDADES 6.0 · EQUIPO Y CREACIÓN EXPERIMENTAL
+
+En Monstruos, la lista agrupa los ejemplares por Titular, Suplente y Reserva. La cifra de cada encabezado cuenta ejemplares, no las plazas que ocupan. Los grupos vacíos se ocultan. Este orden solo cambia la presentación. El editor consulta el número de serie de cada ejemplar, incluso cuando hay varias copias de una especie.
+
+1. Abre una copia del archivo SaveData. Pulsa + Añadir monstruo y busca una de las 726 especies por nombre español o inglés, familia o ID.
+2. Elige el apodo (11 caracteres como máximo) y el árbol. Se propone el árbol inicial de la especie. El árbol de Patxito se ha contrastado con la ficha japonesa de プオーン.
+3. Revisa la receta y las dos ramas. Hay 862 opciones de la guía y la hoja alternativa para 656 especies. Las 70 restantes empiezan sin genealogía. La ausencia de una receta no demuestra que la especie sea imposible de sintetizar.
+4. Si la receta pide dos padres, se proponen también los abuelos cuando hay una receta directa de dos especies para ese progenitor. Si pide cuatro abuelos, se comprueban los cuatro, incluidas las repeticiones. Para los padres intermedios se intenta encontrar una receta de la guía y, cuando falta, se propone una de las especies de la pareja. Si se pide una familia se propone un miembro que puedes sustituir.
+5. Cada desplegable permite buscar escribiendo el inicio del nombre. Puedes seleccionar manualmente las seis especies. Sugerir abuelos sustituye la pareja de esa rama y Rellenar recupera la propuesta completa. Para eliminar toda la genealogía elige la última opción. Cuando hay padres deben figurar ambos. Cada pareja de abuelos se rellena o se deja vacía.
+6. Revisa la vista previa. La coincidencia con una receta solo comprueba los identificadores de esa generación. Los cruces intermedios se evalúan por separado. Una alternativa de la hoja no se considera confirmada. La selección manual permite combinaciones sin verificar.
+7. Al confirmar, el editor usa una plaza vacía, asigna un número de serie y marca la especie en la colección. Los antepasados se anotan como especies. No se crean ejemplares de ellos, no se consumen padres y no cambia la formación. El editor permite seguir ajustando el monstruo antes de guardar.
+8. Usa Archivo > Guardar una copia. Conserva el original y prueba la copia sin conexión. Si el resultado no te convence, descarta la copia.
+
+ALCANCE DE LA CREACIÓN
+El ejemplar empieza a nivel 1 con experiencia 0, un árbol con 0 puntos, tamaño y rasgos base. Los rasgos de Vearn (902) y Miniclán Aliahan (866) son provisionales. La creación no reproduce el motor del juego. Se estima un + por cada cruce visible, suponiendo padres de nivel bajo. Los atributos parten del 1 % de los límites de referencia con ajustes de tamaño y metal. Se usa 12 como umbral provisional para el nivel siguiente. Los campos desconocidos se inicializan a cero. No se reconstruyen los atributos y puntos heredados, procedencia de eventos, progreso, semillas ni metadatos ocultos. Estos datos pueden diferir de una síntesis realizada dentro del juego y no se garantiza la aceptación en línea. Para obtener un ejemplar con el historial creado por el juego, usa el asistente como guía y realiza las fusiones dentro del juego.
+
+Pruebas del núcleo compilado en una copia de SaveData. Se revisaron las agrupaciones, se generaron las recetas y se ensayaron las altas de las 726 especies por separado. Se comprobó la reapertura de cuatro ejemplos con y sin genealogía, incluidos un cruce por familia y uno de cuatro abuelos. Falta la prueba visual en Windows y la verificación dentro del juego.
+Fuentes de contraste
+https://dragon-quest.jp/dqmj3/system/haigou.php
+https://game8.jp/dqmj3pro/118960
+https://dqm.mtwildwood.net/ja/joker3pro/monsters/pwoon/
+
+CORRECCIÓN 5.0.1
+La Piedra Incarnus (ID 116) pasa de Materiales a Clave. Las operaciones de Materiales ya no afectan a su cantidad.
+
+NOVEDADES 5.0
+
+RASGOS Y COSTES
+En Monstruos > Rasgos, pulsa los tres puntos de una fila y selecciona un rasgo para ver el coste previsto antes de aceptar. La primera fila determina el tamaño. Los presupuestos normales son 30, 40, 45 y 50 puntos para pequeño o normal, mega, giga y ultragiga. Los avanzados son 36, 48, 54 y 60. El editor muestra ambos escenarios sin cambiar el progreso. El signo de interrogación indica un coste desconocido y el asterisco un total parcial. Los rasgos aportados por árboles no se suman a este cálculo.
+
+Restaurar rasgos naturales muestra la comparación de las nueve posiciones. El tamaño actual y el contador de síntesis determinan qué rasgos corresponden al ejemplar. Se conserva la distribución de huecos si las posiciones ocupadas ya encajan. Aplicar sustituye los rasgos personalizados y limpia las posiciones sobrantes. No cambia el árbol, los puntos, el nivel ni los atributos. La revisión de monstruos ayuda a localizar rasgos fijos ausentes, incompatibilidades probables, duplicados y gastos fuera de presupuesto. Un ejemplar personalizado puede diferir de la lista natural.
+
+Excepciones de restauración automática
+• Miniclán Aliahan (866). Protección sagrada tiene dos identificadores en la tabla de origen.
+• Vearn, ojo dem. (902). Las fuentes discrepan sobre los rasgos iniciales y su orden.
+• Maquiguiverno (387) de tamaño ultragiga desde +50. La ficha repetiría Rebote permanente.
+• Los ID alternativos con ficha compartida, los tamaños desconocidos y los contadores superiores a 100 quedan fuera de la restauración. Se permite consultar las fichas y editar manualmente.
+
+ENCICLOPEDIA Y MANUAL
+En Enciclopedia, selecciona una especie y desplázate por la ficha para consultar el tamaño original, el árbol natural, el rasgo fijo, los desbloqueos y la combinación. Se añaden 132 recetas de la segunda hoja como alternativas sin verificar. La receta principal procede de la guía en castellano. El orden de los progenitores y las recetas de edición pueden variar.
+El Manual reúne 312 técnicas, 253 rasgos, 13 técnicas de combinación y 51 rasgos de combinación. Busca por nombre español o inglés, elemento o efecto. Los nombres de técnicas en castellano son traducciones descriptivas y pueden diferir del parche. Se conserva el nombre inglés para facilitar las búsquedas. Los textos breves resumen efectos. Despliega la explicación inglesa cuando esté disponible. La hoja no indica el coste de todos los rasgos. Los números de técnica de esa hoja se repiten y no se usan como ID de la partida.
+
+DATOS Y PRUEBAS
+Se han revisado 19 fichas con diferencias en sus seis valores base. En nueve se ha adoptado la cifra de la hoja corroborada por otra guía y en diez se ha conservado la anterior. Consulta Contraste.txt. Estos límites se usan como referencia y no cambian ejemplares al abrir. Hay 226 costes en el editor, con 11 corregidos y 15 añadidos. Corazón indomable conserva el valor 5 de la referencia japonesa.
+Se ha comprobado el núcleo compilado con una copia real, incluidos el coste, la restauración, los bytes afectados, el cifrado y la reapertura. Se comprobaron 25 410 combinaciones de catálogo con cinco tamaños y siete valores de síntesis (0, 24, 25, 49, 50, 99 y 100). En 73 se rechazó la restauración. Las pruebas verifican la lógica del editor. No se ejecutó la ventana de Windows ni se probó la partida en el juego. No se activa la doble estrella ni se certifica legalidad en línea.
+
+Referencias adicionales
+https://docs.google.com/spreadsheets/d/1oAOL4wj39wknnP2iIHIX3jBoVQ6iUERwiVBLu63sBxU/edit?gid=0
+https://kryk55.com/dqmj3p/monster/monster_l_a.html
+https://dragon-quest.jp/dqmj3/monster/
+https://game8.jp/dqmj3pro/124816
+https://kyokugen.info/dqmj3/monster/dqmj3_monster_k_mekaba%EF%BD%B0n.html
+https://kyokugen.info/dqmj3/monster/dqmj3_monster_k_kiganoba%EF%BD%B0n.html
+
+GUARDADO
+Trabaja en una carpeta aparte. Archivo > Guardar una copia… escribe otro archivo y deja abierto el original. Para probarlo en el juego, utiliza la copia con el nombre que espera el juego, normalmente SaveData, conservando el original aparte. Cierra el juego antes de sustituir un archivo. Guardar sobrescribe la partida abierta tras pedir confirmación. La carpeta backup contiene copias al abrir y antes de sobrescribir. Guarda antes de cerrar o abrir otra partida. Importar y exportar datos descifrados son opciones avanzadas, no sirven para guardar una partida jugable directamente.
+
+MONSTRUOS
+Selecciona un monstruo y cambia Síntesis. El valor +100 se indica como X por convención de esta edición. Solo se cambia el contador. No se recrean los padres, los rasgos, las resistencias ni otros efectos de una fusión real. El modo avanzado de dos estrellas no se puede activar desde aquí. Puntos libres edita el saldo inferido por monstruo. Las casillas de habilidades corresponden a puntos e identificador, en ese orden. Usa los tres puntos para elegir por nombre. Se muestran las nueve posiciones de rasgos y seis de habilidades de la estructura. Deja a cero las que no correspondan al tamaño del monstruo. Nivel y experiencia se editan por separado.
+
+GENEALOGÍA
+Selecciona un monstruo y pulsa Genealogía. Cada rama contiene un progenitor, su apodo y dos abuelos. Puedes escribir las primeras letras con la lista desplegada. Cambia el apodo por separado. Aplicar modifica el registro de los antepasados sin alterar sus ejemplares en la reserva. Se conservan los metadatos de linaje cuya función exacta aún se desconoce.
+
+CLONAR Y TRANSFERIR
+Clonar en reserva utiliza la primera plaza vacía y asigna un número de serie nuevo. Para pasar un monstruo entre partidas, expórtalo como .j3mon, abre la partida de destino e impórtalo. El formato es propio de este editor. Contiene los datos del monstruo y sus antepasados, con una suma de comprobación. Usa archivos de confianza. No se transfieren las tablas de accesorios ni la posición del equipo. Las altas marcan la especie en la colección. Guarda una copia y vuelve a abrirla para comprobar los cambios antes de probarla en el juego.
+
+LÍMITES Y SÍNTESIS
+Elige Límites y síntesis para comparar los seis atributos con su referencia de crecimiento. Se calculan techos estimados, no valores exactos para un nivel concreto. El modelo contempla tamaño, etapa, cuerpos metálicos, reflejos permanentes y acciones múltiples de IA hasta cuatro acciones. Las columnas +100 y ★★ permiten comparar escenarios con los mismos rasgos. No añaden efectos al monstruo. No se ofrecen cifras cuando no se reconoce la combinación de IA o tamaño. Las cifras no incluyen bonificaciones de equipo, de habilidades ni excepciones especiales. Cambiar el nivel a 120 no activa la doble estrella.
+
+ACCESORIOS Y SELLOS
+Selecciona una pieza existente y pulsa Editar accesorio. Puedes cambiar el tipo manteniendo su identificador y número de ranuras, y elegir un sello libre por ranura. Vacía una ranura y aplica para liberar el sello. Usa Cambiar sello libre para transformar su bonificación y vuelve a colocarlo. No se comprueba la compatibilidad exacta de cada combinación en el juego. No se añaden piezas nuevas ni se cambia el portador. Los sellos tienen sus propios registros y se gestionan aquí, en lugar de editar una cantidad en Bolsa.
+
+ENCICLOPEDIA
+Desde Monstruos, el botón Ver ficha abre la enciclopedia en la especie seleccionada. Haz clic en una fila para consultar su retrato, nombre inglés, familia, rango base, síntesis y localización cuando figuren en la guía. Busca por nombre español o inglés, familia, ID o estado. Las ilustraciones y las fichas proceden de la guía en castellano de Oscar Brock facilitada con el proyecto. El número sigue el orden de las fichas del PDF. El rango base de la especie es independiente del contador de síntesis del ejemplar. Los apodos de tu partida se conservan.
+Para los nombres en inglés se ha usado la hoja aportada con el proyecto https://docs.google.com/spreadsheets/d/1k0of6tzFyWNZJu2j9y4jkW6B-HXpEsSKYTFQu9DIK5g/edit?gid=0
+En nueve casos el ID de la guía y el de la colección difieren para un mismo nombre japonés. Ambos llevan a la misma ficha. Al editar se conservan los ID internos de la versión anterior. Los rangos de Tanque Schleiman y Lag. volcán. corr. siguen el PDF, que difiere de la hoja inglesa en estos dos casos.
+
+ Para seleccionar varias filas usa Ctrl o Mayús. Registrar y desmarcar afectan solo a la colección. No puedes desmarcar especies que tienes actualmente. Editar encuentros es experimental. La segunda marca podría corresponder a enemigos derrotados. Si solo quieres cambiar la colección, deja esa opción intacta. Las marcas no crean ejemplares ni conceden recompensas. Los números de la guía son orientativos. Los ID internos son los que se usan para editar.
+
+BOLSA
+Desmarca Solo en bolsa para encontrar objetos que aún no tienes. Busca por ID o por nombre, selecciona una fila, escribe la cantidad y pulsa Aplicar o Intro. Cero retira el objeto. Para cambiar uno por otro, pon el anterior a cero y aplica la cantidad del nuevo. Solo cambios compara con el momento de apertura, incluso después de guardar. Restaurar cantidad inicial afecta a la fila seleccionada. Guarda la partida para hacer permanentes los cambios.
+Todos mantiene los filtros y la edición individual. Las otras cuatro pestañas ofrecen acciones para todos los objetos editables de su categoría, incluso si una búsqueda los oculta o si su cantidad es cero. Hay 64 consumibles, 539 libros de habilidades, 78 materiales y 95 objetos clave. Las tres entradas de sistema y las cantidades originales mayores de 999 quedan protegidas.
+Añadir 1 incrementa cada cantidad sin superar el tope del objeto. Los botones 99 y 900 respetan el tope de la fila y sustituyen el valor anterior, aunque fuera mayor. Deshacer último lote restaura las cantidades anteriores de esa pestaña y conserva las que después hayas cambiado a un valor diferente. El historial de cada pestaña se reinicia al cargar otra partida. Si ya guardaste, vuelve a guardar tras deshacer.
+Precaución con Clave. Cambiar objetos de historia puede bloquear el progreso. Los lotes no actualizan las misiones ni las marcas de eventos. Los límites de la interfaz no garantizan que el juego admita esas cantidades. Prueba los cambios en una copia.
+
+REVISIÓN DE MONSTRUOS
+Vuelve a esta pestaña para recalcular. Haz doble clic en una fila para editar. El coste compara los rasgos con los dos presupuestos según tamaño. El asterisco indica datos incompletos. Se tienen en cuenta las ranuras, los umbrales de síntesis, los niveles, identificadores, duplicados, puntos en ranuras vacías y ciertos valores atípicos. Los PV y PM pueden superar el valor base por bonificaciones. Un aviso no demuestra que un monstruo sea inválido.
+El análisis no reproduce comprobaciones del servidor ni certifica legalidad online. No verifica todas las combinaciones de herencia, los límites exactos de cada habilidad, los eventos de origen ni todas las excepciones de crecimiento. Usa una partida aparte para probar los cambios.
+
+PRUEBAS Y REFERENCIAS
+Se probó el núcleo compilado con una copia real, incluido el guardado idéntico sin cambios y la reapertura tras editar. No se ejecutó la interfaz gráfica en Windows ni se probó la copia en el juego. Los campos se han inferido para esta estructura. El ZIP no contiene partidas.
+Referencia de tamaños y habilidades https://dragon-quest.jp/dqmj3/system/size.php
+Referencia de síntesis https://dragon-quest.jp/dqmj3/system/haigou.php
+Referencia de costes de rasgos https://dragon-quest.jp/dqmj3/data/tokusei.php
+
+Datos de referencia de las estadísticas y modificadores
+https://kryk55.com/dqmj3p/rank/rank_kei.html
+https://kryk55.com/dqmj3p/monster/monster_l_ss.html
+https://kryk55.com/dqmj3p/article/value.html
+https://kyokugen.info/dqmj3/monster/dqmj3_monster_k_kiganoba%EF%BD%B0n.html

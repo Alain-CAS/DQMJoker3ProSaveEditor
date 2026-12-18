@@ -1,0 +1,468 @@
+0	(Ninguno)
+1	Acciones x1-2
+2	Acciones x1-3
+3	Acciones x2
+4	Acciones x2-3
+5	Acciones x3
+6	Acciones x3-4
+7	Acciones x4
+8	Potencia inicial
+9	Defensa inicial
+10	Agilidad inicial
+11	Sabiduría inicial
+12	Tensión inicial
+13	Potencia ocasional
+14	Defensa ocasional
+15	Agilidad ocasional
+16	Sabiduría ocasional
+17	Tensión ocasional
+18	Niebla roja ocasional
+19	Niebla negra ocasional
+20	Niebla blanca ocasional
+21	Niebla abisal ocasional
+22	Niebla celeste ocasional
+23	Orden inverso ocasional
+24	Orden al azar ocasional
+25	Acción única ocasional
+26	Tensión alta rara
+27	Aislar esporádico
+28	Niebla esporádica
+30	Maestría: fuego
+31	Maestría: agua
+32	Maestría: viento
+33	Maestría: tierra
+34	Maestría: explosión
+35	Maestría: hielo
+36	Maestría: rayo
+37	Maestría: gravedad
+38	Maestría: luz
+39	Maestría: oscuridad
+40	Maestría curativa
+41	Maestría en alientos
+42	Maestría en danzas
+43	Guarda: fuego+
+44	Guarda: agua+
+45	Guarda: viento+
+46	Guarda: tierra+
+47	Guarda: explosión+
+48	Guarda: hielo+
+49	Guarda: rayo+
+50	Guarda: gravedad+
+51	Guarda: luz+
+52	Guarda: oscuridad+
+53	Guarda: confusión+
+54	Guarda: sueño+
+55	Guarda: parálisis+
+56	Guarda: inacción+
+57	Guarda: veneno+
+58	Guarda: maldición+
+59	Guarda: muerte+
+60	Guarda: ATQ+
+61	Guarda: DEF+
+62	Guarda: AGI+
+63	Guarda: SAB+
+64	Guarda: precisión+
+65	Guarda: resistencia+
+66	Guarda: robo PM+
+67	Guarda: robo energía+
+68	Guarda: total+
+70	Cuerpo pequeño
+71	Cuerpo normal
+72	Megacuerpo
+73	Gigacuerpo
+74	Supergigacuerpo
+75	Metal ligero
+76	Cuerpo metálico
+77	Metal duro
+78	Metal ultraduro
+79	Defensa a la suerte
+80	Cuerpo cortante
+81	Cuerpo mareante
+82	Cuerpo somnífero
+83	Cuerpo paralizante
+84	Cuerpo agotador
+85	Cuerpo venenoso
+86	Cuerpo viscoso
+87	Cuerpo milagroso
+88	Cuerpo absorbente
+89	Cuerpo drenatensión
+90	Cuerpo corrupto leve
+91	Cuerpo corrupto
+92	Cuerpo corrupto duro
+93	Cuerpo corrupto férreo
+95	Acciones x5
+96	Acciones x6
+97	Acciones x7
+98	Acciones x8
+100	Ruptura: fuego+
+101	Ruptura: agua+
+102	Ruptura: viento+
+103	Ruptura: tierra+
+104	Ruptura: explosión+
+105	Ruptura: hielo+
+106	Ruptura: rayo+
+107	Ruptura: gravedad+
+108	Ruptura: luz+
+109	Ruptura: oscuridad+
+110	Ruptura: confusión+
+111	Ruptura: parálisis+
+112	Ruptura: sueño+
+113	Ruptura: inacción+
+114	Ruptura: veneno+
+115	Ruptura: maldición+
+116	Ruptura: muerte+
+117	Ruptura: parámetros+
+118	Ruptura: interferencia+
+119	Ruptura total
+120	Ruptura potente
+121	Ruptura suprema
+130	Pies ligeros
+131	Ataque preventivo
+132	Esquiva mejorada
+133	Antiesquiva
+134	Acción tardía
+135	Acción rápida
+136	Acción muy rápida
+137	Acción caprichosa
+140	Críticos frecuentes
+141	Crítico agónico
+142	Crítico mágico
+143	Magia crítica agónica
+144	Contraataque
+145	Contraataque al azar
+146	Regeneración PV+
+147	Regeneración PM+
+148	Ahorro de PM
+149	Consumo de PM a mitad
+150	Burbuja de PV
+151	Burbuja de PM
+152	Ruleta de PV
+153	Ruleta de PM
+154	Ruleta de ATQ
+155	Ruleta de DEF
+156	Ruleta de AGI
+157	Ruleta de SAB
+158	Refl. mág. fijo
+159	Reflejo físico permanente
+170	Cazametales
+171	Matametales
+172	Matapequeños
+173	Matagigantes
+174	Golpe arriesgado
+175	Ataque confuso
+176	Ataque somnífero
+177	Ataque paralizante
+178	Ataque inmovilizador
+179	Ataque venenoso
+180	Ataque maldito
+181	Ataque mortal
+182	Robo de PV
+183	Robo de PM
+184	Robo de energía
+185	Capricho angelical
+186	Corazón indomable
+187	Último aliento
+188	Tenacidad espectral
+189	Último esfuerzo
+190	Último aliento
+191	Rencoroso
+192	Buena suerte
+193	Mala suerte
+194	Animador
+195	Provocador
+196	Quejica
+197	Temperamental
+198	Serenidad
+200	Intimidación
+201	Encanto
+202	Mirada aterradora
+203	Presión
+204	Berserker
+205	Sonámbulo
+206	Carga estática
+207	Espíritu indomable
+208	Furia demente
+209	Fanatismo
+210	Dios guerrero
+211	Sabio sagrado
+212	Señor del trueno
+213	Aliento divino
+214	Bailarín divino
+215	Cazador de rápidos
+216	Mal perdedor
+217	Salida fulgurante
+218	Poder oculto
+219	Onda de luz
+220	Onda oscura
+221	Onda perjudicial
+222	Giro decisivo
+223	Motor desbocado
+224	Arma desbocada
+225	Fortaleza desbocada
+226	Tren desbocado
+227	Mente desbocada
+228	Acaloramiento
+229	Ojo por ojo
+230	Cubrir
+231	Parada perfecta
+232	Escudo anticríticos
+233	Flautista experto
+234	Don compartido
+235	Bofetón lúcido
+236	Saber medicinal
+237	Carnaval de dulces
+238	A cuerpo limpio
+239	Instinto de lucha
+240	Instinto defensivo
+241	Instinto de supervivencia
+242	Reembolso de puntos
+243	Ira estelar
+244	Amparo estelar
+245	Regalo estelar
+246	Orgullo de familia
+247	Maestría total
+248	Cambio de tensión
+250	Multigolpe x2
+251	Multigolpe x3
+252	Multigolpe x4
+253	Multigolpe x5
+254	Multigolpe x6
+260	Reclutamiento+
+261	Reclutamiento++
+262	Reclutamiento
+270	PV máx. +2
+271	PV máx. +4
+272	PV máx. +8
+273	PV máx. +12
+274	PV máx. +16
+275	PV máx. +20
+276	PV máx. +24
+277	PV máx. +30
+278	PV máx. +36
+279	PV máx. +48
+280	PM máx. +4
+281	PM máx. +8
+282	PM máx. +16
+283	PM máx. +24
+284	PM máx. +32
+285	PM máx. +40
+286	PM máx. +48
+287	PM máx. +60
+288	PM máx. +72
+289	PM máx. +96
+290	ATQ +2
+291	ATQ +4
+292	ATQ +8
+293	ATQ +12
+294	ATQ +16
+295	ATQ +20
+296	ATQ +24
+297	ATQ +30
+298	ATQ +36
+299	ATQ +48
+300	DEF +4
+301	DEF +8
+302	DEF +16
+303	DEF +24
+304	DEF +32
+305	DEF +40
+306	DEF +48
+307	DEF +60
+308	DEF +72
+309	DEF +96
+310	AGI +4
+311	AGI +8
+312	AGI +16
+313	AGI +24
+314	AGI +32
+315	AGI +40
+316	AGI +48
+317	AGI +60
+318	AGI +72
+319	AGI +96
+320	SAB +4
+321	SAB +8
+322	SAB +16
+323	SAB +24
+324	SAB +32
+325	SAB +40
+326	SAB +48
+327	SAB +60
+328	SAB +72
+329	SAB +96
+330	Ruptura: fuego
+331	Ruptura: agua
+332	Ruptura: viento
+333	Ruptura: tierra
+334	Ruptura: explosión
+335	Ruptura: hielo
+336	Ruptura: rayo
+337	Ruptura: gravedad
+338	Ruptura: luz
+339	Ruptura: oscuridad
+340	Ruptura: confusión
+341	Ruptura: parálisis
+342	Ruptura: sueño
+343	Ruptura: inacción
+344	Ruptura: veneno
+345	Ruptura: maldición
+346	Ruptura: muerte
+347	Ruptura: parámetros
+348	Ruptura: interferencia
+349	Guarda: fuego
+350	Guarda: agua
+351	Guarda: viento
+352	Guarda: tierra
+353	Guarda: explosión
+354	Guarda: hielo
+355	Guarda: rayo
+356	Guarda: gravedad
+357	Guarda: luz
+358	Guarda: oscuridad
+359	Guarda: confusión
+360	Guarda: parálisis
+361	Guarda: sueño
+362	Guarda: inacción
+363	Guarda: veneno
+364	Guarda: maldición
+365	Guarda: muerte
+366	Guarda: ATQ
+367	Guarda: DEF
+368	Guarda: AGI
+369	Guarda: SAB
+370	Guarda: precisión
+371	Guarda: resistencia
+372	Guarda: robo PM
+373	Guarda: robo energía
+374	Crecimiento PV
+375	Crecimiento PM
+376	Crecimiento ATQ
+377	Crecimiento DEF
+378	Crecimiento AGI
+379	Crecimiento SAB
+380	Crecimiento de habil.
+381	Crecimiento PV+
+382	Crecimiento PM+
+383	Crecimiento ATQ+
+384	Crecimiento DEF+
+385	Crecimiento AGI+
+386	Crecimiento SAB+
+387	Crecim. de habil.+
+388	Golpe reclutador
+389	Golpe reclutador+
+390	Golpe reclutador++
+391	Daño +1
+392	Daño +2
+393	Daño +3
+394	Prob. crítica
+395	Prob. crítica+
+396	Prob. crítica++
+397	Prob. crítica mágica
+398	Crítico mágico+
+399	Crítico mágico++
+400	Furor de tensión
+401	Furor de tensión+
+402	Furor de tensión++
+403	Más experiencia
+404	Más experiencia+
+405	Más experiencia++
+406	Más oro
+407	Más oro+
+408	Más oro++
+409	Más botín
+410	Más botín+
+411	Más botín++
+412	Regeneración PV
+413	Regeneración PM
+414	Potencia esporádica
+415	Defensa esporádica
+416	Agilidad esporádica
+417	Sabiduría esporádica
+418	Tensión esporádica
+421	Dios destructor
+422	Sin defensa
+423	Sobrecarga
+424	Todo o nada
+425	Pulso de dragón
+426	Matalimos
+427	Matadragones
+428	Matabestias
+429	Matanaturales
+430	Matademonios
+431	Matamuertos
+432	Matamateriales
+433	Matacorruptos
+434	Mataincógnitas
+435	Tensión alta
+436	Velocidad suprema
+437	Crítico garantizado
+438	Magia siempre crítica
+439	Cortahierros
+440	Maestro mágico
+441	Aura guerrera
+442	Superanimador
+443	Milagro estelar ocasional
+444	Prerresurrección ocasional
+445	Viento perpetuo
+446	Paso espejo perpetuo
+447	Reflejo técnico fijo
+448	Superesquiva
+449	Protección extraña
+450	Superguarda mágica
+451	Superresistente
+452	Protección divina
+453	Imperturbable
+454	Superonda perjudicial
+455	Superonda oscura
+456	Superonda de luz
+457	Aura de desesperación
+458	Mirada siniestra
+459	Tentación
+460	Dios del rayo
+461	Esporas extrañas
+462	Dios maldito
+463	Superregeneración PV
+464	Superregeneración PM
+465	Incorporación máxima
+466	Reclutamiento máximo
+467	Experiencia máxima
+468	Oro máximo
+469	Botín máximo
+470	Manto de oscuridad
+471	Secreto evolutivo
+472	Naturaleza explosiva
+473	Maestro de combos
+474	Calor reconfortante
+475	Deslumbramiento
+476	Réquiem de la muerte
+477	Guarda mágica
+478	Resistente
+479	Irregular
+480	Golpear y huir
+481	Superestrella
+482	Furia berserker
+483	Guardián inicial
+484	Alma del ave divina
+485	Espejo solar
+486	Cuerpo superior
+487	Flauta feérica
+488	Amparo de Rubiss
+489	Esfera de luz
+490	Protección divina
+491	Orbe de quietud
+492	Princesa intrépida
+493	Niebla aislante ocasional
+494	Último paraíso
+495	Experto en fusión
+497	Rey del Ojo Maligno
+498	Lágrimas divinas
+499	Milagro de Dermlin
+501	Versión α
+502	Versión β
+504	Niebla roja ocasional
+505	Niebla negra ocasional
+506	Niebla blanca ocasional
+507	Niebla abisal ocasional
+508	Niebla celeste ocasional
+509	Tensión ocasional
+521	¡El agua turbia impide ver!
